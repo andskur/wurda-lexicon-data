@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *dawjaną: stems[0] includes template j='j'.
+id: gem-pro/dawjana-1
+changes:
+  - op: stems.set
+    stems: ["dawj", "dōw", "dōw", "daw"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/dawjaną (2026-10-01 extract)" }
+    review: { status: imported }

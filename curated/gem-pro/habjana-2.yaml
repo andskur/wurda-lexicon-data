@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *habjaną: stems[0] includes template j='j'.
+id: gem-pro/habjana-2
+changes:
+  - op: stems.set
+    stems: ["habj", "hōf", "hōb", "hab"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/habjaną (2026-10-01 extract)" }
+    review: { status: imported }

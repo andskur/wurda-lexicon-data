@@ -1,0 +1,7 @@
+# SF-370 -s root noun *walhahnuts mapped to noun.root.s.
+id: gem-pro/walhahnuts-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/walhahnuts (2026-10-01 extract)" }
+    review: { status: imported }

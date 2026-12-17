@@ -1,0 +1,210 @@
+# SF-372 gem-conj-wk-nosuff verb *bringaną modeled via verb.irreg full paradigm.
+id: gem-pro/bringana-1
+changes:
+  - op: class.set
+    class: "verb.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: full_table
+        slot: "Mood=Imp|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringadiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringid"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringandau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bring"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringadau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringadiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringamaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "bringandai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringid"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "bringandai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringandi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "bringandai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "bringai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringizi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "bringazai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringidi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "bringadai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringaiw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringaidiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringaim"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "bringaindau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringaid"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "bringaindau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringain"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "bringaindau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringaų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringaiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "bringaizau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "branhtēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bringai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "bringaidau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Tense=Past|VerbForm=Part"
+        form: "branhtaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Tense=Pres|VerbForm=Part"
+        form: "bringandz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bringaną (2026-10-01 extract)" }

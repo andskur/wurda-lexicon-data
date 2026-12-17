@@ -1,0 +1,54 @@
+# SF-370 irregular consonant-stem noun *sūz paradigm from 2026-10-01 extract.
+id: gem-pro/suz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Acc|Number=Plur"
+        form: "suwunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sūz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Number=Sing"
+        form: "suwų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sūz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Plur"
+        form: "suwumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sūz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Sing"
+        form: "suwi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sūz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Plur"
+        form: "sūǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sūz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Sing"
+        form: "suwiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sūz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Plur"
+        form: "suwumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sūz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Sing"
+        form: "sūē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sūz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Number=Plur"
+        form: "suwiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sūz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Number=Sing"
+        form: "sūz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sūz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Voc|Number=Plur"
+        form: "suwiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sūz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Voc|Number=Sing"
+        form: "sū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sūz (2026-10-01 extract)" }

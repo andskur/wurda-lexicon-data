@@ -1,0 +1,14 @@
+# SF-371 irregular/lexical comparative and superlative for *nurþraz.
+id: gem-pro/nurthraz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Degree=Cmp"
+        form: "nurþrōzô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþraz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Degree=Sup"
+        form: "nurþrōstaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþraz (2026-10-01 extract)" }

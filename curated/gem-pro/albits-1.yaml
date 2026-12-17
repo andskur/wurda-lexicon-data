@@ -1,0 +1,7 @@
+# SF-370 -s root noun *albits mapped to noun.root.s.
+id: gem-pro/albits-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/albits (2026-10-01 extract)" }
+    review: { status: imported }

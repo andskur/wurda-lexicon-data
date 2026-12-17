@@ -1,0 +1,78 @@
+# SF-372 gem-conj-wk1-j verb *uzbugjaną: verb.wk.1 present + dental-syncopated past overrides.
+id: gem-pro/uzbugjana-1
+changes:
+  - op: class.set
+    class: "verb.wk.1"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzbuhtēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Tense=Past|VerbForm=Part"
+        form: "uzbugidaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzbugjaną (2026-10-01 extract)" }

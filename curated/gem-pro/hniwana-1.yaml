@@ -1,0 +1,26 @@
+# SF-372 / SF-376 labiovelar Verner past_indc_stem 'hnig' for *hnīwaną.
+id: gem-pro/hniwana-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "hnigū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnīwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "hnigudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnīwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "hnigum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnīwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "hnigud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnīwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "hnigun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnīwaną (2026-10-01 extract)" }

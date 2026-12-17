@@ -1,0 +1,14 @@
+# SF-371 irregular/lexical comparative and superlative for *mikilaz.
+id: gem-pro/mikilaz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Degree=Cmp"
+        form: "maizô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mikilaz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Degree=Sup"
+        form: "maistaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mikilaz (2026-10-01 extract)" }

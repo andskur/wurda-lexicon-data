@@ -1,0 +1,78 @@
+# SF-372 gem-conj-wk1-j verb *frawurkijaną: verb.wk.1 present + dental-syncopated past overrides.
+id: gem-pro/frawurkijana-1
+changes:
+  - op: class.set
+    class: "verb.wk.1"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "frawurhtēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Tense=Past|VerbForm=Part"
+        form: "frawurkidaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frawurkijaną (2026-10-01 extract)" }

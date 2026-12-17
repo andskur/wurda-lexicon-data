@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *uberwahsijaną: stems[0] includes template j='ij'.
+id: gem-pro/uberwahsijana-1
+changes:
+  - op: stems.set
+    stems: ["uberwahsij", "uberwōhs", "uberwōhs", "uberwahs"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uberwahsijaną (2026-10-01 extract)" }
+    review: { status: imported }

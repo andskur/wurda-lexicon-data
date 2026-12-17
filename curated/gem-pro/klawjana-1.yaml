@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *klawjaną: stems[0] includes template j='j'.
+id: gem-pro/klawjana-1
+changes:
+  - op: stems.set
+    stems: ["klawj", "klōw", "klōw", "klaw"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/klawjaną (2026-10-01 extract)" }
+    review: { status: imported }

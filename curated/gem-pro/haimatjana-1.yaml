@@ -1,0 +1,78 @@
+# SF-372 gem-conj-wk1-j verb *haimatjaną: verb.wk.1 present + dental-syncopated past overrides.
+id: gem-pro/haimatjana-1
+changes:
+  - op: class.set
+    class: "verb.wk.1"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "haimastēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Tense=Past|VerbForm=Part"
+        form: "haimatidaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/haimatjaną (2026-10-01 extract)" }

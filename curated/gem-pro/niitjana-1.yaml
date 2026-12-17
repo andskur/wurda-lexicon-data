@@ -1,0 +1,78 @@
+# SF-372 gem-conj-wk1-j verb *niitjaną: verb.wk.1 present + dental-syncopated past overrides.
+id: gem-pro/niitjana-1
+changes:
+  - op: class.set
+    class: "verb.wk.1"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "niistēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Tense=Past|VerbForm=Part"
+        form: "niitidaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/niitjaną (2026-10-01 extract)" }

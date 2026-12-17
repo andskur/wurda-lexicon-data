@@ -1,0 +1,34 @@
+# SF-370 -s root noun *ēbanþs mapped to noun.root.s.
+id: gem-pro/ebanths-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ēbanþs (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Dat|Number=Plur"
+        form: "ēbundumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ēbanþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Sing"
+        form: "ēbundi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ēbanþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Plur"
+        form: "ēbundǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ēbanþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Sing"
+        form: "ēbundiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ēbanþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Plur"
+        form: "ēbundumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ēbanþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Sing"
+        form: "ēbundē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ēbanþs (2026-10-01 extract)" }

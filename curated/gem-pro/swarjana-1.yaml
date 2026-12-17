@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *swarjaną: stems[0] includes template j='j'.
+id: gem-pro/swarjana-1
+changes:
+  - op: stems.set
+    stems: ["swarj", "swōr", "swōr", "swur"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/swarjaną (2026-10-01 extract)" }
+    review: { status: imported }

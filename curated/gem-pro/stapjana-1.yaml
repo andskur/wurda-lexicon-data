@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *stapjaną: stems[0] includes template j='j'.
+id: gem-pro/stapjana-1
+changes:
+  - op: stems.set
+    stems: ["stapj", "stōp", "stōp", "stap"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/stapjaną (2026-10-01 extract)" }
+    review: { status: imported }

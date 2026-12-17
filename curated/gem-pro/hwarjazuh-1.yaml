@@ -1,0 +1,132 @@
+# SF-373 enclitic determiner *hwarjazuh modeled under pron.full
+# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing: hwarjasuh, -isuh (SF-426)
+# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing: hwarjasuh, -isuh (SF-426)
+id: gem-pro/hwarjazuh-1
+changes:
+  - op: class.set
+    class: "pron.full"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Plur"
+        form: "hwarjōzuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Sing"
+        form: "hwarjǭhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Plur"
+        form: "hwarjanzuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Sing"
+        form: "hwarjanǭhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Plur"
+        form: "hwarjōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Sing"
+        form: "hwarjahw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Plur"
+        form: "hwarjaimazuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Sing"
+        form: "hwarjaizōiuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Plur"
+        form: "hwarjaimazuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Sing"
+        form: "hwarjammaihw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Plur"
+        form: "hwarjaimazuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Sing"
+        form: "hwarjammaihw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Plur"
+        form: "hwarjaizǫ̂hw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Sing"
+        form: "hwarjaizōzuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Plur"
+        form: "hwarjaizǫ̂hw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Sing"
+        form: "hwarjasuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Plur"
+        form: "hwarjaizǫ̂hw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Sing"
+        form: "hwarjasuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Plur"
+        form: "hwarjaimizuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Sing"
+        form: "hwarjaizōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Plur"
+        form: "hwarjaimizuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Sing"
+        form: "hwarjanōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Plur"
+        form: "hwarjaimizuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Sing"
+        form: "hwarjanōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Fem|Number=Plur"
+        form: "hwarjôzuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Fem|Number=Sing"
+        form: "hwarjōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Plur"
+        form: "hwarjaihw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Sing"
+        form: "hwarjazuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Plur"
+        form: "hwarjōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Sing"
+        form: "hwarjahw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwarjazuh (2026-10-01 extract)" }

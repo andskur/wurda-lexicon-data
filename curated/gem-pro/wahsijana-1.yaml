@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *wahsijaną: stems[0] includes template j='ij'.
+id: gem-pro/wahsijana-1
+changes:
+  - op: stems.set
+    stems: ["wahsij", "wōhs", "wōhs", "wahs"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wahsijaną (2026-10-01 extract)" }
+    review: { status: imported }

@@ -1,0 +1,254 @@
+# SF-371 *arniz (-iz headword with a/ja declension in 2026-10-01 extract).
+# Additional variant(s) on Case=Acc|Gender=Neut|Number=Sing|Strength=Strong: arnją, -atō (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing|Strength=Strong: arnjas, -is (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing|Strength=Strong: arnjas, -is (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Nom|Gender=Neut|Number=Sing|Strength=Strong: arnją, -atō (curated.rs stores 1 form/slot; SF-426)
+id: gem-pro/arniz-1
+changes:
+  - op: class.set
+    class: "adj.i"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "arnjōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "arnjōnunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "arnjǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "arnjōnų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "arnjanz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "arnjanunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "arnjanǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "arnjanų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "arnjō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "arnjōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "arnją"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "arnjô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "arnjaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "arnjōmaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "arnjaizōi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "arnjōni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "arnjaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "arnjammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "arnjammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "arnjini"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "arnjaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "arnjammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "arnjammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "arnjini"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "arnjaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "arnjōnǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "arnjaizōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "arnjōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "arnjaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "arnjanǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "arnjas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "arnjiniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "arnjaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "arnjanǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "arnjas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "arnjiniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "arnjaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "arnjōmiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "arnjaizō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "arnjōnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "arnjaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "arnjammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "arnjanō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "arnjinē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "arnjaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "arnjammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "arnjanō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "arnjinē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "arnjôz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "arnjōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "arnjō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "arnjǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "arnjai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "arnjaniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "arnjaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "arnjô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "arnjō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "arnjōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "arnją"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "arnjô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arniz (2026-10-01 extract)" }

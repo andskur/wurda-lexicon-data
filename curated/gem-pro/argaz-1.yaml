@@ -1,0 +1,14 @@
+# SF-371 irregular/lexical comparative and superlative for *argaz.
+id: gem-pro/argaz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Degree=Cmp"
+        form: "argōzô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/argaz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Degree=Sup"
+        form: "argōstaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/argaz (2026-10-01 extract)" }

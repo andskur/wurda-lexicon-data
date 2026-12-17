@@ -1,0 +1,70 @@
+# SF-373 pronoun/determiner paradigm for *bai (cross-checked with ProtoGermanicDictionary/Services/Inflections/IrregularDeterminers.swift:13-23)
+id: gem-pro/bai-1
+changes:
+  - op: class.set
+    class: "pron.full"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Plur"
+        form: "bai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Fem|Number=Plur"
+        form: "bōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Plur"
+        form: "bō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Plur"
+        form: "banz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Plur"
+        form: "bōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Plur"
+        form: "bō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Plur"
+        form: "bajjǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Plur"
+        form: "bajjǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Plur"
+        form: "bajjǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Plur"
+        form: "baimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Plur"
+        form: "baimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Plur"
+        form: "baimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Plur"
+        form: "baimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Plur"
+        form: "baimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Plur"
+        form: "baimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bai (2026-10-01 extract)" }

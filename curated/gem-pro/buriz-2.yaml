@@ -1,0 +1,10 @@
+# SF-370 light i-stem Gen Plur -jǫ̂ override for *buriz.
+id: gem-pro/buriz-2
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Gen|Number=Plur"
+        form: "burjǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/buriz (2026-10-01 extract)" }

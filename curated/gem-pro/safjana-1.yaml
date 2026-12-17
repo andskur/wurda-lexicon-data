@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *safjaną: stems[0] includes template j='j'.
+id: gem-pro/safjana-1
+changes:
+  - op: stems.set
+    stems: ["safj", "sōf", "sōb", "sab"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/safjaną (2026-10-01 extract)" }
+    review: { status: imported }

@@ -17,6 +17,4 @@ matching each permanent ID `<lang>/<slug>-<n>` in `ids/<lang>.tsv`.
   a valid `YYYY-MM-DD` date.
 - Stale changes whose upstream target no longer matches are not applied and are recorded
   in the build report.
-- Pull requests are the review mechanism. Per-lemma inflection overrides queued from
-  morphology testing (`SF-370`/`SF-371`) will be added once `SF-381` integrates
-  morphology verification and Andrew signs off.
+- Pull requests are the review mechanism. In `SF-436`, initial Proto-Germanic inflection overrides queued from `SF-370`..`SF-373` (`193` per-entry YAML files in `curated/gem-pro/<slug>-<n>.yaml`) were populated with `review: { status: imported }` pending human/expert verification before `SF-384`.

@@ -1,0 +1,7 @@
+# SF-370 -s root noun *hnuts mapped to noun.root.s.
+id: gem-pro/hnuts-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnuts (2026-10-01 extract)" }
+    review: { status: imported }

@@ -1,0 +1,210 @@
+# SF-372 gem-conj-wk-nosuff verb *brūkaną modeled via verb.irreg full paradigm.
+id: gem-pro/brukana-1
+changes:
+  - op: class.set
+    class: "verb.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: full_table
+        slot: "Mood=Imp|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkadiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkid"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkandau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūk"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkadau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkadiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkamaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "brūkandai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkid"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "brūkandai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkandi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "brūkandai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "brūkai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkizi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "brūkazai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkidi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "brūkadai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkaiw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkaidiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkaim"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "brūkaindau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkaid"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "brūkaindau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkain"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "brūkaindau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkaų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkaiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "brūkaizau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brūhtēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "brūkai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "brūkaidau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Tense=Past|VerbForm=Part"
+        form: "brūhtaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Tense=Pres|VerbForm=Part"
+        form: "brūkandz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brūkaną (2026-10-01 extract)" }

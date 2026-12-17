@@ -1,0 +1,210 @@
+# SF-372 gem-conj-wk-nosuff verb *būaną modeled via verb.irreg full paradigm.
+id: gem-pro/buana-1
+changes:
+  - op: class.set
+    class: "verb.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: full_table
+        slot: "Mood=Imp|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būadiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būid"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būandau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "bū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būadau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būadiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būamaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "būandai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būid"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "būandai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būandi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "būandai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "būai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būizi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "būazai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būidi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "būadai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būaiw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būaidiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būaim"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "būaindau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būaid"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "būaindau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būain"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "būaindau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būaų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būaiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "būaizau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "būdēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "būai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"
+        form: "būaidau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Tense=Past|VerbForm=Part"
+        form: "būdaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Tense=Pres|VerbForm=Part"
+        form: "būandz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/būaną (2026-10-01 extract)" }

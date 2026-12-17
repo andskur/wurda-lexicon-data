@@ -1,0 +1,7 @@
+# SF-373 / SF-426: Wiktionary tags *selbaz a-stem (60 strong+weak slots), whereas PronounInflectionData.swift:93-108 only stored 30 strong slots.
+id: gem-pro/selbaz-1
+changes:
+  - op: class.set
+    class: "adj.a"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/selbaz (2026-10-01 extract)" }
+    review: { status: imported }

@@ -1,0 +1,14 @@
+# SF-371 irregular/lexical comparative and superlative for *ubilaz.
+id: gem-pro/ubilaz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Degree=Cmp"
+        form: "wirsizô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ubilaz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Degree=Sup"
+        form: "wirsistaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ubilaz (2026-10-01 extract)" }

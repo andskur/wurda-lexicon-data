@@ -1,0 +1,240 @@
+# SF-371 u-stem labiovelar/raising overrides for *ganhuz.
+# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing|Strength=Strong: ganhwijas, ganhwīs (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing|Strength=Strong: ganhwijas, ganhwīs (curated.rs stores 1 form/slot; SF-426)
+id: gem-pro/ganhuz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "ganhwijōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "ganhwijōnunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "ganhwijǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "ganhwijōnų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "ganhwijanz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "ganhwijanunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "ganhwijanǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "ganhwijanų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "ganhwijō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "ganhwijōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "ganhwijô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "ganhwijaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "ganhwijōmaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "ganhwijaizōi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "ganhwijōni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "ganhwijaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "ganhwijammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "ganhwijammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "ganhwīni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "ganhwijaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "ganhwijammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "ganhwijammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "ganhwīni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "ganhwijaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "ganhwijōnǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "ganhwijaizōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "ganhwijōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "ganhwijaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "ganhwijanǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "ganhwijas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "ganhwīniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "ganhwijaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "ganhwijanǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "ganhwijas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "ganhwīniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "ganhwijaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "ganhwijōmiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "ganhwijaizō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "ganhwijōnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "ganhwijaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "ganhwijammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "ganhwijanō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "ganhwīnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "ganhwijaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "ganhwijammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "ganhwijanō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "ganhwīnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "ganhwijôz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "ganhwijōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "ganhwī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "ganhwijǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "ganhwijai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "ganhwijaniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "ganhuz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "ganhwijô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "ganhwijō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "ganhwijōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "ganhwijô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ganhuz (2026-10-01 extract)" }

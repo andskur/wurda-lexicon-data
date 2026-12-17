@@ -1,0 +1,78 @@
+# SF-372 gem-conj-wk1-j verb *gasōkijaną: verb.wk.1 present + dental-syncopated past overrides.
+id: gem-pro/gasokijana-1
+changes:
+  - op: class.set
+    class: "verb.wk.1"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasōhtēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Tense=Past|VerbForm=Part"
+        form: "gasōkidaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasōkijaną (2026-10-01 extract)" }

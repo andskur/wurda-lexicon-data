@@ -1,0 +1,14 @@
+# SF-371 irregular/lexical comparative and superlative for *armaz.
+id: gem-pro/armaz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Degree=Cmp"
+        form: "armōzô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/armaz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Degree=Sup"
+        form: "armōstaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/armaz (2026-10-01 extract)" }

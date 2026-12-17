@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *raþjaną: stems[0] includes template j='j'.
+id: gem-pro/rathjana-1
+changes:
+  - op: stems.set
+    stems: ["raþj", "rōþ", "rōd", "rad"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/raþjaną (2026-10-01 extract)" }
+    review: { status: imported }

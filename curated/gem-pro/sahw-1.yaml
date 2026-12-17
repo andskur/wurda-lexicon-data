@@ -1,0 +1,134 @@
+# SF-373 / SF-426: *sahw is attested only in ProtoGermanicDictionary@6879580 and absent from Wiktionary.
+# Needs Andrew/expert verification on SF-426 before release sign-off.
+id: gem-pro/sahw-1
+changes:
+  - op: entry.add
+    lemma: "sahw"
+    pos: pron
+    class: "pron.full"
+    senses: []
+    sources: [{ work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }]
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Sing"
+        form: "sahw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Fem|Number=Sing"
+        form: "sōhw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Sing"
+        form: "þatuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Sing"
+        form: "þanǭhw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Sing"
+        form: "þǭhw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Sing"
+        form: "þatuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Sing"
+        form: "þasuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Sing"
+        form: "þaizōzuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Sing"
+        form: "þasuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Sing"
+        form: "þammaihw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Sing"
+        form: "þaizōihw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Sing"
+        form: "þammaihw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Sing"
+        form: "þanōhw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Sing"
+        form: "þaizōhw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Sing"
+        form: "þanōhw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Plur"
+        form: "þaihw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Fem|Number=Plur"
+        form: "þôzuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Plur"
+        form: "þōhw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Plur"
+        form: "þanzuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Plur"
+        form: "þōzuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Plur"
+        form: "þōhw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Plur"
+        form: "þaizǫ̂hw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Plur"
+        form: "þaizǫ̂hw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Plur"
+        form: "þaizǫ̂hw"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Plur"
+        form: "þaimazuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Plur"
+        form: "þaimazuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Plur"
+        form: "þaimazuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Plur"
+        form: "þaimizuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Plur"
+        form: "þaimizuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Plur"
+        form: "þaimizuh"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:61-76" }

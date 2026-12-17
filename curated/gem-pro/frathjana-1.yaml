@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *fraþjaną: stems[0] includes template j='j'.
+id: gem-pro/frathjana-1
+changes:
+  - op: stems.set
+    stems: ["fraþj", "frōþ", "frōd", "frad"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/fraþjaną (2026-10-01 extract)" }
+    review: { status: imported }

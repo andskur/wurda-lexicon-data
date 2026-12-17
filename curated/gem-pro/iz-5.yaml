@@ -1,0 +1,130 @@
+# SF-373 pronoun/determiner paradigm for *iz (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:109-124)
+id: gem-pro/iz-5
+changes:
+  - op: class.set
+    class: "pron.full"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Sing"
+        form: "iz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Fem|Number=Sing"
+        form: "sī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Sing"
+        form: "it"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Sing"
+        form: "inǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Sing"
+        form: "ijǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Sing"
+        form: "it"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Sing"
+        form: "es"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Sing"
+        form: "ezōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Sing"
+        form: "es"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Sing"
+        form: "immai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Sing"
+        form: "ezōi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Sing"
+        form: "immai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Sing"
+        form: "inō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Sing"
+        form: "ezō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Sing"
+        form: "inō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Plur"
+        form: "īz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Fem|Number=Plur"
+        form: "ijôz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Plur"
+        form: "ijō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Plur"
+        form: "inz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Plur"
+        form: "ijōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Plur"
+        form: "ijō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Plur"
+        form: "ezǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Plur"
+        form: "ezǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Plur"
+        form: "ezǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Plur"
+        form: "imaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Plur"
+        form: "imaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Plur"
+        form: "imaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Plur"
+        form: "imiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Plur"
+        form: "imiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Plur"
+        form: "imiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/iz (2026-10-01 extract)" }

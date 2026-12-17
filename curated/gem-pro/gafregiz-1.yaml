@@ -1,0 +1,254 @@
+# SF-371 *gafrēgiz (-iz headword with a/ja declension in 2026-10-01 extract).
+# Additional variant(s) on Case=Acc|Gender=Neut|Number=Sing|Strength=Strong: gafrēgą, -atō (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing|Strength=Strong: gafrēgas, -is (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing|Strength=Strong: gafrēgas, -is (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Nom|Gender=Neut|Number=Sing|Strength=Strong: gafrēgą, -atō (curated.rs stores 1 form/slot; SF-426)
+id: gem-pro/gafregiz-1
+changes:
+  - op: class.set
+    class: "adj.i"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "gafrēgōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "gafrēgōnunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "gafrēgǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "gafrēgōnų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "gafrēganz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "gafrēganunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "gafrēganǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "gafrēganų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "gafrēgō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "gafrēgōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "gafrēgą"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "gafrēgô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "gafrēgaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "gafrēgōmaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "gafrēgaizōi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "gafrēgōni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "gafrēgaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "gafrēgammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "gafrēgammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "gafrēgini"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "gafrēgaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "gafrēgammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "gafrēgammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "gafrēgini"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "gafrēgaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "gafrēgōnǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "gafrēgaizōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "gafrēgōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "gafrēgaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "gafrēganǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "gafrēgas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "gafrēginiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "gafrēgaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "gafrēganǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "gafrēgas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "gafrēginiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "gafrēgaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "gafrēgōmiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "gafrēgaizō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "gafrēgōnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "gafrēgaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "gafrēgammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "gafrēganō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "gafrēginē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "gafrēgaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "gafrēgammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "gafrēganō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "gafrēginē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "gafrēgôz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "gafrēgōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "gafrēgō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "gafrēgǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "gafrēgai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "gafrēganiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "gafrēgaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "gafrēgô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "gafrēgō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "gafrēgōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "gafrēgą"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "gafrēgô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gafrēgiz (2026-10-01 extract)" }

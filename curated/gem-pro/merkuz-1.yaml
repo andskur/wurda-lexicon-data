@@ -1,0 +1,240 @@
+# SF-371 u-stem labiovelar/raising overrides for *merkuz.
+# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing|Strength=Strong: mirkwijas, -īs (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing|Strength=Strong: mirkwijas, -īs (curated.rs stores 1 form/slot; SF-426)
+id: gem-pro/merkuz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "mirkwijōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "mirkwijōnunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "mirkwijǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "mirkwijōnų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "mirkwijanz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "mirkwijanunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "mirkwijanǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "mirkwijanų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "mirkwijō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "mirkwijōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "mirkwijô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "mirkwijaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "mirkwijōmaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "mirkwijaizōi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "mirkwijōni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "mirkwijaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "mirkwijammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "mirkwijammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "mirkwīni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "mirkwijaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "mirkwijammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "mirkwijammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "mirkwīni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "mirkwijaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "mirkwijōnǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "mirkwijaizōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "mirkwijōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "mirkwijaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "mirkwijanǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "mirkwijas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "mirkwīniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "mirkwijaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "mirkwijanǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "mirkwijas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "mirkwīniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "mirkwijaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "mirkwijōmiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "mirkwijaizō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "mirkwijōnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "mirkwijaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "mirkwijammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "mirkwijanō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "mirkwīnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "mirkwijaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "mirkwijammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "mirkwijanō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "mirkwīnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "mirkwijôz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "mirkwijōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "mirkwī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "mirkwijǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "mirkwijai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "mirkwijaniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "merkuz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "mirkwijô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "mirkwijō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "mirkwijōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "mirkwijô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/merkuz (2026-10-01 extract)" }

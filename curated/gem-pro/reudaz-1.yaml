@@ -1,0 +1,14 @@
+# SF-371 irregular/lexical comparative and superlative for *reudaz.
+id: gem-pro/reudaz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Degree=Cmp"
+        form: "reudōzô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/reudaz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Degree=Sup"
+        form: "reudōstaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/reudaz (2026-10-01 extract)" }

@@ -1,0 +1,54 @@
+# SF-370 -s root noun *mūs mapped to noun.root.s.
+id: gem-pro/mus-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mūs (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Acc|Number=Plur"
+        form: "mūsunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Number=Sing"
+        form: "mūsų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Plur"
+        form: "mūsumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Sing"
+        form: "mūsi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Plur"
+        form: "mūsǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Sing"
+        form: "mūsiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Plur"
+        form: "mūsumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Sing"
+        form: "mūsē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Number=Plur"
+        form: "mūsiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Voc|Number=Plur"
+        form: "mūsiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Voc|Number=Sing"
+        form: "mūs"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mūs (2026-10-01 extract)" }

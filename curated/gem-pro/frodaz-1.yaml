@@ -1,0 +1,14 @@
+# SF-371 irregular/lexical comparative and superlative for *frōdaz.
+id: gem-pro/frodaz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Degree=Cmp"
+        form: "frōdōzô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frōdaz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Degree=Sup"
+        form: "frōdōstaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frōdaz (2026-10-01 extract)" }

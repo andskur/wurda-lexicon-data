@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *skaþjaną: stems[0] includes template j='j'.
+id: gem-pro/skathjana-1
+changes:
+  - op: stems.set
+    stems: ["skaþj", "skōd", "skōd", "skad"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skaþjaną (2026-10-01 extract)" }
+    review: { status: imported }

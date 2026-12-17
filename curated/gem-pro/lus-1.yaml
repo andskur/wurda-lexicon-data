@@ -1,0 +1,54 @@
+# SF-370 -s root noun *lūs mapped to noun.root.s.
+id: gem-pro/lus-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lūs (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Acc|Number=Plur"
+        form: "lūsunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Number=Sing"
+        form: "lūsų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Plur"
+        form: "lūsumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Sing"
+        form: "lūsi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Plur"
+        form: "lūsǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Sing"
+        form: "lūsiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Plur"
+        form: "lūsumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Sing"
+        form: "lūsē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Number=Plur"
+        form: "lūsiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Voc|Number=Plur"
+        form: "lūsiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lūs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Voc|Number=Sing"
+        form: "lūs"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lūs (2026-10-01 extract)" }

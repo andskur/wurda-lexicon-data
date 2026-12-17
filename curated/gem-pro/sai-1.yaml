@@ -1,0 +1,132 @@
+# SF-373 pronoun/determiner paradigm for *saī (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:77-92)
+# Case=Acc|Gender=Masc|Number=Plur: Swift PronounInflectionData.swift:87 typo "þanzuh"; SF-426
+# Case=Acc|Gender=Fem|Number=Plur: Swift PronounInflectionData.swift:87 typo "þôzī"; SF-426
+id: gem-pro/sai-1
+changes:
+  - op: class.set
+    class: "pron.full"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Sing"
+        form: "saī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Fem|Number=Sing"
+        form: "sōī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Sing"
+        form: "þatī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Sing"
+        form: "þanǭī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Sing"
+        form: "þǭī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Sing"
+        form: "þatī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Sing"
+        form: "þasī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Sing"
+        form: "þaizōzī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Sing"
+        form: "þasī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Sing"
+        form: "þammaiī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Sing"
+        form: "þaizōiī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Sing"
+        form: "þammaiī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Sing"
+        form: "þanōī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Sing"
+        form: "þaizōī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Sing"
+        form: "þanōī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Plur"
+        form: "þaiī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Fem|Number=Plur"
+        form: "þôzī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Plur"
+        form: "þōī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Plur"
+        form: "þanzī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Plur"
+        form: "þōzī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Plur"
+        form: "þōī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Plur"
+        form: "þaizǫ̂ī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Plur"
+        form: "þaizǫ̂ī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Plur"
+        form: "þaizǫ̂ī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Plur"
+        form: "þaimazī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Plur"
+        form: "þaimazī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Plur"
+        form: "þaimazī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Plur"
+        form: "þaimizī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Plur"
+        form: "þaimizī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Plur"
+        form: "þaimizī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/saī (2026-10-01 extract)" }

@@ -1,0 +1,256 @@
+# SF-371 u-stem labiovelar/raising overrides for *kwerruz.
+# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing|Strength=Strong: kwirrijas, kwirrīs (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing|Strength=Strong: kwirrijas, kwirrīs (curated.rs stores 1 form/slot; SF-426)
+id: gem-pro/kwerruz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "kwirrijōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "kwirrijōnunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "kwirrijǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "kwirrijōnų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "kwirrijanz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "kwirrijanunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "kwirrijanǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "kwirrijanų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "kwirrijō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "kwirrijōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "kwirrijô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "kwirrijaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "kwirrijōmaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "kwirrijaizōi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "kwirrijōni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "kwirrijaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "kwirrijammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "kwirrijammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "kwirrīni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "kwirrijaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "kwirrijammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "kwirrijammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "kwirrīni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "kwirrijaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "kwirrijōnǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "kwirrijaizōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "kwirrijōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "kwirrijaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "kwirrijanǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "kwirrijas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "kwirrīniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "kwirrijaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "kwirrijanǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "kwirrijas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "kwirrīniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "kwirrijaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "kwirrijōmiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "kwirrijaizō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "kwirrijōnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "kwirrijaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "kwirrijammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "kwirrijanō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "kwirrīnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "kwirrijaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "kwirrijammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "kwirrijanō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "kwirrīnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "kwirrijôz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "kwirrijōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "kwirrī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "kwirrijǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "kwirrijai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "kwirrijaniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "kwerruz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "kwirrijô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "kwirrijō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "kwirrijōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "kwirrijô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Degree=Cmp"
+        form: "kwirrizô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Degree=Sup"
+        form: "kwirristaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Degree=Cmp"
+        form: "kwirrizô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Degree=Sup"
+        form: "kwirristaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerruz (2026-10-01 extract)" }
