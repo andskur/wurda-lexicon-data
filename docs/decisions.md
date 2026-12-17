@@ -37,3 +37,15 @@ This log records curated-data and source-catalog decisions in `wurda-lexicon-dat
 - **Reason:** Eliminates `64` of `80` baseline `morphology_error`s and `1,138` `form_difference`s (`4,593` down to `3,455` in Preview: `66` blocking errors, `0` `curated_invalid`, `0` `stale_changes`, `0` `unsourced_changes`) while preserving strict Wiktionary/`PGD` provenance, MIT/`SF-356` licensing clarity, `?` uncertainty markers, and unspoofed `imported` review status.
 - **Spec section:** `wurda-lexicon/docs/spec.md` (`Curated layer`, `Review status`, `Testing`), `SF-356`, `SF-370`..`SF-373`, `SF-376`, `SF-426`, `SF-436`
 - **PR:** https://github.com/andskur/wurda-lexicon-data/pull/7
+
+## 2026-12-17: SF-384 Draft Release Config and Asset Naming
+
+- **Question:** How should `config/build.toml` configure sibling suffix expansion and what filenames should the `SF-384` draft release bundle use?
+- **Options:**
+  1. Rely on builder default PGmc suffix fallbacks and rename uploaded draft assets to bare `gem-pro.*`.
+  2. Declare explicit `sibling_suffix_pairs` and `sibling_suffix_endings` in `config/build.toml`, keep canonical `wurda-lexicon-gem-pro-<version>.*` filenames matching `manifest.json` and `docs/spec.md`, and stage an unsigned GitHub draft release (`v2026.10.01-1-draft`) alongside `docs/release-notes-v2026.10.01-1-draft.md` and `docs/release-checklist.md`.
+- **Choice:** Option 2.
+- **Reason:** Removes dependence on the `SF-381` legacy suffix fallback in `config/build.toml` (`sibling_suffix_pairs = [["ijas", "īs"]]`, `sibling_suffix_endings = ["asuh", "as", "ą", "į", "ų"]`) while keeping `manifest.json` URLs and SHA-256 sums directly consistent with `wurda-lexicon-build` output. Preview build (`2026.10.01-1`, `--mode preview`) produced `5,760` entries, `7,784` senses, `178,223` forms, `66` blocking errors (`16` `morphology_error`, `48` `spelling_error`, `2` `dangling_target`), `3,455` `form_difference`, `4` `unmatched_id`, `1` `unmapped_record`, and `254` `unreviewed_change`; `--mode release` blocked immediately as expected on unreviewed `imported` entry `gem-pro/afteraz-1`.
+- **Spec section:** `wurda-lexicon/docs/spec.md` (`Releases`, `Manifest format`, `Builder config`), `SF-381`, `SF-384`, `SF-426`
+- **PR:** https://github.com/andskur/wurda-lexicon-data/pull/8
+

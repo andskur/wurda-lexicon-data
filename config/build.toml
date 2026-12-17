@@ -13,6 +13,8 @@ extract_content_sha256 = "6c077b266f5f9525e77803862c851be1493984c8f1e4d662a0ad76
 
 [language.gem-pro]
 pairings = ["gem-pro.elder-futhark"]
+sibling_suffix_pairs = [["ijas", "īs"]]
+sibling_suffix_endings = ["asuh", "as", "ą", "į", "ų"]
 
 [release]
 min_sdk = "0.1.0"
