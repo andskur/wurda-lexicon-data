@@ -1,0 +1,3 @@
+# Scholarly works catalog cited by curated lexicon facts.
+# Every `{ work: <key>, locator: <locator> }` source in `curated/` must match a key below.
+works: {}
