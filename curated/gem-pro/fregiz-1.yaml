@@ -1,0 +1,254 @@
+# SF-371 *frēgiz (-iz headword with a/ja declension in 2026-10-01 extract).
+# Additional variant(s) on Case=Acc|Gender=Neut|Number=Sing|Strength=Strong: frēgą, -atō (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing|Strength=Strong: frēgas, -is (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing|Strength=Strong: frēgas, -is (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Nom|Gender=Neut|Number=Sing|Strength=Strong: frēgą, -atō (curated.rs stores 1 form/slot; SF-426)
+id: gem-pro/fregiz-1
+changes:
+  - op: class.set
+    class: "adj.i"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "frēgōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "frēgōnunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "frēgǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "frēgōnų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "frēganz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "frēganunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "frēganǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "frēganų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "frēgō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "frēgōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "frēgą"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "frēgô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "frēgaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "frēgōmaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "frēgaizōi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "frēgōni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "frēgaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "frēgammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "frēgammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "frēgini"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "frēgaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "frēgammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "frēgammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "frēgini"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "frēgaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "frēgōnǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "frēgaizōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "frēgōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "frēgaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "frēganǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "frēgas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "frēginiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "frēgaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "frēganǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "frēgas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "frēginiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "frēgaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "frēgōmiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "frēgaizō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "frēgōnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "frēgaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "frēgammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "frēganō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "frēginē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "frēgaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "frēgammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "frēganō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "frēginē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "frēgôz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "frēgōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "frēgō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "frēgǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "frēgai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "frēganiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "frēgaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "frēgô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "frēgō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "frēgōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "frēgą"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "frēgô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/frēgiz (2026-10-01 extract)" }

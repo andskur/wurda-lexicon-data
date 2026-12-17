@@ -1,0 +1,7 @@
+# SF-370 -s root noun *erþōhnuts mapped to noun.root.s.
+id: gem-pro/erthohnuts-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/erþōhnuts (2026-10-01 extract)" }
+    review: { status: imported }

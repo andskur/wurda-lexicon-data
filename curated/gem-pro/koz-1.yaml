@@ -1,0 +1,54 @@
+# SF-370 irregular consonant-stem noun *kōz paradigm from 2026-10-01 extract.
+id: gem-pro/koz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Acc|Number=Plur"
+        form: "kōnz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kōz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Number=Sing"
+        form: "kōǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kōz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Plur"
+        form: "kūmaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kōz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Sing"
+        form: "kūī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kōz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Plur"
+        form: "kūǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kōz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Sing"
+        form: "kūiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kōz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Plur"
+        form: "kūmiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kōz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Sing"
+        form: "kūē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kōz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Number=Plur"
+        form: "kōiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kōz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Number=Sing"
+        form: "kōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kōz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Voc|Number=Plur"
+        form: "kōiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kōz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Voc|Number=Sing"
+        form: "kō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kōz (2026-10-01 extract)" }

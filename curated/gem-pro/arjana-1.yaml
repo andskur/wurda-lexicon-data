@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *arjaną: stems[0] includes template j='j'.
+id: gem-pro/arjana-1
+changes:
+  - op: stems.set
+    stems: ["arj", "ear", "ear", "ar"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/arjaną (2026-10-01 extract)" }
+    review: { status: imported }

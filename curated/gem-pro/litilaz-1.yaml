@@ -1,0 +1,14 @@
+# SF-371 irregular/lexical comparative and superlative for *lītilaz.
+id: gem-pro/litilaz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Degree=Cmp"
+        form: "minnizô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lītilaz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Degree=Sup"
+        form: "minnistaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lītilaz (2026-10-01 extract)" }

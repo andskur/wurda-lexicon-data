@@ -1,0 +1,26 @@
+# SF-372 / SF-376 labiovelar Verner past_indc_stem 'sig' for *sīhwaną.
+id: gem-pro/sihwana-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "sigū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sīhwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "sigudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sīhwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "sigum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sīhwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "sigud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sīhwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "sigun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sīhwaną (2026-10-01 extract)" }

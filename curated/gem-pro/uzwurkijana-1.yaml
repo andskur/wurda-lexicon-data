@@ -1,0 +1,78 @@
+# SF-372 gem-conj-wk1-j verb *uzwurkijaną: verb.wk.1 present + dental-syncopated past overrides.
+id: gem-pro/uzwurkijana-1
+changes:
+  - op: class.set
+    class: "verb.wk.1"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "uzwurhtēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Tense=Past|VerbForm=Part"
+        form: "uzwurkidaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/uzwurkijaną (2026-10-01 extract)" }

@@ -1,0 +1,78 @@
+# SF-372 gem-conj-wk1-j verb *spīwatjaną: verb.wk.1 present + dental-syncopated past overrides.
+id: gem-pro/spiwatjana-1
+changes:
+  - op: class.set
+    class: "verb.wk.1"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "spīwastēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Tense=Past|VerbForm=Part"
+        form: "spīwatidaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/spīwatjaną (2026-10-01 extract)" }

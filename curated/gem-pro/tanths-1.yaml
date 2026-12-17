@@ -1,0 +1,34 @@
+# SF-370 -s root noun *tanþs mapped to noun.root.s.
+id: gem-pro/tanths-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/tanþs (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Dat|Number=Plur"
+        form: "tundumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/tanþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Sing"
+        form: "tundi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/tanþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Plur"
+        form: "tundǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/tanþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Sing"
+        form: "tundiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/tanþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Plur"
+        form: "tundumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/tanþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Sing"
+        form: "tundē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/tanþs (2026-10-01 extract)" }

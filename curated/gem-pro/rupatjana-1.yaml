@@ -1,0 +1,78 @@
+# SF-372 gem-conj-wk1-j verb *rupatjaną: verb.wk.1 present + dental-syncopated past overrides.
+id: gem-pro/rupatjana-1
+changes:
+  - op: class.set
+    class: "verb.wk.1"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "rupastēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Tense=Past|VerbForm=Part"
+        form: "rupatidaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rupatjaną (2026-10-01 extract)" }

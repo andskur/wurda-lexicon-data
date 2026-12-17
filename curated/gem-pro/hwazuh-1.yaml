@@ -1,0 +1,75 @@
+# SF-373 pronoun/determiner paradigm for *hwazuh (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:43-50)
+# Case=Acc|Gender=Fem|Number=Sing: Swift PronounInflectionData.swift:46 typo "hwōhw"; SF-426
+# Additional variant(s) on Case=Ins|Gender=Masc|Number=Sing: hwēhw, hwīhw, hwōhw (curated.rs stores 1 form/slot; SF-426)
+# Case=Ins|Gender=Masc|Number=Sing: Swift splits hwēhw Masc
+# Additional variant(s) on Case=Ins|Gender=Neut|Number=Sing: hwēhw, hwīhw, hwōhw (curated.rs stores 1 form/slot; SF-426)
+# Case=Ins|Gender=Neut|Number=Sing: Swift splits hwōhw Neut
+id: gem-pro/hwazuh-1
+changes:
+  - op: class.set
+    class: "pron.full"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Sing"
+        form: "hwazuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Fem|Number=Sing"
+        form: "hwōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Sing"
+        form: "hwatuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Sing"
+        form: "hwanǭhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Sing"
+        form: "hwǭhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Sing"
+        form: "hwatuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Sing"
+        form: "hwesuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Sing"
+        form: "hwezōzuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Sing"
+        form: "hwesuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Sing"
+        form: "hwammaihw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Sing"
+        form: "hwezōihw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Sing"
+        form: "hwammaihw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Sing"
+        form: "hwēhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Sing"
+        form: "hwezōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Sing"
+        form: "hwōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwazuh (2026-10-01 extract)" }

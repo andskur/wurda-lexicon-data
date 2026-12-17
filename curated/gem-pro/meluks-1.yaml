@@ -1,0 +1,7 @@
+# SF-370 -s root noun *meluks mapped to noun.root.s.
+id: gem-pro/meluks-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/meluks (2026-10-01 extract)" }
+    review: { status: imported }

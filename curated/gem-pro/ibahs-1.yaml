@@ -1,0 +1,7 @@
+# SF-370 -s root noun *ibahs mapped to noun.root.s.
+id: gem-pro/ibahs-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ibahs (2026-10-01 extract)" }
+    review: { status: imported }

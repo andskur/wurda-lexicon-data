@@ -1,0 +1,11 @@
+# SF-372 dual-template *waldaną mapped to verb.st.7 (irregular wulþ- preterite variants tracked for multi-form support on SF-426).
+id: gem-pro/waldana-1
+changes:
+  - op: class.set
+    class: "verb.st.7"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/waldaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: stems.set
+    stems: ["wald", "wewald", "wewald", "wald"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/waldaną (2026-10-01 extract)" }
+    review: { status: imported }

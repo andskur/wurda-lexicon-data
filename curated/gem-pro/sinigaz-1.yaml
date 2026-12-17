@@ -1,0 +1,14 @@
+# SF-371 irregular/lexical comparative and superlative for *sinīgaz.
+id: gem-pro/sinigaz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Degree=Cmp"
+        form: "sinizô"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/ComparisonService.swift:108-111" }
+      - kind: form
+        slot: "Degree=Sup"
+        form: "sinistaz"
+        source: { work: pgd, locator: "ProtoGermanicDictionary/Services/Inflections/ComparisonService.swift:108-111" }

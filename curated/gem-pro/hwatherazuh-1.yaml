@@ -1,0 +1,132 @@
+# SF-373 enclitic determiner *hwaþerazuh modeled under pron.full
+# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing: hwaþerasuh, -isuh (SF-426)
+# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing: hwaþerasuh, -isuh (SF-426)
+id: gem-pro/hwatherazuh-1
+changes:
+  - op: class.set
+    class: "pron.full"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Plur"
+        form: "hwaþerōzuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Sing"
+        form: "hwaþerǭhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Plur"
+        form: "hwaþeranzuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Sing"
+        form: "hwaþeranǭhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Plur"
+        form: "hwaþerōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Sing"
+        form: "hwaþerahw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Plur"
+        form: "hwaþeraimazuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Sing"
+        form: "hwaþeraizōiuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Plur"
+        form: "hwaþeraimazuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Sing"
+        form: "hwaþerammaihw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Plur"
+        form: "hwaþeraimazuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Sing"
+        form: "hwaþerammaihw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Plur"
+        form: "hwaþeraizǫ̂hw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Sing"
+        form: "hwaþeraizōzuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Plur"
+        form: "hwaþeraizǫ̂hw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Sing"
+        form: "hwaþerasuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Plur"
+        form: "hwaþeraizǫ̂hw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Sing"
+        form: "hwaþerasuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Plur"
+        form: "hwaþeraimizuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Sing"
+        form: "hwaþeraizōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Plur"
+        form: "hwaþeraimizuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Sing"
+        form: "hwaþeranōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Plur"
+        form: "hwaþeraimizuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Sing"
+        form: "hwaþeranōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Fem|Number=Plur"
+        form: "hwaþerôzuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Fem|Number=Sing"
+        form: "hwaþerōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Plur"
+        form: "hwaþeraihw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Sing"
+        form: "hwaþerazuh"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Plur"
+        form: "hwaþerōhw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Sing"
+        form: "hwaþerahw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hwaþerazuh (2026-10-01 extract)" }

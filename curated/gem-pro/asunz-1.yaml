@@ -1,0 +1,54 @@
+# SF-370 irregular consonant-stem noun *asunz paradigm from 2026-10-01 extract.
+id: gem-pro/asunz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Acc|Number=Plur"
+        form: "asnunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/asunz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Number=Sing"
+        form: "asnų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/asunz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Plur"
+        form: "asnumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/asunz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Sing"
+        form: "asni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/asunz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Plur"
+        form: "asnǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/asunz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Sing"
+        form: "asniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/asunz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Plur"
+        form: "asnumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/asunz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Sing"
+        form: "asnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/asunz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Number=Plur"
+        form: "asniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/asunz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Number=Sing"
+        form: "asunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/asunz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Voc|Number=Plur"
+        form: "asniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/asunz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Voc|Number=Sing"
+        form: "asų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/asunz (2026-10-01 extract)" }

@@ -1,0 +1,127 @@
+# SF-373 pronoun/determiner paradigm for *hiz (cross-checked with ProtoGermanicDictionary/Services/Inflections/IrregularDeterminers.swift:42-59)
+# Case=Nom|Gender=Fem|Number=Sing is omitted rather than asserting plain "hijō" over Wiktionary's uncertain "hijō?" (SF-426).
+id: gem-pro/hiz-1
+changes:
+  - op: class.set
+    class: "pron.full"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Sing"
+        form: "hiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Sing"
+        form: "hit"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Sing"
+        form: "hinǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Sing"
+        form: "hijǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Sing"
+        form: "hit"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Sing"
+        form: "hes"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Sing"
+        form: "hezōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Sing"
+        form: "hes"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Sing"
+        form: "himmai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Sing"
+        form: "hezōi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Sing"
+        form: "himmai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Sing"
+        form: "hinō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Sing"
+        form: "hezō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Sing"
+        form: "hinō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Masc|Number=Plur"
+        form: "hīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Fem|Number=Plur"
+        form: "hijōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Nom|Gender=Neut|Number=Plur"
+        form: "hijō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Masc|Number=Plur"
+        form: "hinz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Fem|Number=Plur"
+        form: "hijōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Acc|Gender=Neut|Number=Plur"
+        form: "hijō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Masc|Number=Plur"
+        form: "hezǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Fem|Number=Plur"
+        form: "hezǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Gen|Gender=Neut|Number=Plur"
+        form: "hezǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Masc|Number=Plur"
+        form: "himaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Fem|Number=Plur"
+        form: "himaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Dat|Gender=Neut|Number=Plur"
+        form: "himaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Masc|Number=Plur"
+        form: "himiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Fem|Number=Plur"
+        form: "himiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Case=Ins|Gender=Neut|Number=Plur"
+        form: "himiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hiz (2026-10-01 extract)" }

@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *gaskapjaną: stems[0] includes template j='j'.
+id: gem-pro/gaskapjana-1
+changes:
+  - op: stems.set
+    stems: ["gaskapj", "gaskōp", "gaskōp", "gaskap"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gaskapjaną (2026-10-01 extract)" }
+    review: { status: imported }

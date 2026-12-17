@@ -1,0 +1,7 @@
+# SF-370 -s root noun *Hildirīks mapped to noun.root.s.
+id: gem-pro/hildiriks-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/Hildirīks (2026-10-01 extract)" }
+    review: { status: imported }

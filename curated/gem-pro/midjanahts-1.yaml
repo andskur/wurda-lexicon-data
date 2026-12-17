@@ -1,0 +1,7 @@
+# SF-370 -s root noun *midjanahts mapped to noun.root.s.
+id: gem-pro/midjanahts-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/midjanahts (2026-10-01 extract)" }
+    review: { status: imported }

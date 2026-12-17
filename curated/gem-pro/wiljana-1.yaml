@@ -1,0 +1,106 @@
+# SF-372 irregular verb *wiljaną full paradigm from 2026-10-01 extract.
+id: gem-pro/wiljana-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "wilīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "wilīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "wilīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "wilīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "wilīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "wiljų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "wilīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "weldēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "wilī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Tense=Pres|VerbForm=Part"
+        form: "wiljandz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wiljaną (2026-10-01 extract)" }

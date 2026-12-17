@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *bidjaną: stems[0] includes template j='j'.
+id: gem-pro/bidjana-1
+changes:
+  - op: stems.set
+    stems: ["bidj", "bad", "bēd", "bed"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bidjaną (2026-10-01 extract)" }
+    review: { status: imported }

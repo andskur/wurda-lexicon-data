@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *gawjaną: stems[0] includes template j='j'.
+id: gem-pro/gawjana-1
+changes:
+  - op: stems.set
+    stems: ["gawj", "gōw", "gōw", "gaw"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gawjaną (2026-10-01 extract)" }
+    review: { status: imported }

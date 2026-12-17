@@ -1,0 +1,7 @@
+# SF-372 gem-conj-wk3-j verb *sagjaną mapped to verb.wk.3-j.
+id: gem-pro/sagjana-1
+changes:
+  - op: class.set
+    class: "verb.wk.3-j"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sagjaną (2026-10-01 extract)" }
+    review: { status: imported }

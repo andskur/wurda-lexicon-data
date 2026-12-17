@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *gahabjaną: stems[0] includes template j='j'.
+id: gem-pro/gahabjana-2
+changes:
+  - op: stems.set
+    stems: ["gahabj", "gahōf", "gahōb", "gahab"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gahabjaną (2026-10-01 extract, Etymology 2)" }
+    review: { status: imported }

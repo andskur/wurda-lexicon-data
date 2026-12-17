@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *ligjaną: stems[0] includes template j='j'.
+id: gem-pro/ligjana-1
+changes:
+  - op: stems.set
+    stems: ["ligj", "lag", "lēg", "leg"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/ligjaną (2026-10-01 extract)" }
+    review: { status: imported }

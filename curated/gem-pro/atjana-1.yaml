@@ -1,0 +1,78 @@
+# SF-372 gem-conj-wk1-j verb *-atjaną: verb.wk.1 present + dental-syncopated past overrides.
+id: gem-pro/atjana-1
+changes:
+  - op: class.set
+    class: "verb.wk.1"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "-astēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Tense=Past|VerbForm=Part"
+        form: "-atidaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/-atjaną (2026-10-01 extract)" }

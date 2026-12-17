@@ -1,0 +1,78 @@
+# SF-372 gem-conj-wk1-j verb *taikijaną: verb.wk.1 present + dental-syncopated past overrides.
+id: gem-pro/taikijana-1
+changes:
+  - op: class.set
+    class: "verb.wk.1"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēdū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēdudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēdum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēdud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēdun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēdīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēdīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēdīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēdīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēdīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēdį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēdīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "taihtēdī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Tense=Past|VerbForm=Part"
+        form: "taikidaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/taikijaną (2026-10-01 extract)" }

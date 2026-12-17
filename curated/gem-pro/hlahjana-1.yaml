@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *hlahjaną: stems[0] includes template j='j'.
+id: gem-pro/hlahjana-1
+changes:
+  - op: stems.set
+    stems: ["hlahj", "hlōh", "hlōg", "hlag"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hlahjaną (2026-10-01 extract)" }
+    review: { status: imported }

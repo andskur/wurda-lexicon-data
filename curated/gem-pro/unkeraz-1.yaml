@@ -1,0 +1,102 @@
+# SF-373 strong-only possessive *unkeraz (Wiktionary tags a-stem strong-only; PronounInflectionData.swift:24-38).
+id: gem-pro/unkeraz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: defective
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Acc|Gender=Neut|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Nom|Gender=Neut|Number=Sing|Strength=Weak"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Degree=Cmp"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Degree=Sup"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/unkeraz (2026-10-01 extract)" }

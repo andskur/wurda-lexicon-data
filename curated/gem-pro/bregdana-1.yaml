@@ -1,0 +1,10 @@
+# SF-372 / SF-376 irregular Past Ind 2s brahst for *bregdaną.
+id: gem-pro/bregdana-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "brahst"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bregdaną (2026-10-01 extract)" }

@@ -1,0 +1,7 @@
+# SF-372 j-present strong verb *bisitjaną: stems[0] includes template j='j'.
+id: gem-pro/bisitjana-1
+changes:
+  - op: stems.set
+    stems: ["bisitj", "bisat", "bisēt", "biset"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bisitjaną (2026-10-01 extract)" }
+    review: { status: imported }

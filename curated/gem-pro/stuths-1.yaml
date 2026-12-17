@@ -1,0 +1,34 @@
+# SF-370 -s root noun *stuþs mapped to noun.root.s.
+id: gem-pro/stuths-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/stuþs (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Dat|Number=Plur"
+        form: "studumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/stuþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Sing"
+        form: "studi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/stuþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Plur"
+        form: "studǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/stuþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Sing"
+        form: "studiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/stuþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Plur"
+        form: "studumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/stuþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Sing"
+        form: "studē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/stuþs (2026-10-01 extract)" }

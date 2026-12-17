@@ -1,0 +1,26 @@
+# SF-372 / SF-376 labiovelar Verner past_indc_stem 'sēg' for *sehwaną.
+id: gem-pro/sehwana-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "sēgū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sehwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "sēgudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sehwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "sēgum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sehwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "sēgud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sehwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "sēgun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sehwaną (2026-10-01 extract)" }

@@ -1,0 +1,26 @@
+# SF-372 / SF-376 labiovelar Verner past_indc_stem 'gasēg' for *gasehwaną.
+id: gem-pro/gasehwana-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasēgū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasehwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasēgudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasehwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasēgum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasehwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasēgud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasehwaną (2026-10-01 extract)" }
+      - kind: form
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "gasēgun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gasehwaną (2026-10-01 extract)" }

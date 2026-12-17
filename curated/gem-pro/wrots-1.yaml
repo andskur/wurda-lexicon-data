@@ -1,0 +1,34 @@
+# SF-370 -s root noun *wrōts mapped to noun.root.s.
+id: gem-pro/wrots-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wrōts (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Dat|Number=Plur"
+        form: "wurtumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wrōts (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Sing"
+        form: "wurti"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wrōts (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Plur"
+        form: "wurtǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wrōts (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Sing"
+        form: "wurtiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wrōts (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Plur"
+        form: "wurtumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wrōts (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Sing"
+        form: "wurtē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wrōts (2026-10-01 extract)" }

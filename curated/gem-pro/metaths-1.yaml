@@ -1,0 +1,34 @@
+# SF-370 -s root noun *metaþs mapped to noun.root.s.
+id: gem-pro/metaths-1
+changes:
+  - op: class.set
+    class: "noun.root.s"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/metaþs (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Dat|Number=Plur"
+        form: "metadumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/metaþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Sing"
+        form: "metadi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/metaþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Plur"
+        form: "metadǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/metaþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Sing"
+        form: "metadiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/metaþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Plur"
+        form: "metadumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/metaþs (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Sing"
+        form: "metadē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/metaþs (2026-10-01 extract)" }

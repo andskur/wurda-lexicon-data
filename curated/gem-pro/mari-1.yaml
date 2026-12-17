@@ -1,0 +1,10 @@
+# SF-370 light i-stem Gen Plur -jǫ̂ override for *mari.
+id: gem-pro/mari-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Gen|Number=Plur"
+        form: "marjǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mari (2026-10-01 extract)" }

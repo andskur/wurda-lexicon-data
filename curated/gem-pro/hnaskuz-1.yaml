@@ -1,0 +1,240 @@
+# SF-371 u-stem labiovelar/raising overrides for *hnaskuz.
+# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing|Strength=Strong: hnaskwijas, hnaskwīs (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing|Strength=Strong: hnaskwijas, hnaskwīs (curated.rs stores 1 form/slot; SF-426)
+id: gem-pro/hnaskuz-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "hnaskwijōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "hnaskwijōnunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "hnaskwijǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "hnaskwijōnų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "hnaskwijanz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "hnaskwijanunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "hnaskwijanǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "hnaskwijanų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "hnaskwijō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "hnaskwijōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "hnaskwijô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "hnaskwijaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "hnaskwijōmaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "hnaskwijaizōi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "hnaskwijōni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "hnaskwijaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "hnaskwijammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "hnaskwijammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "hnaskwīni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "hnaskwijaimaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "hnaskwijammaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "hnaskwijammai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "hnaskwīni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "hnaskwijaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "hnaskwijōnǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "hnaskwijaizōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "hnaskwijōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "hnaskwijaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "hnaskwijanǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "hnaskwijas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "hnaskwīniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "hnaskwijaizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "hnaskwijanǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "hnaskwijas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "hnaskwīniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "hnaskwijaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "hnaskwijōmiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "hnaskwijaizō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "hnaskwijōnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "hnaskwijaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "hnaskwijammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "hnaskwijanō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "hnaskwīnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "hnaskwijaimiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "hnaskwijammiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Strong"
+        form: "hnaskwijanō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "hnaskwīnē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Strong"
+        form: "hnaskwijôz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Plur|Strength=Weak"
+        form: "hnaskwijōniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Strong"
+        form: "hnaskwī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Fem|Number=Sing|Strength=Weak"
+        form: "hnaskwijǭ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Strong"
+        form: "hnaskwijai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Plur|Strength=Weak"
+        form: "hnaskwijaniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Strong"
+        form: "hnaskuz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Masc|Number=Sing|Strength=Weak"
+        form: "hnaskwijô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Strong"
+        form: "hnaskwijō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Plur|Strength=Weak"
+        form: "hnaskwijōnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Gender=Neut|Number=Sing|Strength=Weak"
+        form: "hnaskwijô"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnaskuz (2026-10-01 extract)" }

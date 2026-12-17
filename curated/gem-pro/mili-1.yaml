@@ -1,0 +1,52 @@
+# SF-370 irregular consonant-stem noun *mili paradigm from 2026-10-01 extract.
+id: gem-pro/mili-1
+changes:
+  - op: class.set
+    class: "noun.i.n"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mili (2026-10-01 extract)" }
+    review: { status: imported }
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: defective
+        slot: "Case=Acc|Number=Plur"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mili (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Acc|Number=Sing"
+        form: "mili"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mili (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Dat|Number=Plur"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mili (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Dat|Number=Sing"
+        form: "milidi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mili (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Gen|Number=Plur"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mili (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Gen|Number=Sing"
+        form: "milidiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mili (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Ins|Number=Plur"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mili (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Ins|Number=Sing"
+        form: "milidē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mili (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Nom|Number=Plur"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mili (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Nom|Number=Sing"
+        form: "mili"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mili (2026-10-01 extract)" }
+      - kind: defective
+        slot: "Case=Voc|Number=Plur"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mili (2026-10-01 extract)" }
+      - kind: form
+        slot: "Case=Voc|Number=Sing"
+        form: "mili"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mili (2026-10-01 extract)" }

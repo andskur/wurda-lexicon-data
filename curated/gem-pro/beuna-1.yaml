@@ -1,0 +1,143 @@
+# SF-372 irregular verb *beuną certain forms from 2026-10-01 extract.
+# Four uncertain Wiktionary slots (beū?, biwjǭ?, biwjēs?, biwjē?) are omitted pending expert verification on SF-426.
+id: gem-pro/beuna-1
+changes:
+  - op: overrides.set
+    review: { status: imported }
+    overrides:
+      - kind: full_table
+        slot: "Mood=Imp|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "biudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "beuþ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "beunþau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "beu"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Imp|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "beuþau"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wēzū"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wēzudiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "biuþiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wēzum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "beum"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wēzud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "beud"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wēzun"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "biunþi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "was"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "biumi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wast"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "biusi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "was"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "biuþi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wēzīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "biwīw"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wēzīdiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "biwīþiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wēzīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "biwīm"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wēzīd"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "biwīþ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wēzīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+        form: "biwīn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wēzį̄"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wēzīz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+        form: "wēzī"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }
+      - kind: full_table
+        slot: "Tense=Pres|VerbForm=Part"
+        form: "wesandz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/beuną (2026-10-01 extract)" }

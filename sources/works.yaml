@@ -1,3 +1,17 @@
 # Scholarly works catalog cited by curated lexicon facts.
 # Every `{ work: <key>, locator: <locator> }` source in `curated/` must match a key below.
-works: {}
+works:
+  enwiktionary:
+    author: Wiktionary contributors
+    title: English Wiktionary Proto-Germanic entries (2026-10-01 Wiktextract extract)
+    year: 2026
+    publisher: Wikimedia Foundation / kaikki.org
+    kind: dictionary
+    url: https://en.wiktionary.org/wiki/Category:Proto-Germanic_language
+  pgd:
+    author: Andrey Skurlatov
+    title: ProtoGermanicDictionary (2024 repository, commit 6879580a97fd882f0593ff50e8986458472231ce)
+    year: 2026
+    publisher: Wurda / GitHub
+    kind: software
+    url: https://github.com/andskur/ProtoGermanicDictionary/tree/6879580a97fd882f0593ff50e8986458472231ce
