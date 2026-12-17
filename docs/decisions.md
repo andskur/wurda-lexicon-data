@@ -37,3 +37,24 @@ This log records curated-data and source-catalog decisions in `wurda-lexicon-dat
 - **Reason:** Eliminates `64` of `80` baseline `morphology_error`s and `1,138` `form_difference`s (`4,593` down to `3,455` in Preview: `66` blocking errors, `0` `curated_invalid`, `0` `stale_changes`, `0` `unsourced_changes`) while preserving strict Wiktionary/`PGD` provenance, MIT/`SF-356` licensing clarity, `?` uncertainty markers, and unspoofed `imported` review status.
 - **Spec section:** `wurda-lexicon/docs/spec.md` (`Curated layer`, `Review status`, `Testing`), `SF-356`, `SF-370`..`SF-373`, `SF-376`, `SF-426`, `SF-436`
 - **PR:** https://github.com/andskur/wurda-lexicon-data/pull/7
+
+## 2026-12-17: SF-384 Draft Release Config, Staging Record, and Park Policy
+
+- **Question:** How should `config/build.toml` configure sibling suffix expansion, what filenames should the `SF-384` draft release bundle use, and how is the out-of-band draft release tracked until Andrew signs and publishes?
+- **Options:**
+  1. Rely on builder default PGmc suffix fallbacks, rename uploaded draft assets to bare `gem-pro.*`, and close `SF-384` after opening the draft release.
+  2. Declare explicit `sibling_suffix_pairs` and `sibling_suffix_endings` in `config/build.toml`, keep canonical `wurda-lexicon-gem-pro-<version>.*` filenames matching `manifest.json` and `docs/spec.md`, record the out-of-band draft GitHub release metadata in `docs/decisions.md` and `docs/release-notes-v2026.10.01-1-draft.md`, and keep `SF-384` open/parked (`Blocked` / `Needs Andrew`) alongside an `SF-384` item on Linear `SF-426` (`https://linear.app/felag/issue/SF-426`).
+- **Choice:** Option 2.
+- **Reason:** Removes dependence on the `SF-381` legacy suffix fallback in `config/build.toml` (`sibling_suffix_pairs = [["ijas", "īs"]]`, `sibling_suffix_endings = ["asuh", "as", "ą", "į", "ų"]`) while keeping `manifest.json` URLs and SHA-256 sums directly consistent with `wurda-lexicon-build` output. Preview build (`2026.10.01-1`, `--mode preview`) produced `5,760` entries, `7,784` senses, `178,223` forms, `66` blocking errors (`16` `morphology_error`, `48` `spelling_error`, `2` `dangling_target`), `3,455` `form_difference`, `4` `unmatched_id`, `1` `unmapped_record`, and `254` `unreviewed_change`; `--mode release` blocked immediately as expected on unreviewed `imported` entry `gem-pro/afteraz-1`.
+  - **Out-of-band draft GitHub release record:** Release ID `487160464`, draft tag placeholder `v2026.10.01-1-draft` (`draft: true`, `prerelease: false`, zero git tags pushed), created `2026-12-17T23:16:51Z`, URL `https://github.com/andskur/wurda-lexicon-data/releases/tag/untagged-e78ddddbbcf1c83ef4d6`. Uploaded unsigned preview bundle (`7` assets):
+    - `wurda-lexicon-gem-pro-2026.10.01-1.wpk` (`115986808` bytes, SHA-256 `4c52fc62d0316039f5b1f86588ae8061dbc14e2ad5ce7c5ba35355076b573de0`)
+    - `wurda-lexicon-gem-pro-2026.10.01-1.sqlite.zst` (`19624630` bytes, SHA-256 `7d093fccbac4a47b56374b8b4f5cf2dca3be0b7bee0903a40a38dfe4d7d90338`)
+    - `wurda-lexicon-gem-pro-2026.10.01-1.jsonl.zst` (`5094535` bytes, SHA-256 `d6debce90ef90b867b4256627cc688ba5a0ab93c3fbd36434ea5d0bf00001dd6`)
+    - `manifest.json` (unsigned draft, `552` bytes, SHA-256 `e1f5371b0370ee39c9fb59c924bfc7b1678f561db93d0c04574d5d85287cf8dd`)
+    - `report.json` (`1679560` bytes, SHA-256 `bd3a769edf52b961e507a06b2d89d41783db2654d64f347f72de6645c5fbd7c2`)
+    - `report.md` (`495464` bytes, SHA-256 `2bda7270ae25e4a43a01ff4789c197cc1a11fb973a5efba9c36b9bb344c6a9e2`)
+    - `SHA256SUMS` (`562` bytes)
+  - **Lifecycle:** `SF-384` stays open/parked (`Blocked` / `Needs Andrew`) until Andrew and at least one expert reviewer (`SF-348`) review `report.md`/`report.json`, pass `--mode release`, sign with the `SF-353` key, replace/delete the draft release, and publish `2026.10.01-1` (tracked in Linear `SF-426`).
+- **Spec section:** `wurda-lexicon/docs/spec.md` (`Releases`, `Manifest format`, `Builder config`), `SF-348`, `SF-353`, `SF-381`, `SF-384`, `SF-426`
+- **PR:** https://github.com/andskur/wurda-lexicon-data/pull/8
+

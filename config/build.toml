@@ -1,5 +1,6 @@
 # Pinned extract and release configuration for Proto-Germanic (gem-pro).
-# Release asset location (pending Andrew's upload in SF-426):
+# Intended target release asset location (does not yet exist live on GitHub;
+# pending Andrew's manual upload tracked in SF-378 on SF-426):
 #   https://github.com/andskur/wurda-lexicon-data/releases/download/2026-10-01/gem-pro-2026-10-01.jsonl.zst
 
 [source]
@@ -13,6 +14,8 @@ extract_content_sha256 = "6c077b266f5f9525e77803862c851be1493984c8f1e4d662a0ad76
 
 [language.gem-pro]
 pairings = ["gem-pro.elder-futhark"]
+sibling_suffix_pairs = [["ijas", "īs"]]
+sibling_suffix_endings = ["asuh", "as", "ą", "į", "ų"]
 
 [release]
 min_sdk = "0.1.0"
