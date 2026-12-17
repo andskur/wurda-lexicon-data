@@ -8,6 +8,7 @@ Curated lexicon layer, stable ID map, builder configuration, source bibliography
 - `ids/`: stable entry ID maps (`gem-pro.tsv`)
 - `curated/gem-pro/`: reviewed YAML overrides and additions
 - `sources/`: bibliographic records (`works.yaml`)
+- `reviewers.yaml`: reviewer registry at the repository root
 - `notes/`: release notes
 
 ## Licence
