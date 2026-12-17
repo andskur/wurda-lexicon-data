@@ -9,9 +9,16 @@ This checklist covers the manual review, sign-off, signing, and publishing steps
    - `extract_content_sha256`: `6c077b266f5f9525e77803862c851be1493984c8f1e4d662a0ad767f9a42e236`
 2. Upload `gem-pro-2026-10-01.jsonl.zst` as a GitHub release asset on `andskur/wurda-lexicon-data` so CI and maintainers can fetch the exact pinned extract without storing it in git.
 
-## 2. Review `report.md` / `report.json` and Resolve Open `SF-426` Items
+## 2. Review `report.md` / `report.json` with Andrew and Expert Reviewers (`SF-348` / `SF-426`)
 
-Inspect the draft `report.md` and `report.json` attached to the draft release:
+Both Andrew and at least one expert linguistic reviewer (from the `SF-348` reviewer group) must review the draft `report.md` and `report.json` attached to draft release `487160464` before promotion:
+
+- **Where sign-offs are recorded:**
+  - Reviewer identity, public profile/consent metadata, and key IDs in `reviewers.yaml` (never using agent-authored sign-offs).
+  - Per-entry `review.status` (`reviewed` or `verified`), `review.reviewer`, and `review.reviewed_on` (`YYYY-MM-DD`) fields inside each modified `curated/gem-pro/*.yaml` file.
+  - Explicit sign-off notes from Andrew and the expert reviewer(s) on the release review PR / checklist before running `--mode release`.
+
+Items to resolve in `report.md` / `report.json` (`SF-426` open items):
 
 - **Curated operations (`254` `status: imported` entries across `193` files):**
   - Confirm `gem-pro/sahw-1` (currently `senses: []`, attested in `ProtoGermanicDictionary` but absent from Wiktionary) or remove/defer it before release.
@@ -27,8 +34,8 @@ Inspect the draft `report.md` and `report.json` attached to the draft release:
 
 ## 3. Sign Off Curated Reviews and Run `--mode release`
 
-1. Register consented reviewer keys in `reviewers.yaml`.
-2. Update reviewed curated YAML entries from `status: imported` to `status: reviewed` or `status: verified` with valid reviewer ID, date, and `expect` pins.
+1. Register consented Andrew and expert (`SF-348`) reviewer keys in `reviewers.yaml`.
+2. Update reviewed curated YAML entries from `status: imported` to `status: reviewed` or `status: verified` with valid `review.reviewer` ID, `review.reviewed_on` date, and `expect` pins, and record the release review PR / checklist sign-off.
 3. Run the builder in release mode and confirm zero blocking errors:
    - `wurda-lexicon-build --data-repo <wurda-lexicon-data> --extract <gem-pro-2026-10-01.jsonl.zst> --output-dir <out> --data-version 2026.10.01-1 --build-date <YYYY-MM-DD> --mode release`
 
@@ -38,4 +45,5 @@ Inspect the draft `report.md` and `report.json` attached to the draft release:
    - `wurda-lexicon-gem-pro-2026.10.01-1.wpk` -> `wurda-lexicon-gem-pro-2026.10.01-1.wpk.minisig`
    - `manifest.json` -> `manifest.json.minisig`
 2. Verify signatures and pack integrity offline (`wurda verify` / `VerifiedManifest::verify_and_parse` + `verify_pack`).
-3. Create/publish the non-draft GitHub release tagged `2026.10.01-1` (matching `manifest.json` download URLs) with the signed pack, exports, signatures, `manifest.json`, `SHA256SUMS`, and reports, then link the release from Wurda HQ.
+3. **Important:** Delete the unsigned `v2026.10.01-1-draft` draft release (`487160464`) first (or explicitly retag it to `2026.10.01-1`, rename the release title to drop `(Draft - Needs Andrew Review & Signing)`, and delete/replace every unsigned asset with the signed release set) so publishing never creates a `v2026.10.01-1-draft` git tag or ships unsigned draft assets.
+4. Create/publish the non-draft GitHub release tagged `2026.10.01-1` (matching `manifest.json` download URLs) with the signed pack, exports, `.minisig` signatures, `manifest.json`, `SHA256SUMS`, and reports, then link the release from Wurda HQ and close `SF-384`.

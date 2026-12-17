@@ -1,7 +1,8 @@
 # Proto-Germanic Lexicon Data `2026.10.01-1` (Draft)
 
-> **Draft Status Warning:** This is an unsigned preview bundle prepared for review under `SF-384`.
-> - `manifest.json` is unsigned (`signature` references `wurda-lexicon-gem-pro-2026.10.01-1.wpk.minisig`, which will only be generated after Andrew reviews and signs off the release).
+> **Draft Status Warning:** This is an unsigned preview bundle prepared for review under `SF-384` (tracked for Andrew and expert sign-off on Linear `SF-426`).
+> - **Out-of-band GitHub draft release:** Release ID `487160464`, draft tag placeholder `v2026.10.01-1-draft` (`draft: true`, `prerelease: false`, no git tag created), created `2026-12-17T23:16:51Z`, URL `https://github.com/andskur/wurda-lexicon-data/releases/tag/untagged-e78ddddbbcf1c83ef4d6`.
+> - `manifest.json` is unsigned (`signature` references `wurda-lexicon-gem-pro-2026.10.01-1.wpk.minisig`, which will only be generated after Andrew and at least one expert reviewer (`SF-348`) review and sign off the release).
 > - All `254` curated operations across `193` YAML files currently carry `review.status: imported` and must be reviewed before a `--mode release` build can pass.
 > - Open review items remain on `gem-pro/sahw-1` (`senses: []`, unverified against Wiktionary), uncertain `?` slots on `gem-pro/hiz-1` and `gem-pro/beuna-1`, `gem-pro/waldana-1` (`+17` `wulþ-` missing variants), and `gem-pro/selbaz-1` (`+2` legacy `selbat` `-at` forms).
 
