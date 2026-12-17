@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    name: Validate data repository metadata
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check required repository files
+        run: |
+          test -s LICENSE
+          test -s ATTRIBUTION.md
+          test -s README.md
+          test -s CONTRIBUTING.md
+
+      - name: Validate YAML files
+        run: ruby -ryaml -e 'Dir.glob("**/*.{yml,yaml}").each { |f| YAML.safe_load_file(f) }'
