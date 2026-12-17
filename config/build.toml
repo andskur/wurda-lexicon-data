@@ -1,0 +1,20 @@
+# Pinned extract and release configuration for Proto-Germanic (gem-pro).
+# Release asset location (pending Andrew's upload in SF-426):
+#   https://github.com/andskur/wurda-lexicon-data/releases/download/2026-10-01/gem-pro-2026-10-01.jsonl.zst
+# Uncompressed gem-pro-2026-10-01.jsonl SHA-256:
+#   6c077b266f5f9525e77803862c851be1493984c8f1e4d662a0ad767f9a42e236 (5764 records).
+
+[source]
+name = "English Wiktionary via kaikki.org (wiktextract)"
+dump_date = "2026-10-01"
+extracted = "2026-10-30"
+wiktextract_commit = "19f9a30"
+extract = "gem-pro-2026-10-01.jsonl.zst"
+extract_sha256 = "d97df3704d380c47ad958ab3853f3898c7095bb2410e13587511c4d00b1afacf"
+
+[language.gem-pro]
+pairings = ["gem-pro.elder-futhark"]
+
+[release]
+min_sdk = "0.1.0"
+fail_on_unexplained_form_differences = true
