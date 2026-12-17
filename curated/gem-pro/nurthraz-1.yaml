@@ -7,8 +7,8 @@ changes:
       - kind: form
         slot: "Degree=Cmp"
         form: "nurþrōzô"
-        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþraz (2026-10-01 extract)" }
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþraz (2026-10-01 extract, Adjective)" }
       - kind: form
         slot: "Degree=Sup"
         form: "nurþrōstaz"
-        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþraz (2026-10-01 extract)" }
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþraz (2026-10-01 extract, Adjective)" }

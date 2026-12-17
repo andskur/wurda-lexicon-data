@@ -9,9 +9,9 @@ works:
     kind: dictionary
     url: https://en.wiktionary.org/wiki/Category:Proto-Germanic_language
   pgd:
-    author: Andrew Skurlatov
-    title: ProtoGermanicDictionary (commit 6879580)
-    year: 2024
+    author: Andrey Skurlatov
+    title: ProtoGermanicDictionary (2024 repository, commit 6879580a97fd882f0593ff50e8986458472231ce)
+    year: 2026
     publisher: Wurda / GitHub
     kind: software
-    url: https://github.com/andskur/ProtoGermanicDictionary/tree/6879580
+    url: https://github.com/andskur/ProtoGermanicDictionary/tree/6879580a97fd882f0593ff50e8986458472231ce

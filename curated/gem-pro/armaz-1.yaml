@@ -7,8 +7,8 @@ changes:
       - kind: form
         slot: "Degree=Cmp"
         form: "armōzô"
-        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/armaz (2026-10-01 extract)" }
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/armaz (2026-10-01 extract, Etymology 2, Adjective)" }
       - kind: form
         slot: "Degree=Sup"
         form: "armōstaz"
-        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/armaz (2026-10-01 extract)" }
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/armaz (2026-10-01 extract, Etymology 2, Adjective)" }

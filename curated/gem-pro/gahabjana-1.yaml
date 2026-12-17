@@ -3,5 +3,5 @@ id: gem-pro/gahabjana-1
 changes:
   - op: class.set
     class: "verb.wk.3-j"
-    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gahabjaną (2026-10-01 extract)" }
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gahabjaną (2026-10-01 extract, Etymology 1)" }
     review: { status: imported }
