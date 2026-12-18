@@ -1,4 +1,4 @@
-# SF-370 light i-stem Gen Plur -jǫ̂ override for *awiz.
+# light i-stem Gen Plur -jǫ̂ override for *awiz.
 id: gem-pro/awiz-1
 changes:
   - op: overrides.set

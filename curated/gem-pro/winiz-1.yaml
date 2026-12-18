@@ -1,4 +1,4 @@
-# SF-370 light i-stem Gen Plur -jǫ̂ override for *winiz.
+# light i-stem Gen Plur -jǫ̂ override for *winiz.
 id: gem-pro/winiz-1
 changes:
   - op: overrides.set

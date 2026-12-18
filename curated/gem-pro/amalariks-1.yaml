@@ -1,4 +1,4 @@
-# SF-370 -s root noun *Amalarīks mapped to noun.root.s.
+# -s root noun *Amalarīks mapped to noun.root.s.
 id: gem-pro/amalariks-1
 changes:
   - op: class.set

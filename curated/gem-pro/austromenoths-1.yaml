@@ -1,4 +1,4 @@
-# SF-370 -s root noun *austrōmēnōþs mapped to noun.root.s.
+# -s root noun *austrōmēnōþs mapped to noun.root.s.
 id: gem-pro/austromenoths-1
 changes:
   - op: class.set

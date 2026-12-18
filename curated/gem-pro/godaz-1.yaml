@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *gōdaz.
+# irregular/lexical comparative and superlative for *gōdaz.
 id: gem-pro/godaz-1
 changes:
   - op: overrides.set

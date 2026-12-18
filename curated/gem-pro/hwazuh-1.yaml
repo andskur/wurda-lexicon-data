@@ -1,8 +1,8 @@
-# SF-373 pronoun/determiner paradigm for *hwazuh (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:43-50)
-# Case=Acc|Gender=Fem|Number=Sing: Swift PronounInflectionData.swift:46 typo "hwōhw"; SF-426
-# Additional variant(s) on Case=Ins|Gender=Masc|Number=Sing: hwēhw, hwīhw, hwōhw (curated.rs stores 1 form/slot; SF-426)
+# pronoun/determiner paradigm for *hwazuh (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:43-50)
+# Case=Acc|Gender=Fem|Number=Sing: Swift PronounInflectionData.swift:46 typo "hwōhw"; morphology comparison
+# Additional variant(s) on Case=Ins|Gender=Masc|Number=Sing: hwēhw, hwīhw, hwōhw (curated.rs stores 1 form/slot; morphology comparison)
 # Case=Ins|Gender=Masc|Number=Sing: Swift splits hwēhw Masc
-# Additional variant(s) on Case=Ins|Gender=Neut|Number=Sing: hwēhw, hwīhw, hwōhw (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Ins|Gender=Neut|Number=Sing: hwēhw, hwīhw, hwōhw (curated.rs stores 1 form/slot; morphology comparison)
 # Case=Ins|Gender=Neut|Number=Sing: Swift splits hwōhw Neut
 id: gem-pro/hwazuh-1
 changes:

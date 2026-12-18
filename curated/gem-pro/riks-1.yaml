@@ -1,4 +1,4 @@
-# SF-370 -s root noun *rīks mapped to noun.root.s.
+# -s root noun *rīks mapped to noun.root.s.
 id: gem-pro/riks-1
 changes:
   - op: class.set

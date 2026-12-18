@@ -1,5 +1,5 @@
-# SF-373 pronoun/determiner paradigm for *hiz (cross-checked with ProtoGermanicDictionary/Services/Inflections/IrregularDeterminers.swift:42-59)
-# Case=Nom|Gender=Fem|Number=Sing is omitted rather than asserting plain "hijō" over Wiktionary's uncertain "hijō?" (SF-426).
+# pronoun/determiner paradigm for *hiz (cross-checked with ProtoGermanicDictionary/Services/Inflections/IrregularDeterminers.swift:42-59)
+# Case=Nom|Gender=Fem|Number=Sing is omitted rather than asserting plain "hijō" over Wiktionary's uncertain "hijō?".
 id: gem-pro/hiz-1
 changes:
   - op: class.set

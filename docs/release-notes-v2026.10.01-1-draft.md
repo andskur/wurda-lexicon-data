@@ -1,8 +1,8 @@
 # Proto-Germanic Lexicon Data `2026.10.01-1` (Draft)
 
-> **Draft Status Warning:** This is an unsigned preview bundle prepared for review under `SF-384` (tracked for Andrew and expert sign-off on Linear `SF-426`).
-> - **Out-of-band GitHub draft release:** Release ID `487160464`, draft tag placeholder `v2026.10.01-1-draft` (`draft: true`, `prerelease: false`, no git tag created), created `2026-12-17T23:16:51Z`, URL `https://github.com/andskur/wurda-lexicon-data/releases/tag/untagged-e78ddddbbcf1c83ef4d6`.
-> - `manifest.json` is unsigned (`signature` references `wurda-lexicon-gem-pro-2026.10.01-1.wpk.minisig`, which will only be generated after Andrew and at least one expert reviewer (`SF-348`) review and sign off the release).
+> **Draft Status Warning:** This is an unsigned preview bundle awaiting maintainer and expert sign-off.
+> - **Draft GitHub release:** Draft tag placeholder `v2026.10.01-1-draft` (`draft: true`, `prerelease: false`, no git tag created), created `2026-12-17T23:16:51Z`.
+> - `manifest.json` is unsigned (`signature` references `wurda-lexicon-gem-pro-2026.10.01-1.wpk.minisig`, which will only be generated after the maintainer and at least one expert reviewer sign off the release).
 > - All `254` curated operations across `193` YAML files currently carry `review.status: imported` and must be reviewed before a `--mode release` build can pass.
 > - Open review items remain on `gem-pro/sahw-1` (`senses: []`, unverified against Wiktionary), uncertain `?` slots on `gem-pro/hiz-1` and `gem-pro/beuna-1`, `gem-pro/waldana-1` (`+17` `wulþ-` missing variants), and `gem-pro/selbaz-1` (`+2` legacy `selbat` `-at` forms).
 
@@ -43,4 +43,4 @@ Built with `wurda-lexicon-build --mode preview --data-version 2026.10.01-1 --bui
 ## Attribution and Licensing
 
 - **English Wiktionary / Kaikki:** CC BY-SA 4.0 (see [ATTRIBUTION.md](../ATTRIBUTION.md)).
-- **ProtoGermanicDictionary (`6879580a97fd882f0593ff50e8986458472231ce`):** MIT License (`Copyright (c) 2024 Andrey Skurlatov`), with open CC BY-SA 4.0 licensing item tracked under `SF-356` / `SF-426` for Wiktionary-derived tables.
+- **ProtoGermanicDictionary (`6879580a97fd882f0593ff50e8986458472231ce`):** MIT License (`Copyright (c) 2024 Andrey Skurlatov`), with open CC BY-SA 4.0 licensing review tracked for Wiktionary-derived tables.

@@ -1,7 +1,7 @@
-# SF-373 pronoun/determiner paradigm for *sa (cross-checked with ProtoGermanicDictionary/Services/Inflections/IrregularDeterminers.swift:24-41)
-# Additional variant(s) on Case=Nom|Gender=Neut|Number=Sing: þat, þatō (curated.rs stores 1 form/slot; SF-426)
+# pronoun/determiner paradigm for *sa (cross-checked with ProtoGermanicDictionary/Services/Inflections/IrregularDeterminers.swift:24-41)
+# Additional variant(s) on Case=Nom|Gender=Neut|Number=Sing: þat, þatō (curated.rs stores 1 form/slot; morphology comparison)
 # Case=Nom|Gender=Neut|Number=Sing: includes Wiktionary þatō variant
-# Additional variant(s) on Case=Acc|Gender=Neut|Number=Sing: þat, þatō (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Acc|Gender=Neut|Number=Sing: þat, þatō (curated.rs stores 1 form/slot; morphology comparison)
 # Case=Acc|Gender=Neut|Number=Sing: includes Wiktionary þatō variant
 id: gem-pro/sa-1
 changes:

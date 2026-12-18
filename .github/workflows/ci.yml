@@ -2,12 +2,23 @@ name: CI
 
 on:
   pull_request:
+  workflow_dispatch:
   push:
     branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
 
 jobs:
   ci:
-    uses: andskur/wurda-ci/.github/workflows/data-ci.yml@main
+    uses: andskur/wurda-ci/.github/workflows/data-ci.yml@deb9281bdbfba0f51ee58e780c4cd139763e92f4
+    with:
+      checkout-siblings: "wurda-lexicon"
+      lexicon-ref: "77bb2d417a0cab2224e284891d040a6274ca1235"
+      schema-dir: "../wurda-lexicon/schemas"
+    secrets:
+      WURDA_LEXICON_READ_KEY: ${{ secrets.WURDA_LEXICON_READ_KEY }}

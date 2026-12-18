@@ -1,4 +1,4 @@
-# SF-370 -s root noun *wrōts mapped to noun.root.s.
+# -s root noun *wrōts mapped to noun.root.s.
 id: gem-pro/wrots-1
 changes:
   - op: class.set

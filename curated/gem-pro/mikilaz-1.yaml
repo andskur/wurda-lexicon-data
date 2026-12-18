@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *mikilaz.
+# irregular/lexical comparative and superlative for *mikilaz.
 id: gem-pro/mikilaz-1
 changes:
   - op: overrides.set

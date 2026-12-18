@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *aldaz.
+# irregular/lexical comparative and superlative for *aldaz.
 id: gem-pro/aldaz-1
 changes:
   - op: overrides.set

@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *sinīgaz.
+# irregular/lexical comparative and superlative for *sinīgaz.
 id: gem-pro/sinigaz-1
 changes:
   - op: overrides.set

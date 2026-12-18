@@ -1,4 +1,4 @@
-# SF-372 irregular verb *wesaną full paradigm from 2026-10-01 extract.
+# irregular verb *wesaną full paradigm from 2026-10-01 extract.
 id: gem-pro/wesana-1
 changes:
   - op: overrides.set

@@ -1,6 +1,5 @@
 # Pinned extract and release configuration for Proto-Germanic (gem-pro).
-# Intended target release asset location (does not yet exist live on GitHub;
-# pending Andrew's manual upload tracked in SF-378 on SF-426):
+# Intended target release asset location (pending manual upload by the maintainer):
 #   https://github.com/andskur/wurda-lexicon-data/releases/download/2026-10-01/gem-pro-2026-10-01.jsonl.zst
 
 [source]

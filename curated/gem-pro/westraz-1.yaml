@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *westraz.
+# irregular/lexical comparative and superlative for *westraz.
 id: gem-pro/westraz-1
 changes:
   - op: overrides.set

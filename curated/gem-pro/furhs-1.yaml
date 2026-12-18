@@ -1,4 +1,4 @@
-# SF-370 -s root noun *furhs mapped to noun.root.s.
+# -s root noun *furhs mapped to noun.root.s.
 id: gem-pro/furhs-1
 changes:
   - op: class.set

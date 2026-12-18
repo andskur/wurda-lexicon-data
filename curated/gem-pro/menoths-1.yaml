@@ -1,4 +1,4 @@
-# SF-370 -s root noun *mēnōþs mapped to noun.root.s.
+# -s root noun *mēnōþs mapped to noun.root.s.
 id: gem-pro/menoths-1
 changes:
   - op: class.set

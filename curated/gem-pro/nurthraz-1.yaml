@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *nurþraz.
+# irregular/lexical comparative and superlative for *nurþraz.
 id: gem-pro/nurthraz-1
 changes:
   - op: overrides.set

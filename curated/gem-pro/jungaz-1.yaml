@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *jungaz.
+# irregular/lexical comparative and superlative for *jungaz.
 id: gem-pro/jungaz-1
 changes:
   - op: overrides.set

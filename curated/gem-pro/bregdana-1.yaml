@@ -1,4 +1,4 @@
-# SF-372 / SF-376 irregular Past Ind 2s brahst for *bregdaną.
+# / morphology comparison irregular Past Ind 2s brahst for *bregdaną.
 id: gem-pro/bregdana-1
 changes:
   - op: overrides.set

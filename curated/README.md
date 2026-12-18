@@ -17,4 +17,4 @@ matching each permanent ID `<lang>/<slug>-<n>` in `ids/<lang>.tsv`.
   a valid `YYYY-MM-DD` date.
 - Stale changes whose upstream target no longer matches are not applied and are recorded
   in the build report.
-- Pull requests are the review mechanism. In `SF-436`, initial Proto-Germanic inflection overrides queued from `SF-370`..`SF-373` (`193` per-entry YAML files in `curated/gem-pro/<slug>-<n>.yaml`) were populated with `review: { status: imported }` pending human/expert verification before `SF-384`.
+- Pull requests are the review mechanism. Initial Proto-Germanic inflection overrides (`193` per-entry YAML files in `curated/gem-pro/<slug>-<n>.yaml`) were populated with `review: { status: imported }` pending human/expert verification before the first data release.

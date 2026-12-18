@@ -1,4 +1,4 @@
-# SF-373 pronoun/determiner paradigm for *bai (cross-checked with ProtoGermanicDictionary/Services/Inflections/IrregularDeterminers.swift:13-23)
+# pronoun/determiner paradigm for *bai (cross-checked with ProtoGermanicDictionary/Services/Inflections/IrregularDeterminers.swift:13-23)
 id: gem-pro/bai-1
 changes:
   - op: class.set

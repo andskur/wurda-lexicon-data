@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *hagaz.
+# irregular/lexical comparative and superlative for *hagaz.
 id: gem-pro/hagaz-1
 changes:
   - op: overrides.set

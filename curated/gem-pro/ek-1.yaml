@@ -1,17 +1,17 @@
-# SF-373 pronoun/determiner paradigm for *ek (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:18-40)
-# Additional variant(s) on Case=Nom|Number=Sing: ek, ik (curated.rs stores 1 form/slot; SF-426)
+# pronoun/determiner paradigm for *ek (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:18-40)
+# Additional variant(s) on Case=Nom|Number=Sing: ek, ik (curated.rs stores 1 form/slot; morphology comparison)
 # Case=Nom|Number=Sing: includes unstressed *ik
-# Additional variant(s) on Case=Acc|Number=Sing: mek, mik (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Acc|Number=Sing: mek, mik (curated.rs stores 1 form/slot; morphology comparison)
 # Case=Acc|Number=Sing: includes unstressed *mik
-# Defective slot omitted: Case=Gen|Number=Sing (template omits genitive (SF-376))
+# Defective slot omitted: Case=Gen|Number=Sing (template omits genitive)
 # Case=Ins|Number=Sing: copies dative (merged Dat/Ins column)
-# Additional variant(s) on Case=Nom|Number=Dual: wet, wit (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Nom|Number=Dual: wet, wit (curated.rs stores 1 form/slot; morphology comparison)
 # Case=Nom|Number=Dual: includes unstressed *wit
-# Defective slot omitted: Case=Gen|Number=Dual (template omits genitive (SF-376))
+# Defective slot omitted: Case=Gen|Number=Dual (template omits genitive)
 # Case=Ins|Number=Dual: copies dative (merged Dat/Ins column)
-# Additional variant(s) on Case=Nom|Number=Plur: wīz, wiz (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Nom|Number=Plur: wīz, wiz (curated.rs stores 1 form/slot; morphology comparison)
 # Case=Nom|Number=Plur: includes unstressed *wiz
-# Defective slot omitted: Case=Gen|Number=Plur (template omits genitive (SF-376))
+# Defective slot omitted: Case=Gen|Number=Plur (template omits genitive)
 # Case=Ins|Number=Plur: copies dative (merged Dat/Ins column)
 id: gem-pro/ek-1
 changes:

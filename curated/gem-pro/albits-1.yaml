@@ -1,4 +1,4 @@
-# SF-370 -s root noun *albits mapped to noun.root.s.
+# -s root noun *albits mapped to noun.root.s.
 id: gem-pro/albits-1
 changes:
   - op: class.set

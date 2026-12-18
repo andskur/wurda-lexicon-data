@@ -1,4 +1,4 @@
-# SF-372 irregular verb *aiganą full paradigm from 2026-10-01 extract.
+# irregular verb *aiganą full paradigm from 2026-10-01 extract.
 id: gem-pro/aigana-1
 changes:
   - op: overrides.set

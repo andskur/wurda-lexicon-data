@@ -1,6 +1,6 @@
-# SF-373 / SF-426: *sahw is attested only in ProtoGermanicDictionary (6879580a97fd882f0593ff50e8986458472231ce)
+# / morphology comparison: *sahw is attested only in ProtoGermanicDictionary (6879580a97fd882f0593ff50e8986458472231ce)
 # and absent from Wiktionary (reserved in ids/gem-pro.tsv with senses: [] and review.status: imported).
-# The imported review status guards sahw-1 out of Release builds until verified on SF-426.
+# The imported review status guards sahw-1 out of Release builds until verified on morphology comparison.
 id: gem-pro/sahw-1
 changes:
   - op: entry.add

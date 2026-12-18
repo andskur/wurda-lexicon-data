@@ -1,4 +1,4 @@
-# SF-370 -s root noun *meluks mapped to noun.root.s.
+# -s root noun *meluks mapped to noun.root.s.
 id: gem-pro/meluks-1
 changes:
   - op: class.set

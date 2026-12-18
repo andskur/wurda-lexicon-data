@@ -1,4 +1,4 @@
-# SF-370 light i-stem Gen Plur -jǫ̂ override for *buriz.
+# light i-stem Gen Plur -jǫ̂ override for *buriz.
 id: gem-pro/buriz-2
 changes:
   - op: overrides.set

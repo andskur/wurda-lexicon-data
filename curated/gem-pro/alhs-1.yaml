@@ -1,4 +1,4 @@
-# SF-370 -s root noun *alhs mapped to noun.root.s.
+# -s root noun *alhs mapped to noun.root.s.
 id: gem-pro/alhs-1
 changes:
   - op: class.set

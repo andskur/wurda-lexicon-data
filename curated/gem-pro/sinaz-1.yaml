@@ -1,4 +1,4 @@
-# SF-373 strong-only possessive *sīnaz (Wiktionary tags a-stem strong-only; PronounInflectionData.swift:24-38).
+# strong-only possessive *sīnaz (Wiktionary tags a-stem strong-only; PronounInflectionData.swift:24-38).
 id: gem-pro/sinaz-1
 changes:
   - op: overrides.set

@@ -1,4 +1,4 @@
-# SF-372 / SF-376 labiovelar Verner past_indc_stem 'hnig' for *hnīwaną.
+# / morphology comparison labiovelar Verner past_indc_stem 'hnig' for *hnīwaną.
 id: gem-pro/hniwana-1
 changes:
   - op: overrides.set

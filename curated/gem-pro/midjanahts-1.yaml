@@ -1,4 +1,4 @@
-# SF-370 -s root noun *midjanahts mapped to noun.root.s.
+# -s root noun *midjanahts mapped to noun.root.s.
 id: gem-pro/midjanahts-1
 changes:
   - op: class.set

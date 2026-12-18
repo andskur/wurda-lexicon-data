@@ -1,6 +1,6 @@
-# SF-373 enclitic determiner *hwarjazuh modeled under pron.full
-# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing: hwarjasuh, -isuh (SF-426)
-# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing: hwarjasuh, -isuh (SF-426)
+# enclitic determiner *hwarjazuh modeled under pron.full
+# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing: hwarjasuh, -isuh
+# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing: hwarjasuh, -isuh
 id: gem-pro/hwarjazuh-1
 changes:
   - op: class.set

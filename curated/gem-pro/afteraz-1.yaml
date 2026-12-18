@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *afteraz.
+# irregular/lexical comparative and superlative for *afteraz.
 id: gem-pro/afteraz-1
 changes:
   - op: overrides.set

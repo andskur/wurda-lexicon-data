@@ -1,4 +1,4 @@
-# SF-370 -s root noun *lūs mapped to noun.root.s.
+# -s root noun *lūs mapped to noun.root.s.
 id: gem-pro/lus-1
 changes:
   - op: class.set
