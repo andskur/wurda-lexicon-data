@@ -15,10 +15,10 @@ permissions:
 
 jobs:
   ci:
-    uses: andskur/wurda-ci/.github/workflows/data-ci.yml@deb9281bdbfba0f51ee58e780c4cd139763e92f4
+    uses: andskur/wurda-ci/.github/workflows/data-ci.yml@97d4b9f9a5f283606e75d38b583b8a2b90b20b1d
     with:
       checkout-siblings: "wurda-lexicon"
-      lexicon-ref: "77bb2d417a0cab2224e284891d040a6274ca1235"
+      lexicon-ref: "89c842b713a82c76c90b1e3759f0e6e2551a7cdd"
       schema-dir: "../wurda-lexicon/schemas"
     secrets:
       WURDA_LEXICON_READ_KEY: ${{ secrets.WURDA_LEXICON_READ_KEY }}
