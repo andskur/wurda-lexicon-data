@@ -18,7 +18,7 @@ jobs:
     uses: andskur/wurda-ci/.github/workflows/data-ci.yml@97d4b9f9a5f283606e75d38b583b8a2b90b20b1d
     with:
       checkout-siblings: "wurda-lexicon"
-      lexicon-ref: "89c842b713a82c76c90b1e3759f0e6e2551a7cdd"
+      lexicon-ref: "2ec2be8e1a6e224c960db3342ec46ee4abca5fd9"
       schema-dir: "../wurda-lexicon/schemas"
     secrets:
       WURDA_LEXICON_READ_KEY: ${{ secrets.WURDA_LEXICON_READ_KEY }}
