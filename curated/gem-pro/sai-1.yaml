@@ -1,6 +1,6 @@
-# SF-373 pronoun/determiner paradigm for *saī (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:77-92)
-# Case=Acc|Gender=Masc|Number=Plur: Swift PronounInflectionData.swift:87 typo "þanzuh"; SF-426
-# Case=Acc|Gender=Fem|Number=Plur: Swift PronounInflectionData.swift:87 typo "þôzī"; SF-426
+# pronoun/determiner paradigm for *saī (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:77-92)
+# Case=Acc|Gender=Masc|Number=Plur: Swift PronounInflectionData.swift:87 typo "þanzuh"; morphology comparison
+# Case=Acc|Gender=Fem|Number=Plur: Swift PronounInflectionData.swift:87 typo "þôzī"; morphology comparison
 id: gem-pro/sai-1
 changes:
   - op: class.set

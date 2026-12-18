@@ -1,4 +1,4 @@
-# SF-372 gem-conj-wk3-j verb *habjaną mapped to verb.wk.3-j.
+# gem-conj-wk3-j verb *habjaną mapped to verb.wk.3-j.
 id: gem-pro/habjana-1
 changes:
   - op: class.set

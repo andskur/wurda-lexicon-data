@@ -1,4 +1,4 @@
-# SF-370 -s root noun *hnuts mapped to noun.root.s.
+# -s root noun *hnuts mapped to noun.root.s.
 id: gem-pro/hnuts-1
 changes:
   - op: class.set

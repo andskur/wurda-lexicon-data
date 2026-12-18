@@ -1,4 +1,4 @@
-# SF-372 / SF-376 labiovelar Verner past_indc_stem 'gasēg' for *gasehwaną.
+# / morphology comparison labiovelar Verner past_indc_stem 'gasēg' for *gasehwaną.
 id: gem-pro/gasehwana-1
 changes:
   - op: overrides.set

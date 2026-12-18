@@ -1,7 +1,7 @@
-# SF-373 pronoun/determiner paradigm for *hwaz (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:52-59)
-# Additional variant(s) on Case=Ins|Gender=Masc|Number=Sing: hwē, hwī, hwō (curated.rs stores 1 form/slot; SF-426)
+# pronoun/determiner paradigm for *hwaz (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:52-59)
+# Additional variant(s) on Case=Ins|Gender=Masc|Number=Sing: hwē, hwī, hwō (curated.rs stores 1 form/slot; morphology comparison)
 # Case=Ins|Gender=Masc|Number=Sing: Wiktionary lists hwē/hwī/hwō (Swift splits hwē Masc)
-# Additional variant(s) on Case=Ins|Gender=Neut|Number=Sing: hwē, hwī, hwō (curated.rs stores 1 form/slot; SF-426)
+# Additional variant(s) on Case=Ins|Gender=Neut|Number=Sing: hwē, hwī, hwō (curated.rs stores 1 form/slot; morphology comparison)
 # Case=Ins|Gender=Neut|Number=Sing: Wiktionary lists hwē/hwī/hwō (Swift splits hwō Neut)
 id: gem-pro/hwaz-1
 changes:

@@ -1,4 +1,4 @@
-# SF-372 / SF-376 labiovelar Verner past_indc_stem 'sēg' for *sehwaną.
+# / morphology comparison labiovelar Verner past_indc_stem 'sēg' for *sehwaną.
 id: gem-pro/sehwana-1
 changes:
   - op: overrides.set

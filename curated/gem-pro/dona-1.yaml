@@ -1,4 +1,4 @@
-# SF-372 irregular verb *dōną full paradigm from 2026-10-01 extract.
+# irregular verb *dōną full paradigm from 2026-10-01 extract.
 id: gem-pro/dona-1
 changes:
   - op: overrides.set

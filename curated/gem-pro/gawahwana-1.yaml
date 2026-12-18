@@ -1,4 +1,4 @@
-# SF-372 / SF-376 labiovelar Verner past_indc_stem 'gawōg' for *gawahwaną.
+# / morphology comparison labiovelar Verner past_indc_stem 'gawōg' for *gawahwaną.
 id: gem-pro/gawahwana-1
 changes:
   - op: overrides.set

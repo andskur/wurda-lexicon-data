@@ -1,4 +1,4 @@
-# SF-370 light i-stem Gen Plur -jǫ̂ override for *gridiz.
+# light i-stem Gen Plur -jǫ̂ override for *gridiz.
 id: gem-pro/gridiz-1
 changes:
   - op: overrides.set

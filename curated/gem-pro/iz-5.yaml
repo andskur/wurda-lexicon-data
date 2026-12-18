@@ -1,4 +1,4 @@
-# SF-373 pronoun/determiner paradigm for *iz (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:109-124)
+# pronoun/determiner paradigm for *iz (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:109-124)
 id: gem-pro/iz-5
 changes:
   - op: class.set

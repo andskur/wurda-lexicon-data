@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *frōdaz.
+# irregular/lexical comparative and superlative for *frōdaz.
 id: gem-pro/frodaz-1
 changes:
   - op: overrides.set

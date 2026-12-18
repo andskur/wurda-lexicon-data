@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *raudaz.
+# irregular/lexical comparative and superlative for *raudaz.
 id: gem-pro/raudaz-1
 changes:
   - op: overrides.set

@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *argaz.
+# irregular/lexical comparative and superlative for *argaz.
 id: gem-pro/argaz-1
 changes:
   - op: overrides.set

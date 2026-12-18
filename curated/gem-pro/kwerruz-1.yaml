@@ -1,6 +1,6 @@
-# SF-371 u-stem labiovelar/raising overrides for *kwerruz.
-# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing|Strength=Strong: kwirrijas, kwirrīs (curated.rs stores 1 form/slot; SF-426)
-# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing|Strength=Strong: kwirrijas, kwirrīs (curated.rs stores 1 form/slot; SF-426)
+# u-stem labiovelar/raising overrides for *kwerruz.
+# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing|Strength=Strong: kwirrijas, kwirrīs (curated.rs stores 1 form/slot; morphology comparison)
+# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing|Strength=Strong: kwirrijas, kwirrīs (curated.rs stores 1 form/slot; morphology comparison)
 id: gem-pro/kwerruz-1
 changes:
   - op: overrides.set

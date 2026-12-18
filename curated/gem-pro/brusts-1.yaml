@@ -1,4 +1,4 @@
-# SF-370 -s root noun *brusts mapped to noun.root.s.
+# -s root noun *brusts mapped to noun.root.s.
 id: gem-pro/brusts-1
 changes:
   - op: class.set

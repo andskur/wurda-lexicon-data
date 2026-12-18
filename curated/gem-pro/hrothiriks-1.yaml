@@ -1,4 +1,4 @@
-# SF-370 -s root noun *Hrōþirīks mapped to noun.root.s.
+# -s root noun *Hrōþirīks mapped to noun.root.s.
 id: gem-pro/hrothiriks-1
 changes:
   - op: class.set

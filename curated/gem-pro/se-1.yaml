@@ -1,8 +1,8 @@
-# SF-373 pronoun/determiner paradigm for *se- (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:20-38)
-# Defective slot omitted: Case=Nom (no nominative (Wiktionary shows stem (*se-) in parentheses); SF-426)
-# Additional variant(s) on Case=Acc: sek, sik (curated.rs stores 1 form/slot; SF-426)
+# pronoun/determiner paradigm for *se- (cross-checked with ProtoGermanicDictionary/Services/Inflections/PronounInflectionData.swift:20-38)
+# Defective slot omitted: Case=Nom (no nominative (Wiktionary shows stem (*se-) in parentheses); morphology comparison)
+# Additional variant(s) on Case=Acc: sek, sik (curated.rs stores 1 form/slot; morphology comparison)
 # Case=Acc: includes unstressed *sik
-# Defective slot omitted: Case=Gen (template omits genitive (SF-376))
+# Defective slot omitted: Case=Gen (template omits genitive)
 # Case=Ins: copies dative (merged Dat/Ins column)
 id: gem-pro/se-1
 changes:

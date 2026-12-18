@@ -1,6 +1,6 @@
-# SF-371 u-stem labiovelar/raising overrides for *merkuz.
-# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing|Strength=Strong: mirkwijas, -īs (curated.rs stores 1 form/slot; SF-426)
-# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing|Strength=Strong: mirkwijas, -īs (curated.rs stores 1 form/slot; SF-426)
+# u-stem labiovelar/raising overrides for *merkuz.
+# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing|Strength=Strong: mirkwijas, -īs (curated.rs stores 1 form/slot; morphology comparison)
+# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing|Strength=Strong: mirkwijas, -īs (curated.rs stores 1 form/slot; morphology comparison)
 id: gem-pro/merkuz-1
 changes:
   - op: overrides.set

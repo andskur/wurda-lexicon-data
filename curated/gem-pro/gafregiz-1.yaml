@@ -1,8 +1,8 @@
-# SF-371 *gafrēgiz (-iz headword with a/ja declension in 2026-10-01 extract).
-# Additional variant(s) on Case=Acc|Gender=Neut|Number=Sing|Strength=Strong: gafrēgą, -atō (curated.rs stores 1 form/slot; SF-426)
-# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing|Strength=Strong: gafrēgas, -is (curated.rs stores 1 form/slot; SF-426)
-# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing|Strength=Strong: gafrēgas, -is (curated.rs stores 1 form/slot; SF-426)
-# Additional variant(s) on Case=Nom|Gender=Neut|Number=Sing|Strength=Strong: gafrēgą, -atō (curated.rs stores 1 form/slot; SF-426)
+# *gafrēgiz (-iz headword with a/ja declension in 2026-10-01 extract).
+# Additional variant(s) on Case=Acc|Gender=Neut|Number=Sing|Strength=Strong: gafrēgą, -atō (curated.rs stores 1 form/slot; morphology comparison)
+# Additional variant(s) on Case=Gen|Gender=Masc|Number=Sing|Strength=Strong: gafrēgas, -is (curated.rs stores 1 form/slot; morphology comparison)
+# Additional variant(s) on Case=Gen|Gender=Neut|Number=Sing|Strength=Strong: gafrēgas, -is (curated.rs stores 1 form/slot; morphology comparison)
+# Additional variant(s) on Case=Nom|Gender=Neut|Number=Sing|Strength=Strong: gafrēgą, -atō (curated.rs stores 1 form/slot; morphology comparison)
 id: gem-pro/gafregiz-1
 changes:
   - op: class.set

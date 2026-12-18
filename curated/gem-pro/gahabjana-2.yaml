@@ -1,4 +1,4 @@
-# SF-372 j-present strong verb *gahabjaną: stems[0] includes template j='j'.
+# j-present strong verb *gahabjaną: stems[0] includes template j='j'.
 id: gem-pro/gahabjana-2
 changes:
   - op: stems.set

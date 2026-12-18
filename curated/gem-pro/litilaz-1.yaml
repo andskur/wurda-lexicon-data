@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *lītilaz.
+# irregular/lexical comparative and superlative for *lītilaz.
 id: gem-pro/litilaz-1
 changes:
   - op: overrides.set

@@ -1,4 +1,4 @@
-# SF-372 gem-conj-wk1-j verb *drupatjaną: verb.wk.1 present + dental-syncopated past overrides.
+# gem-conj-wk1-j verb *drupatjaną: verb.wk.1 present + dental-syncopated past overrides.
 id: gem-pro/drupatjana-1
 changes:
   - op: class.set

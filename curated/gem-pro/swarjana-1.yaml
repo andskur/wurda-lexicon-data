@@ -1,4 +1,4 @@
-# SF-372 j-present strong verb *swarjaną: stems[0] includes template j='j'.
+# j-present strong verb *swarjaną: stems[0] includes template j='j'.
 id: gem-pro/swarjana-1
 changes:
   - op: stems.set

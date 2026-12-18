@@ -1,4 +1,4 @@
-# SF-371 irregular/lexical comparative and superlative for *armaz.
+# irregular/lexical comparative and superlative for *armaz.
 id: gem-pro/armaz-1
 changes:
   - op: overrides.set

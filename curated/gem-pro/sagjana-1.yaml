@@ -1,4 +1,4 @@
-# SF-372 gem-conj-wk3-j verb *sagjaną mapped to verb.wk.3-j.
+# gem-conj-wk3-j verb *sagjaną mapped to verb.wk.3-j.
 id: gem-pro/sagjana-1
 changes:
   - op: class.set
