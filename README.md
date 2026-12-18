@@ -8,7 +8,7 @@ Raw upstream Wiktextract dumps are never committed to git; releases combine this
 
 - [config/build.toml](config/build.toml): Pinned Wiktextract `2026-10-01` source metadata and SHA-256 checksums (`extract_sha256` and `extract_content_sha256`), `gem-pro` pairing/suffix settings, and release gates (`min_sdk = "0.1.0"`, `fail_on_unexplained_form_differences = true`).
 - [ids/gem-pro.tsv](ids/gem-pro.tsv): Stable permanent entry ID map (`5,760` `gem-pro/<slug>-<n>` rows plus TSV header).
-- [curated/gem-pro/](curated/gem-pro/): Per-entry curated YAML files (`193` files covering `254` reviewed/override operations across irregular nouns, adjectives, verbs, and pronouns).
+- [curated/gem-pro/](curated/gem-pro/): Per-entry curated YAML files (`193` files covering `254` curated operations, all `status: imported` pending review, across irregular nouns, adjectives, verbs, and pronouns).
 - [sources/works.yaml](sources/works.yaml): Scholarly works catalog (`enwiktionary`, `pgd`) referenced by curated entry citations.
 - [reviewers.yaml](reviewers.yaml): Authorized reviewer registry for `reviewed` and `verified` curated changes.
 - [docs/](docs/): Engineering decisions ([docs/decisions.md](docs/decisions.md)), release checklist ([docs/release-checklist.md](docs/release-checklist.md)), and draft release notes ([docs/release-notes-v2026.10.01-1-draft.md](docs/release-notes-v2026.10.01-1-draft.md)).
