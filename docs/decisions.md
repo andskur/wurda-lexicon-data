@@ -58,3 +58,13 @@ This log records curated-data and source-catalog decisions in `wurda-lexicon-dat
 - **Spec section:** `wurda-lexicon/docs/spec.md` (`Releases`, `Manifest format`, `Builder config`)
 - **PR:** https://github.com/andskur/wurda-lexicon-data/pull/8
 
+
+## 2026-12-18: Ignore private `andskur/wurda-ci*` reusable workflows in Dependabot
+
+- **Question:** How should `.github/dependabot.yml` handle `git_dependencies_not_reachable` errors when scanning reusable workflow references to the private `andskur/wurda-ci` repository?
+- **Options:**
+  1. Provision a Personal Access Token as a Dependabot `git` registry secret so Dependabot can clone `andskur/wurda-ci`.
+  2. Ignore `andskur/wurda-ci*` in `.github/dependabot.yml` and bump `wurda-ci` commit SHAs explicitly when shared workflows change.
+- **Choice:** Option 2.
+- **Reason:** Avoids storing a broad personal-account PAT in Dependabot secrets while keeping Dependabot `github-actions` updates green for third-party actions.
+- **Section:** Repository CI / Dependabot configuration
