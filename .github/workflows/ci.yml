@@ -20,5 +20,3 @@ jobs:
       checkout-siblings: "wurda-lexicon"
       lexicon-ref: "d385473359d5e5bcdcb524548b698714d3eb9a0d"
       schema-dir: "../wurda-lexicon/schemas"
-    secrets:
-      WURDA_LEXICON_READ_KEY: ${{ secrets.WURDA_LEXICON_READ_KEY }}
