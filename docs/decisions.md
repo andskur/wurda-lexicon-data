@@ -68,3 +68,42 @@ This log records curated-data and source-catalog decisions in `wurda-lexicon-dat
 - **Choice:** Option 2.
 - **Reason:** Avoids storing a broad personal-account PAT in Dependabot secrets while keeping Dependabot `github-actions` updates green for third-party actions.
 - **Section:** Repository CI / Dependabot configuration
+
+## 2026-12-19: Rebuild unsigned draft release pack in format 2.0
+
+- **Question:** How should the unsigned draft release `v2026.10.01-1-draft` move to pack format 2.0 while the pinned raw Wiktextract extract is not present locally, and what `wurda-lexicon` commit should CI pin?
+- **Options:**
+  1. Wait for a fresh download of the raw Wiktextract extract and re-run the full preview pipeline.
+  2. Rebuild `.wpk`, `manifest.json`, and `SHA256SUMS` losslessly from the draft release's unchanged `wurda-lexicon-gem-pro-2026.10.01-1.jsonl.zst` export (leaving the SQLite export, JSONL export, and preview reports untouched), replace only those three assets on the unsigned draft release, and bump `lexicon-ref` in `.github/workflows/ci.yml` to `518d7b8a7b71d2400a3bc8f22574472910cd23bf`.
+- **Choice:** Option 2.
+- **Reason:** The JSONL export preserves every entry, sense, gloss, fact, source, review, form, rune key, Wiktionary form, etymology link, full expanded descendant tree with per-node sources and reviews, name element, and redirect. Rebuilding from it updates the draft pack to format `2.0` under the `5,000,000`-byte limit without altering the preview reports or exports, and keeps the draft unsigned and unpublished pending maintainer and expert review.
+  - **Updated draft release assets (`v2026.10.01-1-draft`, `draft: true`, `prerelease: false`):**
+    - `wurda-lexicon-gem-pro-2026.10.01-1.wpk`: `4,703,602` bytes (down from `115,986,808` bytes, `24.66x` smaller), SHA-256 `e5a3fc9f734be248b177b7a16eac0412b40ca7a58d141dd7068713b906ca99d4`
+    - `manifest.json`: `550` bytes (`"format": "2.0"`, unsigned), SHA-256 `a56c87ed9a9dcf20a89c6a70268e5cea4371763bc34753fcd9e8b598db9eab33`
+    - `SHA256SUMS`: `562` bytes, SHA-256 `9913aa2e445d713b24f51db00870d1a3288dbf7b3880c183b3de6f78a5cbf868`
+    - Unchanged assets: `wurda-lexicon-gem-pro-2026.10.01-1.sqlite.zst` (`19,624,630` bytes), `wurda-lexicon-gem-pro-2026.10.01-1.jsonl.zst` (`5,094,535` bytes, SHA-256 `d6debce90ef90b867b4256627cc688ba5a0ab93c3fbd36434ea5d0bf00001dd6`), `report.json` (`1,679,560` bytes), `report.md` (`495,464` bytes).
+  - **Verification:** `Pack::open` + `pack.verify()` passed; `verify_pack_matches_jsonl` passed for all `5,760` entries (`0` differences); two independent builds produced byte-identical `.wpk` output; `wurda` CLI smoke tests (`info`, `search sword`, `entry gem-pro/swerda-1`, `rhyme harjaz`) succeeded against the rebuilt pack.
+  - **Dedup counts:** `349,706` strings, `5,783` sources, `1` review, `133,654` unique `ETYM_NODES` (`480,269` expanded descendants).
+  - **Per-section sizes (bytes, stored vs logical uncompressed):**
+
+| Section | Stored | Uncompressed | Compressed |
+| --- | ---: | ---: | --- |
+| `Meta` | 468 | 468 | false |
+| `Strings` | 1,540,180 | 4,835,904 | true |
+| `Entries` | 543,943 | 1,339,314 | true |
+| `Forms` | 800,435 | 1,937,662 | true |
+| `Postings` | 565,431 | 1,786,948 | true |
+| `FstId` | 32,504 | 32,504 | false |
+| `FstLemma` | 31,487 | 31,487 | false |
+| `FstForm` | 91,362 | 91,362 | false |
+| `FstGloss` | 39,886 | 39,886 | false |
+| `FstRunekey` | 107,951 | 107,951 | false |
+| `Names` | 2 | 2 | false |
+| `Etym` | 116,953 | 187,527 | true |
+| `Redirects` | 1 | 1 | false |
+| `EtymNodes` | 798,485 | 1,946,474 | true |
+| `Sources` | 33,455 | 80,391 | true |
+| `Reviews` | 2 | 2 | false |
+
+  - **CI pin:** Bumped `lexicon-ref` in `.github/workflows/ci.yml` from `2ec2be8e1a6e224c960db3342ec46ee4abca5fd9` to `518d7b8a7b71d2400a3bc8f22574472910cd23bf`.
+- **Spec section:** `wurda-lexicon/docs/spec.md` (`Pack format`, `Releases`, `Manifest format`)
