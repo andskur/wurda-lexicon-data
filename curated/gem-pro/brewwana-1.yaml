@@ -1,0 +1,6 @@
+id: gem-pro/brewwana-1
+changes:
+  - op: stems.set
+    stems: ["breww", "brauw", "bruw", "bruw"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/brewwaną" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

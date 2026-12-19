@@ -1,0 +1,45 @@
+id: gem-pro/alamann-1
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/Alamann-" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "Alamann-"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/Alamann-" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "Alamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/Alamann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "Alamann"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/Alamann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "Alamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/Alamann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "Alamannų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/Alamann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "Alamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/Alamann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "Alamannǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/Alamann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "Alamanni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/Alamann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "Alamannē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/Alamann-" }

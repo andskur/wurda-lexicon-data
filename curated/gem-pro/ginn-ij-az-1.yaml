@@ -1,0 +1,7 @@
+id: gem-pro/ginn-ij-az-1
+changes:
+  - op: entry.move
+    new_page: "Reconstruction:Proto-Germanic/ginn(ij)az"
+    new_lemma: "ginnaz"
+    reason: "Use canonical Wiktionary lemma without optional parentheses for runic spelling."
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

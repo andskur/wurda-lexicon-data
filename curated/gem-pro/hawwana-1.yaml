@@ -1,0 +1,6 @@
+id: gem-pro/hawwana-1
+changes:
+  - op: stems.set
+    stems: ["haww", "hehauw", "hehaww", "haww"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hawwaną" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

@@ -1,0 +1,6 @@
+id: gem-pro/threwwana-1
+changes:
+  - op: stems.set
+    stems: ["þreww", "þrauw", "þruw", "þruw"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/þrewwaną" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

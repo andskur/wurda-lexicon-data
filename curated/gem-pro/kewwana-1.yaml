@@ -1,0 +1,6 @@
+id: gem-pro/kewwana-1
+changes:
+  - op: stems.set
+    stems: ["keww", "kauw", "kuw", "kuw"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kewwaną" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

@@ -1,0 +1,57 @@
+id: gem-pro/markomann-1
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/markōmann-" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "markōmann-"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/markōmann-" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "markōmanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/markōmann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "markōmann"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/markōmann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "markōmanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/markōmann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "markōmannų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/markōmann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Plur"
+        form: "markōmannunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/markōmann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "markōmanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/markōmann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "markōmannǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/markōmann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "markōmanni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/markōmann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Plur"
+        form: "markōmannumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/markōmann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "markōmannē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/markōmann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Plur"
+        form: "markōmannumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/markōmann-" }

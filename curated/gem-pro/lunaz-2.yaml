@@ -1,0 +1,57 @@
+id: gem-pro/lunaz-2
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lunaz" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "lunaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lunaz" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "lunizō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lunaz" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "lunaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lunaz" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "lunizō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lunaz" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "lunaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lunaz" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Plur"
+        form: "lunizō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lunaz" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "luniziz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lunaz" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "lunizǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lunaz" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "lunizi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lunaz" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Plur"
+        form: "lunizumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lunaz" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "lunizē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lunaz" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Plur"
+        form: "lunizumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/lunaz" }

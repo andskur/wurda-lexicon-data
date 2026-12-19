@@ -1,0 +1,57 @@
+id: gem-pro/harjamann-1
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/harjamann-" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "harjamann-"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/harjamann-" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "harjamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/harjamann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "harjamann"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/harjamann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "harjamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/harjamann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "harjamannų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/harjamann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Plur"
+        form: "harjamannunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/harjamann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "harjamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/harjamann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "harjamannǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/harjamann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "harjamanni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/harjamann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Plur"
+        form: "harjamannumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/harjamann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "harjamannē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/harjamann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Plur"
+        form: "harjamannumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/harjamann-" }

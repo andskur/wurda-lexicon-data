@@ -4,4 +4,4 @@ changes:
   - op: stems.set
     stems: ["gabidj", "gabad", "gabēd", "gabed"]
     source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/gabidjaną (2026-10-01 extract)" }
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

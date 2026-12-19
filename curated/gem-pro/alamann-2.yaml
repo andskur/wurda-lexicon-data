@@ -1,0 +1,57 @@
+id: gem-pro/alamann-2
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alamann-" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "alamann-"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alamann-" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "alamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alamann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "alamann"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alamann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "alamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alamann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "alamannų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alamann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Plur"
+        form: "alamannunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alamann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "alamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alamann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "alamannǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alamann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "alamanni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alamann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Plur"
+        form: "alamannumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alamann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "alamannē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alamann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Plur"
+        form: "alamannumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alamann-" }

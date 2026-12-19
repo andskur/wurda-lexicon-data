@@ -1,0 +1,57 @@
+id: gem-pro/skipamann-1
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skipamann-" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "skipamann-"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skipamann-" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "skipamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skipamann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "skipamann"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skipamann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "skipamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skipamann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "skipamannų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skipamann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Plur"
+        form: "skipamannunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skipamann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "skipamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skipamann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "skipamannǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skipamann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "skipamanni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skipamann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Plur"
+        form: "skipamannumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skipamann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "skipamannē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skipamann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Plur"
+        form: "skipamannumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/skipamann-" }

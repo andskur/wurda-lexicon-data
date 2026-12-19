@@ -1,0 +1,57 @@
+id: gem-pro/akramann-1
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/akramann-" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "akramann-"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/akramann-" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "akramanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/akramann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "akramann"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/akramann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "akramanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/akramann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "akramannų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/akramann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Plur"
+        form: "akramannunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/akramann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "akramanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/akramann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "akramannǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/akramann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "akramanni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/akramann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Plur"
+        form: "akramannumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/akramann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "akramannē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/akramann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Plur"
+        form: "akramannumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/akramann-" }

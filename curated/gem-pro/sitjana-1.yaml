@@ -4,4 +4,4 @@ changes:
   - op: stems.set
     stems: ["sitj", "sat", "sēt", "set"]
     source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sitjaną (2026-10-01 extract)" }
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

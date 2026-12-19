@@ -1,0 +1,57 @@
+id: gem-pro/wigamann-1
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wīgamann-" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "wīgamann-"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wīgamann-" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "wīgamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wīgamann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "wīgamann"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wīgamann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "wīgamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wīgamann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "wīgamannų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wīgamann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Plur"
+        form: "wīgamannunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wīgamann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "wīgamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wīgamann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "wīgamannǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wīgamann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "wīgamanni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wīgamann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Plur"
+        form: "wīgamannumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wīgamann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "wīgamannē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wīgamann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Plur"
+        form: "wīgamannumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wīgamann-" }

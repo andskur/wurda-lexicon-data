@@ -4,4 +4,4 @@ changes:
   - op: stems.set
     stems: ["rafj", "rōf", "rōb", "rab"]
     source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/rafjaną (2026-10-01 extract)" }
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

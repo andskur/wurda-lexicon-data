@@ -1,0 +1,6 @@
+id: gem-pro/kwerrana-1
+changes:
+  - op: stems.set
+    stems: ["kwerr", "kwarr", "kurr", "kurr"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/kwerraną" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

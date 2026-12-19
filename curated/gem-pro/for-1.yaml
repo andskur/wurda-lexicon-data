@@ -1,0 +1,33 @@
+id: gem-pro/for-1
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/fōr" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "fōr"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/fōr" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "fōr"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/fōr" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "fōr"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/fōr" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "funiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/fōr" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "funi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/fōr" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "funē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/fōr" }

@@ -1,0 +1,6 @@
+id: gem-pro/swerana-1
+changes:
+  - op: stems.set
+    stems: ["swer", "swar", "swēr", "swur"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sweraną" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

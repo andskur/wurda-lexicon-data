@@ -2,7 +2,7 @@
 id: gem-pro/aigana-1
 changes:
   - op: overrides.set
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
     overrides:
       - kind: full_table
         slot: "Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"

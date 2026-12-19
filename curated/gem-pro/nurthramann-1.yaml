@@ -1,0 +1,57 @@
+id: gem-pro/nurthramann-1
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþramann-" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "nurþramann-"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþramann-" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "nurþramanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþramann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "nurþramann"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþramann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "nurþramanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþramann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "nurþramannų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþramann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Plur"
+        form: "nurþramannunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþramann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "nurþramanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþramann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "nurþramannǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþramann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "nurþramanni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþramann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Plur"
+        form: "nurþramannumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþramann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "nurþramannē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþramann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Plur"
+        form: "nurþramannumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/nurþramann-" }

@@ -4,4 +4,4 @@ changes:
   - op: class.set
     class: "noun.root.s"
     source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/alhs (2026-10-01 extract)" }
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

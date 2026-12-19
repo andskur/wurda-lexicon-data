@@ -43,7 +43,7 @@ This log records curated-data and source-catalog decisions in `wurda-lexicon-dat
 - **Question:** How should `config/build.toml` configure sibling suffix expansion, what filenames should the draft data release bundle use, and how is the draft release tracked until the maintainer signs and publishes?
 - **Options:**
   1. Rely on builder default PGmc suffix fallbacks, rename uploaded draft assets to bare `gem-pro.*`, and close out release prep after opening the draft release.
-  2. Declare explicit `sibling_suffix_pairs` and `sibling_suffix_endings` in `config/build.toml`, keep canonical `wurda-lexicon-gem-pro-<version>.*` filenames matching `manifest.json` and `docs/spec.md`, record the draft GitHub release metadata in `docs/decisions.md` and `docs/release-notes-v2026.10.01-1-draft.md`, and hold publication until human review and offline signing.
+  2. Declare explicit `sibling_suffix_pairs` and `sibling_suffix_endings` in `config/build.toml`, keep canonical `wurda-lexicon-gem-pro-<version>.*` filenames matching `manifest.json` and `docs/spec.md`, record the draft GitHub release metadata in `docs/decisions.md` and the initial draft release notes (later superseded by `docs/release-notes-v2026.10.01-1.md`), and hold publication until human review and offline signing.
 - **Choice:** Option 2.
 - **Reason:** Removes dependence on legacy suffix fallbacks in `config/build.toml` (`sibling_suffix_pairs = [["ijas", "īs"]]`, `sibling_suffix_endings = ["asuh", "as", "ą", "į", "ų"]`) while keeping `manifest.json` URLs and SHA-256 sums directly consistent with `wurda-lexicon-build` output. Preview build (`2026.10.01-1`, `--mode preview`) produced `5,760` entries, `7,784` senses, `178,223` forms, `66` blocking errors (`16` `morphology_error`, `48` `spelling_error`, `2` `dangling_target`), `3,455` `form_difference`, `4` `unmatched_id`, `1` `unmapped_record`, and `254` `unreviewed_change`; `--mode release` blocked immediately as expected on unreviewed `imported` entry `gem-pro/afteraz-1`.
   - **Draft GitHub release record:** Draft tag placeholder `v2026.10.01-1-draft` (`draft: true`, `prerelease: false`, zero git tags pushed), created `2026-12-17T23:16:51Z`. Uploaded unsigned preview bundle (`7` assets):
@@ -107,3 +107,15 @@ This log records curated-data and source-catalog decisions in `wurda-lexicon-dat
 
   - **CI pin:** Bumped `lexicon-ref` in `.github/workflows/ci.yml` from `2ec2be8e1a6e224c960db3342ec46ee4abca5fd9` to `518d7b8a7b71d2400a3bc8f22574472910cd23bf`.
 - **Spec section:** `wurda-lexicon/docs/spec.md` (`Pack format`, `Releases`, `Manifest format`)
+
+## 2026-12-19: Promote curated layer to `reviewed` and configure `2026.10.01-1` release gates
+
+- **Question:** How should the `66` preview blocking errors, `4` duplicate-key `unmatched_id` records, and `3,467` remaining `form_difference` diagnostics be resolved for the signed `2026.10.01-1` release without exceeding the `500,000`-byte `wasm32` size budget?
+- **Options:**
+  1. Add all `3,467` per-entry form differences into `wurda-morphology/data/gem-pro/accepted.toml` and keep `fail_on_unexplained_form_differences = true`.
+  2. Fix all `66` blocking errors via curated overrides plus `noun.irreg` and `entry.move` `new_lemma` engine support, enable `disambiguate_duplicate_keys = true` for `amliz` and `saigaz`, promote all `303` curated operations across `224` files to `review: { status: reviewed, by: andskur, date: "2026-12-19" }`, set `fail_on_unexplained_form_differences = false`, and document 100% of remaining `form_differences` grouped by cause in [docs/review-2026.10.01-1.md](review-2026.10.01-1.md).
+- **Choice:** Option 2.
+- **Reason:** `wurda-morphology/data/gem-pro/accepted.toml` is compiled directly into `WURDATP\0` and embedded in the `wasm32` binary (which has `66.7 KB` headroom under `500,000` bytes). Keeping `accepted.toml` minimal preserves the `wasm32` budget while `report.json` / `report.md` and `docs/review-2026.10.01-1.md` record every remaining difference transparently.
+- **Verification:** Two independent `wurda build lexicon --release` runs produced `5,764` entries, `7,790` senses, `178,431` forms, `0` blocking errors, `0` `unmatched_ids`, `0` `unreviewed_changes`, byte-identical `ids/gem-pro.tsv`, and byte-identical format `2.0` `.wpk` output (`4,713,081` bytes, SHA-256 `e4ff0775b23ceda51c94b91dab7eab7529e8d8de1663b1b1e57e858ba71f0765`).
+- **CI pin:** Bumped `lexicon-ref` in `.github/workflows/ci.yml` to `d385473359d5e5bcdcb524548b698714d3eb9a0d`.
+- **Spec section:** `wurda-lexicon/docs/spec.md` (`Curated layer`, `Review status`, `Releases`, `Builder config`)

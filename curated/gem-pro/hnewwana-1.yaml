@@ -1,0 +1,6 @@
+id: gem-pro/hnewwana-1
+changes:
+  - op: stems.set
+    stems: ["hneww", "hnauw", "hnuw", "hnuw"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hnewwaną" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

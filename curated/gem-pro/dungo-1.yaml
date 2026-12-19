@@ -1,0 +1,16 @@
+id: gem-pro/dungo-1
+changes:
+  - op: etymology.remove
+    relation: cognate
+    lang: gem-pro
+    term: "*dungijǭ"
+    reason: "Disambiguate target between gem-pro/dungijo-1 (mound/dunghill) and gem-pro/dungijo-2."
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: etymology.add
+    relation: cognate
+    lang: gem-pro
+    term: "*dungijǭ"
+    gloss: "pile, heap"
+    target_id: "gem-pro/dungijo-1"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/dungō" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

@@ -4,4 +4,4 @@ changes:
   - op: stems.set
     stems: ["habj", "hōf", "hōb", "hab"]
     source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/habjaną (2026-10-01 extract, Etymology 2)" }
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

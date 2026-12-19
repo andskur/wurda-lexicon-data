@@ -4,4 +4,4 @@ changes:
   - op: stems.set
     stems: ["dawj", "dōw", "dōw", "daw"]
     source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/dawjaną (2026-10-01 extract)" }
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
