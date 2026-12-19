@@ -45,6 +45,8 @@ All content in `wurda-lexicon-data` is licensed under the Creative Commons Attri
 
 - [config/build.toml](config/build.toml): Pinned Wiktextract `2026-10-01` source metadata and SHA-256 checksums, pairing and suffix settings, and release gates (`min_sdk = "0.1.0"`).
 - [ids/gem-pro.tsv](ids/gem-pro.tsv): Stable permanent entry ID map (`5,764` rows plus header).
+- [data/language-names.tsv](data/language-names.tsv): Language-code to English-name lookup table (`405` codes plus header and attribution comment) derived from the pinned `2026-10-01` Wiktextract extract.
+- [scripts/extract_language_names.py](scripts/extract_language_names.py): Deterministic Python 3 stdlib script that regenerates and `--check`s [data/language-names.tsv](data/language-names.tsv) from the pinned extract.
 - [curated/gem-pro/](curated/gem-pro/): Per-entry curated YAML files (`224` files covering `303` reviewed operations across irregular nouns, adjectives, verbs, and pronouns).
 - [sources/works.yaml](sources/works.yaml): Scholarly works catalog (`enwiktionary`, `pgd`) cited by curated entries.
 - [reviewers.yaml](reviewers.yaml): Authorized reviewer registry for `reviewed` and `verified` curated changes.

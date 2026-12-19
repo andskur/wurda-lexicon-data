@@ -119,3 +119,13 @@ This log records curated-data and source-catalog decisions in `wurda-lexicon-dat
 - **Verification:** Two independent `wurda build lexicon --release` runs produced `5,764` entries, `7,790` senses, `178,431` forms, `0` blocking errors, `0` `unmatched_ids`, `0` `unreviewed_changes`, byte-identical `ids/gem-pro.tsv`, and byte-identical format `2.0` `.wpk` output (`4,713,081` bytes, SHA-256 `e4ff0775b23ceda51c94b91dab7eab7529e8d8de1663b1b1e57e858ba71f0765`).
 - **CI pin:** Bumped `lexicon-ref` in `.github/workflows/ci.yml` to `d385473359d5e5bcdcb524548b698714d3eb9a0d`.
 - **Spec section:** `wurda-lexicon/docs/spec.md` (`Curated layer`, `Review status`, `Releases`, `Builder config`)
+
+## 2026-12-19: Generate language-names TSV from the pinned 2026-10-01 extract
+
+- **Question:** How to derive a deterministic code-to-English-name table for descendant tree rendering strictly from the pinned `2026-10-01` Wiktextract extract, handling noisy Wiktextract `lang` strings and multi-name codes such as `la`, `gem-pro`, `ine-pro`, `urj-pro`, and sentinel codes `unknown` and `und`.
+- **Options:**
+  1. Take only the raw most frequent `descendants[].lang` value (gives `unknown` for `ine-pro` and `gem-pro`, `Medieval Latin` for `la`, and noisy `"→ Sami"`/`"Mora"` for `und`).
+  2. Filter out malformed labels and sentinel codes (`unknown`, `und`), and tally clean English names across recursive `descendants[]`, root entries (`lang_code`/`lang`), and `etymology_templates` (`inh`, `der`, `bor`, `lbor`, `slbor`, `ubor`, `cog`, `ncog`, `noncog`) strictly within the pinned extract, breaking ties lexicographically.
+- **Choice:** Option 2, implemented in `scripts/extract_language_names.py` (Python 3 stdlib only, verifying `extract_sha256` from `config/build.toml`) and stored in `data/language-names.tsv` (`405` codes, LF endings, CC BY-SA 4.0 attribution header).
+- **Reason:** Every name comes strictly from the pinned `2026-10-01` extract with zero external sources. Combining descendant items, root records, and etymology template expansions resolves `ine-pro` to `Proto-Indo-European`, `gem-pro` to `Proto-Germanic`, `la` to `Latin`, and `urj-pro` to `Proto-Uralic`, while excluding `unknown` and `und` ensures undetermined nodes print their code alone instead of noisy text. No pack or release asset is modified.
+- **Spec section:** `wurda-lexicon/docs/spec.md` (`Attribution`, `Etymology`), CLI descendant tree display
