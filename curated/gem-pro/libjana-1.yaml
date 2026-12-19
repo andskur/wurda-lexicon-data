@@ -4,4 +4,4 @@ changes:
   - op: class.set
     class: "verb.wk.3-j"
     source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/libjaną (2026-10-01 extract)" }
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

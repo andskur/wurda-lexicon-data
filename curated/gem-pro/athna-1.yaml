@@ -1,0 +1,57 @@
+id: gem-pro/athna-1
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aþna-" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "aþnaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aþna-" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "aþnōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aþna-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "aþn"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aþna-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "aþnōz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aþna-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "aþną"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aþna-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Plur"
+        form: "aþnanz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aþna-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "aþnas"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aþna-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "aþnǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aþna-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "aþnai"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aþna-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Plur"
+        form: "aþnamaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aþna-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "aþnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aþna-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Plur"
+        form: "aþnamiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aþna-" }

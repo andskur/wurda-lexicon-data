@@ -1,0 +1,6 @@
+id: gem-pro/blewwana-1
+changes:
+  - op: stems.set
+    stems: ["bleww", "blauw", "bluw", "bluw"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/blewwaną" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

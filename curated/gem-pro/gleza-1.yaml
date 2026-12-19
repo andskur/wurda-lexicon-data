@@ -1,0 +1,10 @@
+id: gem-pro/gleza-1
+changes:
+  - op: gender.set
+    gender: Neut
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/glēzą" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: class.set
+    class: "noun.a.n"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/glēzą" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

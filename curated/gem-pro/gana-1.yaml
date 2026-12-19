@@ -2,7 +2,7 @@
 id: gem-pro/gana-1
 changes:
   - op: overrides.set
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
     overrides:
       - kind: full_table
         slot: "Mood=Imp|Number=Dual|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act"

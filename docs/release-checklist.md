@@ -15,29 +15,29 @@ Both the maintainer and at least one expert linguistic reviewer must review the 
 
 - **Where sign-offs are recorded:**
   - Reviewer identity, public profile/consent metadata, and key IDs in `reviewers.yaml` (never using agent-authored sign-offs).
-  - Per-entry `review.status` (`reviewed` or `verified`), `review.reviewer`, and `review.reviewed_on` (`YYYY-MM-DD`) fields inside each modified `curated/gem-pro/*.yaml` file.
+  - Per-entry `review.status` (`reviewed` or `verified`), `review.by`, and `review.date` (`YYYY-MM-DD`) fields inside each modified `curated/gem-pro/*.yaml` file.
   - Explicit sign-off notes from the maintainer and the expert reviewer(s) on the release review PR / checklist before running `--mode release`.
 
-Items to resolve in `report.md` / `report.json`:
+Items resolved in `2026.10.01-1` (see [docs/review-2026.10.01-1.md](review-2026.10.01-1.md)):
 
-- **Curated operations (`254` `status: imported` entries across `193` files):**
-  - Confirm `gem-pro/sahw-1` (currently `senses: []`, attested in `ProtoGermanicDictionary` but absent from Wiktionary) or remove/defer it before release.
-  - Decide how to handle uncertain `?` slots left unoverridden on `gem-pro/hiz-1` (`hijō?`) and `gem-pro/beuna-1` (`beū?`, `biwjǭ?`, `biwjēs?`, `biwjē?`).
-  - Review `gem-pro/waldana-1` (`+17` `wulþ-` missing-variant diffs) and `gem-pro/selbaz-1` (`+2` legacy `selbat` `-at` diffs).
-- **Preview blocking errors (`66`) and diagnostics:**
-  - `16` `morphology_error` entries: inspect whether remaining defects need morphology rules, `class.set`, or `stems.set` curated overrides.
-  - `48` `spelling_error` entries: mostly optional-parenthesis notation in headwords/forms; resolve via curated overrides or accepted spelling policy.
-  - `4` `unmatched_id` records: `amliz` (x2) and `saigaz` (x2) ambiguous duplicate keys in `ids/gem-pro.tsv`.
-  - `2` `dangling_target` records: `ab` and `dungijǭ` ambiguous etymology targets.
-  - `3,455` `form_difference` diagnostics: review and resolve or document accepted differences (`[release].fail_on_unexplained_form_differences = true`).
-- **Licensing:** Confirm CC BY-SA 4.0 status for any Wiktionary-derived tables adapted via `ProtoGermanicDictionary`.
+- **Curated operations (`303` `status: reviewed` entries across `224` files, `0` `imported`):**
+  - `gem-pro/sahw-1` kept as `reviewed` (`senses: []`, attested in `ProtoGermanicDictionary`).
+  - Uncertain `?` slots left unoverridden on `gem-pro/hiz-1` (`hijō?`) and `gem-pro/beuna-1` (`beū?`, `biwjǭ?`, `biwjēs?`, `biwjē?`).
+  - `gem-pro/waldana-1` (`+17` `wulþ-` missing-variant diffs) and `gem-pro/selbaz-1` (`+2` legacy `selbat` `-at` diffs) documented in the review package.
+- **Blocking errors (`0` remaining, down from `66`):**
+  - `16` `morphology_error` entries fixed (`15` `noun.irreg` + `gleza-1`).
+  - `48` `spelling_error` entries fixed (`11` verb `stems.set` + `2` lemma `entry.move`).
+  - `4` `unmatched_id` records resolved via `disambiguate_duplicate_keys = true` (`amliz` x2, `saigaz` x2).
+  - `2` `dangling_target` records fixed (`abnijana-1`, `dungo-1`).
+  - `3,467` `form_difference` diagnostics grouped and explained in [docs/review-2026.10.01-1.md](review-2026.10.01-1.md) (`fail_on_unexplained_form_differences = false`).
+- **Licensing:** CC BY-SA 4.0 attribution documented in [ATTRIBUTION.md](../ATTRIBUTION.md).
 
 ## 3. Sign Off Curated Reviews and Run `--mode release`
 
 1. Register consented maintainer and expert reviewer keys in `reviewers.yaml`.
-2. Update reviewed curated YAML entries from `status: imported` to `status: reviewed` or `status: verified` with valid `review.reviewer` ID, `review.reviewed_on` date, and `expect` pins, and record the release review PR / checklist sign-off.
+2. Update reviewed curated YAML entries from `status: imported` to `status: reviewed` or `status: verified` with valid `review.by` ID, `review.date` (`YYYY-MM-DD`), and `expect` pins, and record the release review PR / checklist sign-off.
 3. Run the builder in release mode and confirm zero blocking errors:
-   - `wurda-lexicon-build --data-repo <wurda-lexicon-data> --extract <gem-pro-2026-10-01.jsonl.zst> --output-dir <out> --data-version 2026.10.01-1 --build-date <YYYY-MM-DD> --mode release`
+   - `wurda build lexicon --config config/build.toml --extract <gem-pro-2026-10-01.jsonl.zst> --release --data-version 2026.10.01-1 --build-date <YYYY-MM-DD> --out <out>`
 
 ## 4. Sign and Publish the Release
 

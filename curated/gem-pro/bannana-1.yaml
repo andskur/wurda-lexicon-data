@@ -1,0 +1,6 @@
+id: gem-pro/bannana-1
+changes:
+  - op: stems.set
+    stems: ["bann", "bebann", "bebann", "bann"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/bannaną" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

@@ -4,8 +4,8 @@ changes:
   - op: class.set
     class: "verb.st.7"
     source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/waldaną (2026-10-01 extract)" }
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
   - op: stems.set
     stems: ["wald", "wewald", "wewald", "wald"]
     source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/waldaną (2026-10-01 extract)" }
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

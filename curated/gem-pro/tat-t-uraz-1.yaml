@@ -1,0 +1,7 @@
+id: gem-pro/tat-t-uraz-1
+changes:
+  - op: entry.move
+    new_page: "Reconstruction:Proto-Germanic/tat(t)uraz"
+    new_lemma: "taturaz"
+    reason: "Use canonical Wiktionary lemma without optional parentheses for runic spelling."
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

@@ -1,0 +1,57 @@
+id: gem-pro/aigin-1
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aigin" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "aigin"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aigin" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "aiginþ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aigin" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "aigin"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aigin" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "aiginþ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aigin" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "aigin"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aigin" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Plur"
+        form: "aiginþ"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aigin" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "aiginþiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aigin" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "aiginþǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aigin" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "aiginþi"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aigin" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Plur"
+        form: "aiginþumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aigin" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "aiginþē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aigin" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Plur"
+        form: "aiginþumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/aigin" }

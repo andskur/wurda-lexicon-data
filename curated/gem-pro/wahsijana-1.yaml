@@ -4,4 +4,4 @@ changes:
   - op: stems.set
     stems: ["wahsij", "wōhs", "wōhs", "wahs"]
     source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wahsijaną (2026-10-01 extract, Etymology 1)" }
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

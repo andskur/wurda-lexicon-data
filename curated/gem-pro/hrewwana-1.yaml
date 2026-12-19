@@ -1,0 +1,6 @@
+id: gem-pro/hrewwana-1
+changes:
+  - op: stems.set
+    stems: ["hreww", "hrauw", "hruw", "hruw"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/hrewwaną" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

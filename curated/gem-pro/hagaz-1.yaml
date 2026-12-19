@@ -2,7 +2,7 @@
 id: gem-pro/hagaz-1
 changes:
   - op: overrides.set
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
     overrides:
       - kind: form
         slot: "Degree=Cmp"

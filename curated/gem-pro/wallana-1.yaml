@@ -1,0 +1,6 @@
+id: gem-pro/wallana-1
+changes:
+  - op: stems.set
+    stems: ["wall", "wewall", "wewall", "wall"]
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wallaną" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

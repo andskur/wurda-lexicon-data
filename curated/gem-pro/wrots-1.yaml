@@ -4,9 +4,9 @@ changes:
   - op: class.set
     class: "noun.root.s"
     source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wrōts (2026-10-01 extract)" }
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
   - op: overrides.set
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
     overrides:
       - kind: form
         slot: "Case=Dat|Number=Plur"

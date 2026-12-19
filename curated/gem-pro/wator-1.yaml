@@ -1,0 +1,57 @@
+id: gem-pro/wator-1
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/watōr" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "watōr"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/watōr" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "watnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/watōr" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "watōr"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/watōr" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "watnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/watōr" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "watōr"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/watōr" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Plur"
+        form: "watnō"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/watōr" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "watiniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/watōr" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "watnǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/watōr" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "watini"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/watōr" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Plur"
+        form: "watnamaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/watōr" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "watinē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/watōr" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Plur"
+        form: "watnamiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/watōr" }

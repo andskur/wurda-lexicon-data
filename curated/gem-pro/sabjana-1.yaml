@@ -4,4 +4,4 @@ changes:
   - op: stems.set
     stems: ["sabj", "sōf", "sōb", "sab"]
     source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/sabjaną (2026-10-01 extract)" }
-    review: { status: imported }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }

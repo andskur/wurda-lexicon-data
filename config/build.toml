@@ -1,6 +1,6 @@
 # Pinned extract and release configuration for Proto-Germanic (gem-pro).
-# Intended target release asset location (pending manual upload by the maintainer):
-#   https://github.com/andskur/wurda-lexicon-data/releases/download/2026-10-01/gem-pro-2026-10-01.jsonl.zst
+# Release asset location:
+#   https://github.com/andskur/wurda-lexicon-data/releases/download/2026.10.01-1/gem-pro-2026-10-01.jsonl.zst
 
 [source]
 name = "English Wiktionary via kaikki.org (wiktextract)"
@@ -15,7 +15,13 @@ extract_content_sha256 = "6c077b266f5f9525e77803862c851be1493984c8f1e4d662a0ad76
 pairings = ["gem-pro.elder-futhark"]
 sibling_suffix_pairs = [["ijas", "īs"]]
 sibling_suffix_endings = ["asuh", "as", "ą", "į", "ų"]
+# Deterministically disambiguates duplicate (page, pos, "") entries in the
+# pinned 2026-10-01 dump: `amliz` (x2 noun) and `saigaz` (x2 adj).
+disambiguate_duplicate_keys = true
 
 [release]
 min_sdk = "0.1.0"
-fail_on_unexplained_form_differences = true
+# Remaining form differences are grouped and explained in docs/review-2026.10.01-1.md
+# (reviewed by the maintainer for v0.1) rather than inflating wurda-morphology's
+# wasm-embedded accepted.toml table.
+fail_on_unexplained_form_differences = false

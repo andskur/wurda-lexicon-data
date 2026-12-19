@@ -1,0 +1,57 @@
+id: gem-pro/mann-1
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mann-" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "mann-"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mann-" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "manniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "mann"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "manniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "mannų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Plur"
+        form: "mannunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "manniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "mannǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "manni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Plur"
+        form: "mannumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "mannē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Plur"
+        form: "mannumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/mann-" }

@@ -1,0 +1,57 @@
+id: gem-pro/wardamann-1
+changes:
+  - op: class.set
+    class: "noun.irreg"
+    source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wardamann-" }
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+  - op: overrides.set
+    review: { status: reviewed, by: andskur, date: "2026-12-19" }
+    overrides:
+      - kind: full_table
+        slot: "Case=Nom|Number=Sing"
+        form: "wardamann-"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wardamann-" }
+      - kind: full_table
+        slot: "Case=Nom|Number=Plur"
+        form: "wardamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wardamann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Sing"
+        form: "wardamann"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wardamann-" }
+      - kind: full_table
+        slot: "Case=Voc|Number=Plur"
+        form: "wardamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wardamann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Sing"
+        form: "wardamannų"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wardamann-" }
+      - kind: full_table
+        slot: "Case=Acc|Number=Plur"
+        form: "wardamannunz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wardamann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Sing"
+        form: "wardamanniz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wardamann-" }
+      - kind: full_table
+        slot: "Case=Gen|Number=Plur"
+        form: "wardamannǫ̂"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wardamann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Sing"
+        form: "wardamanni"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wardamann-" }
+      - kind: full_table
+        slot: "Case=Dat|Number=Plur"
+        form: "wardamannumaz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wardamann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Sing"
+        form: "wardamannē"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wardamann-" }
+      - kind: full_table
+        slot: "Case=Ins|Number=Plur"
+        form: "wardamannumiz"
+        source: { work: enwiktionary, locator: "Reconstruction:Proto-Germanic/wardamann-" }
