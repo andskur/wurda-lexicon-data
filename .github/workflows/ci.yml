@@ -20,3 +20,4 @@ jobs:
       checkout-siblings: "wurda-lexicon"
       lexicon-ref: "d385473359d5e5bcdcb524548b698714d3eb9a0d"
       schema-dir: "../wurda-lexicon/schemas"
+      validate-command: "python3 scripts/validate_name_elements.py"

@@ -129,3 +129,18 @@ This log records curated-data and source-catalog decisions in `wurda-lexicon-dat
 - **Choice:** Option 2, implemented in `scripts/extract_language_names.py` (Python 3 stdlib only, verifying `extract_sha256` from `config/build.toml`) and stored in `data/language-names.tsv` (`405` codes, LF endings, CC BY-SA 4.0 attribution header).
 - **Reason:** Every name comes strictly from the pinned `2026-10-01` extract with zero external sources. Combining descendant items, root records, and etymology template expansions resolves `ine-pro` to `Proto-Indo-European`, `gem-pro` to `Proto-Germanic`, `la` to `Latin`, and `urj-pro` to `Proto-Uralic`, while excluding `unknown` and `und` ensures undetermined nodes print their code alone instead of noisy text. No pack or release asset is modified.
 - **Spec section:** `wurda-lexicon/docs/spec.md` (`Attribution`, `Etymology`), CLI descendant tree display
+
+## 2026-12-21: Add Proto-Germanic name elements data layer
+
+- **Question:** Where should the Proto-Germanic name-element dataset live, and how should Wiktionary and Rundata evidence be kept separate?
+- **Choice:** Store the dataset at `data/gem-pro/name-elements.yaml` with its Draft 2020-12 schema at `schemas/name-elements.schema.json`, generated deterministically by `scripts/generate_name_elements.py` and checked in CI by `scripts/validate_name_elements.py`. Keep `curated/gem-pro/` reserved for per-entry files matching `curated.schema.json`.
+- **Licence separation:** `data/gem-pro/name-elements.yaml` is CC BY-SA 4.0 and refers to inscriptions only by ID and token index. No Rundata readings, translations, or raw markup are copied into it. Runic forms stored under `attested_names[].wiktionary_runic` come directly from Wiktionary `gmq-pro` descendants in the pinned `2026-10-01` extract.
+- **Counts verified against the 2026-10-01 extract and `wurda-inscriptions` 2026.12.20-1:**
+  - `72` Wiktionary given-name entries with `compound`, `com`, or `af` two-element etymologies.
+  - `42` first elements (`41` from Wiktionary names after mapping `*sigiz` to `*segaz` and setting aside `*uhtô` with no extract entry, plus `gem-pro/hlewaz-1` from `dr-12`).
+  - `25` second elements (`24` distinct lemmas; `*waldaz` keeps both adjective `gem-pro/waldaz-1` and noun `gem-pro/waldaz-2`).
+  - `3` auto-accepted attested names (`bo-kj73` `swabaharjaz`, `bo-kj73` `stainawarijaz`, `dr-12` `hlewagastiz`).
+  - `81` proposed inscription names written to `docs/name-review-2026-12-21.md` (not released).
+  - First-part rule counts: a-stem `16/18` (`15/17` nouns and adjectives plus determiner `*allaz`; counter-examples `ala-`, `þursa-`), i-stem `5/5`, u-stem `5/5`, ja-stem `1/2` (`harja-` vs `kuni-`), o-stem `2/3` (`badwō-`, `þeudō-` vs `agi-`), n-stems `1/4` (`wilja-` vs `anu-`, `ingwô-`, `brunjō-`, marked weak evidence).
+  - All new facts start as `review: { status: imported }`.
+- **Spec section:** `wurda-lexicon/docs/spec.md` (`Name elements`, `Attribution`)
