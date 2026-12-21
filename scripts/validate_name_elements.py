@@ -91,7 +91,7 @@ def main() -> int:
 
     # Guard against accidentally copying Rundata readings or markup quotes.
     raw_text = DATA_PATH.read_text(encoding="utf-8")
-    for forbidden in ("fornspr", "RUNTEXT", "Samnordisk", "srd2014"):
+    for forbidden in ("fornspr", "RUNTEXT", "Samnordisk", "srd2014", "agilamundon", "agilamudon"):
         if forbidden in raw_text:
             errors.append(f"licence_check: forbidden Rundata text marker '{forbidden}' found in {DATA_PATH.name}")
 

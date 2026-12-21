@@ -39,7 +39,7 @@ wurda build lexicon \
 
 Status: `2026.10.01-1` release (`224` curated YAML files, `303` operations, all `review.status: reviewed` by `andskur`).
 
-All content in `wurda-lexicon-data` is licensed under the Creative Commons Attribution-ShareAlike 4.0 International Licence (`CC BY-SA 4.0`, see [LICENSE](LICENSE)). Source attribution for English Wiktionary contributors via Wiktextract (`kaikki.org`, dump `2026-10-01`) and `ProtoGermanicDictionary` (`6879580a97fd882f0593ff50e8986458472231ce`, MIT License) is in [ATTRIBUTION.md](ATTRIBUTION.md).
+All content in `wurda-lexicon-data` is licensed under the Creative Commons Attribution-ShareAlike 4.0 International Licence (`CC BY-SA 4.0`, see [LICENSE](LICENSE)), except inscription-derived review listings (`docs/name-review-2026-12-21.md`) and normalised `agreed_form` tokens citing `wurda-inscriptions` (`2026.12.20-1`, ODbL 1.0). Source attribution for English Wiktionary contributors via Wiktextract (`kaikki.org`, dump `2026-10-01`), `ProtoGermanicDictionary` (`6879580a97fd882f0593ff50e8986458472231ce`, MIT License), and Rundata / `wurda-inscriptions` (`ODbL 1.0`) is in [ATTRIBUTION.md](ATTRIBUTION.md).
 
 ## Repository Layout
 
@@ -48,7 +48,7 @@ All content in `wurda-lexicon-data` is licensed under the Creative Commons Attri
 - [data/language-names.tsv](data/language-names.tsv): Language-code to English-name lookup table (`405` codes plus header and attribution comment) derived from the pinned `2026-10-01` Wiktextract extract.
 - [data/gem-pro/name-elements.yaml](data/gem-pro/name-elements.yaml): Curated Proto-Germanic name elements (`42` first elements, `25` second elements, `3` attested two-element names, `1` lemma alias, and both rule tables) derived from the pinned `2026-10-01` extract and accepted matches in `wurda-inscriptions` `2026.12.20-1`, validated against [schemas/name-elements.schema.json](schemas/name-elements.schema.json).
 - [scripts/extract_language_names.py](scripts/extract_language_names.py): Deterministic Python 3 stdlib script that regenerates and `--check`s [data/language-names.tsv](data/language-names.tsv) from the pinned extract.
-- [scripts/generate_name_elements.py](scripts/generate_name_elements.py): Deterministic Python 3 stdlib script that regenerates [data/gem-pro/name-elements.yaml](data/gem-pro/name-elements.yaml) and [docs/name-review-2026-12-21.md](docs/name-review-2026-12-21.md).
+- [scripts/generate_name_elements.py](scripts/generate_name_elements.py): Deterministic Python 3 stdlib script (plus the `zstd` CLI for `.jsonl.zst` inputs) that regenerates [data/gem-pro/name-elements.yaml](data/gem-pro/name-elements.yaml) and [docs/name-review-2026-12-21.md](docs/name-review-2026-12-21.md).
 - [scripts/validate_name_elements.py](scripts/validate_name_elements.py): Schema, ID-map, and licence-separation validator run in CI.
 - [curated/gem-pro/](curated/gem-pro/): Per-entry curated YAML files (`224` files covering `303` reviewed operations across irregular nouns, adjectives, verbs, and pronouns).
 - [sources/works.yaml](sources/works.yaml): Scholarly works catalog (`enwiktionary`, `pgd`) cited by curated entries.
@@ -57,4 +57,13 @@ All content in `wurda-lexicon-data` is licensed under the Creative Commons Attri
 
 ## Verification
 
-Pull requests run schema validation via [.github/workflows/ci.yml](.github/workflows/ci.yml) against the Draft 2020-12 JSON Schemas in `wurda-lexicon/schemas`. Built packs and offline minisign signatures are verified with `wurda verify` from [wurda](https://github.com/andskur/wurda) following [docs/release-checklist.md](docs/release-checklist.md). See [CONTRIBUTING.md](CONTRIBUTING.md) for citation and DCO rules.
+Pull requests run schema validation via [.github/workflows/ci.yml](.github/workflows/ci.yml) against the Draft 2020-12 JSON Schemas in `wurda-lexicon/schemas`, plus `scripts/validate_name_elements.py`. CI does not download the pinned Wiktextract extract or the `wurda-inscriptions` corpus, so run regeneration locally to verify byte-identical output:
+
+```sh
+python3 scripts/generate_name_elements.py \
+  --extract /path/to/gem-pro-2026-10-01.jsonl.zst \
+  --inscriptions /path/to/wurda-inscriptions/inscriptions \
+  --check
+```
+
+Built packs and offline minisign signatures are verified with `wurda verify` from [wurda](https://github.com/andskur/wurda) following [docs/release-checklist.md](docs/release-checklist.md). See [CONTRIBUTING.md](CONTRIBUTING.md) for citation and DCO rules.

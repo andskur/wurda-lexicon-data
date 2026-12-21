@@ -1153,7 +1153,7 @@ first_part_rules:
     counter_examples:
       - "ala- (*allaz, predicted alla-)"
       - "þursa- (*þurisaz, predicted þurisa-)"
-    note: "15 of 17 a-stem nouns and adjectives (16 of 18 including determiner *allaz -> ala-); counter-examples *allaz (ala-) and *þurisaz (þursa-)."
+    note: "16 of 18 attested elements match. Counter-examples: ala- (*allaz, predicted alla-); þursa- (*þurisaz, predicted þurisa-). Includes determiner *allaz (ala-); nouns and adjectives alone are 15 of 17."
     sources:
       - wiktionary: "Reconstruction:Proto-Germanic/allaz"
         dump_date: "2026-10-01"
@@ -1213,7 +1213,7 @@ first_part_rules:
       - "hrōþi- (*hrōþiz: Hrōþiberhtaz, Hrōþigaizaz)"
       - "mahti- (*mahtiz: Mahtihildiz)"
     counter_examples: []
-    note: "All 5 attested i-stem first elements take stem + i."
+    note: "5 of 5 attested elements match."
     sources:
       - wiktionary: "Reconstruction:Proto-Germanic/albiz"
         dump_date: "2026-10-01"
@@ -1247,7 +1247,7 @@ first_part_rules:
       - "haþu- (*haþuz: Haþuwulfaz)"
       - "walu- (*waluz: Walubergō)"
     counter_examples: []
-    note: "All 5 attested u-stem first elements take stem + u."
+    note: "5 of 5 attested elements match."
     sources:
       - wiktionary: "Reconstruction:Proto-Germanic/ansuz"
         dump_date: "2026-10-01"
@@ -1271,13 +1271,13 @@ first_part_rules:
     variant_strip_stem_suffix: "j"
     variant_append: "i"
     weak_evidence: false
-    supporting_count: 1
+    supporting_count: 2
     total_count: 2
     supporting_names:
       - "harja- (*harjaz: Harjabrandaz, Harjagastiz)"
-    counter_examples:
-      - "kuni- (*kunją, predicted kunja-)"
-    note: "Morphology ja-stem keeps j on the stem (harj, kunj), so primary stem + a gives harja- and variant stripping j + i gives kuni- (also Proto-Norse hari- on DR 357)."
+      - "kuni- (*kunją: Kunimunduz, variant)"
+    counter_examples: []
+    note: "2 of 2 attested elements match (1 primary, 1 via variant). Morphology ja-stem keeps j on the stem, so primary stem + a gives harja- and variant stripping j + i gives kuni-."
     sources:
       - wiktionary: "Reconstruction:Proto-Germanic/harjaz"
         dump_date: "2026-10-01"
@@ -1300,7 +1300,7 @@ first_part_rules:
       - "þeudō- (*þeudō: Þeudōberhtaz, Þeudōmēraz)"
     counter_examples:
       - "agi- (*agjō, predicted agjō-)"
-    note: "2 of 3 attested o-stem first elements take stem + o-long; counter-example *agjō -> agi-."
+    note: "2 of 3 attested elements match. Counter-examples: agi- (*agjō, predicted agjō-)."
     sources:
       - wiktionary: "Reconstruction:Proto-Germanic/agjō"
         dump_date: "2026-10-01"
@@ -1330,7 +1330,7 @@ first_part_rules:
       - "anu- (*anô, predicted ana-)"
       - "ingwô- (*Ingwô, predicted ingwa-)"
       - "brunjō- (*brunjǭ, predicted brunja-)"
-    note: "Weak evidence: 1 of 4 attested n-stem entries with an extract record (*wiljô -> wilja-), plus *uhtô -> uhta- (no entry in extract). Counter-examples: *anô (anu-), *Ingwô (ingwô-), *brunjǭ (brunjō-)."
+    note: "Weak evidence: 1 of 4 attested elements match. Counter-examples: anu- (*anô, predicted ana-); ingwô- (*Ingwô, predicted ingwa-); brunjō- (*brunjǭ, predicted brunja-). One additional cited element (*uhtô -> uhta-) has no entry in the pinned extract."
     sources:
       - wiktionary: "Reconstruction:Proto-Germanic/anô"
         dump_date: "2026-10-01"
@@ -1397,7 +1397,7 @@ female_rules:
       - "noun.u.m"
     target_ending: "uz"
     target_class: "noun.u.f"
-    note: "Same nominative singular; switches to feminine u-stem declension. Known gap for -munduz: Rosseland stone (N KJ69) has feminine agilamundon ending in -mundo-, while this rule keeps -munduz."
+    note: "Same nominative singular; switches to feminine u-stem declension. Review question for -munduz: see inscription n-kj69."
     sources:
       - wiktionary: "Appendix:Proto-Germanic_nouns"
         dump_date: "2026-10-01"

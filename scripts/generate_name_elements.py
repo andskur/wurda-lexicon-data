@@ -30,6 +30,84 @@ EXPLICIT_ALIASES: dict[str, tuple[str, str]] = {
     ),
 }
 
+PINNED_INSCRIPTIONS_COMMIT: dict[str, str] = {
+    "2026.12.20-1": "e27fea79a6e8fd4e7bea59f1e61aa9958c2eb3a3",
+}
+
+
+def collect_gmq_pro_descendants(rec: dict[str, Any]) -> set[str]:
+    """Recursively collect all Proto-Norse (gmq-pro) descendant word strings."""
+    found: set[str] = set()
+
+    def walk(nodes: list[dict[str, Any]]) -> None:
+        for node in nodes:
+            if node.get("lang_code") == "gmq-pro":
+                word = str(node.get("word") or "").strip().lstrip("*")
+                if word:
+                    found.add(nfc(word))
+            children = node.get("descendants")
+            if isinstance(children, list):
+                walk(children)
+
+    root = rec.get("descendants")
+    if isinstance(root, list):
+        walk(root)
+    return found
+
+
+def verify_inscriptions_pin(inscriptions_dir: Path, release: str) -> None:
+    """Verify the inscriptions directory matches the pinned release commit or manifest."""
+    expected_commit = PINNED_INSCRIPTIONS_COMMIT.get(release)
+    if not expected_commit:
+        return
+    repo_root = inscriptions_dir.parent if inscriptions_dir.name == "inscriptions" else inscriptions_dir
+    if (repo_root / ".git").exists():
+        res = subprocess.run(
+            ["git", "-C", str(repo_root), "rev-parse", "HEAD"],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        actual_commit = res.stdout.strip()
+        if actual_commit != expected_commit:
+            raise RuntimeError(
+                f"inscriptions commit mismatch for {release}: expected {expected_commit}, got {actual_commit}"
+            )
+    elif (repo_root / "manifest.json").is_file():
+        manifest = json.loads((repo_root / "manifest.json").read_text(encoding="utf-8"))
+        actual_ver = str(manifest.get("data_version") or "")
+        if actual_ver != release:
+            raise RuntimeError(
+                f"inscriptions manifest data_version mismatch: expected {release}, got {actual_ver}"
+            )
+
+
+def eval_rule_note(
+    sup_count: int,
+    variant_count: int,
+    total_count: int,
+    counters: list[str],
+    weak_evidence: bool,
+    extra_suffix: str = "",
+) -> str:
+    """Build a factual rule note strictly from computed evaluation counts."""
+    parts: list[str] = []
+    if weak_evidence:
+        parts.append("Weak evidence:")
+    if variant_count > 0:
+        primary_count = sup_count - variant_count
+        parts.append(
+            f"{sup_count} of {total_count} attested elements match "
+            f"({primary_count} primary, {variant_count} via variant)."
+        )
+    else:
+        parts.append(f"{sup_count} of {total_count} attested elements match.")
+    if counters:
+        parts.append(f"Counter-examples: {'; '.join(counters)}.")
+    if extra_suffix:
+        parts.append(extra_suffix)
+    return " ".join(parts)
+
 # Preferred entry disambiguation when multiple extract entries share a lemma.
 PREFERRED_ENTRY_ID: dict[str, str] = {
     "kunja": "gem-pro/kunja-1",  # "kin, family, clan" (matches Kunimunduz t1)
@@ -556,11 +634,12 @@ def generate(
         variant_append: str | None,
         weak_evidence: bool,
         include_det: bool = False,
-        extra_note: str | None = None,
+        extra_suffix: str = "",
     ) -> dict[str, Any]:
         sup_names: list[str] = []
         counters: list[str] = []
         sup_count = 0
+        variant_count = 0
         total_count = 0
         sources: list[dict[str, str]] = []
         seen_src: set[str] = set()
@@ -580,6 +659,13 @@ def generate(
                 else:
                     base = stem
                 predicted = (base + append).lower()
+                predicted_variant = None
+                if variant_append is not None:
+                    if variant_strip:
+                        vbase = stem[: -len(variant_strip)] if stem.endswith(variant_strip) else stem
+                    else:
+                        vbase = stem
+                    predicted_variant = (vbase + variant_append).lower()
                 total_count += 1
                 page = by_id[e1_id]["page"]
                 if page not in seen_src:
@@ -588,6 +674,10 @@ def generate(
                 if fp_form == predicted:
                     sup_count += 1
                     sup_names.append(f"{fp_form}- (*{lemma}: {', '.join(names[:2])})")
+                elif predicted_variant is not None and fp_form == predicted_variant:
+                    sup_count += 1
+                    variant_count += 1
+                    sup_names.append(f"{fp_form}- (*{lemma}: {', '.join(names[:2])}, variant)")
                 else:
                     counters.append(f"{fp_form}- (*{lemma}, predicted {predicted}-)")
         if not sources:
@@ -604,7 +694,14 @@ def generate(
             "total_count": total_count,
             "supporting_names": sup_names,
             "counter_examples": counters,
-            "note": extra_note,
+            "note": eval_rule_note(
+                sup_count,
+                variant_count,
+                total_count,
+                counters,
+                weak_evidence,
+                extra_suffix=extra_suffix,
+            ),
             "sources": sources,
             "review": {"status": "imported"},
         }
@@ -620,7 +717,7 @@ def generate(
             None,
             False,
             include_det=True,
-            extra_note="15 of 17 a-stem nouns and adjectives (16 of 18 including determiner *allaz -> ala-); counter-examples *allaz (ala-) and *þurisaz (þursa-).",
+            extra_suffix="Includes determiner *allaz (ala-); nouns and adjectives alone are 15 of 17.",
         ),
         eval_rule(
             "gem.name.first.i",
@@ -631,7 +728,6 @@ def generate(
             None,
             None,
             False,
-            extra_note="All 5 attested i-stem first elements take stem + i.",
         ),
         eval_rule(
             "gem.name.first.u",
@@ -642,7 +738,6 @@ def generate(
             None,
             None,
             False,
-            extra_note="All 5 attested u-stem first elements take stem + u.",
         ),
         eval_rule(
             "gem.name.first.ja",
@@ -653,7 +748,7 @@ def generate(
             "j",
             "i",
             False,
-            extra_note="Morphology ja-stem keeps j on the stem (harj, kunj), so primary stem + a gives harja- and variant stripping j + i gives kuni- (also Proto-Norse hari- on DR 357).",
+            extra_suffix="Morphology ja-stem keeps j on the stem, so primary stem + a gives harja- and variant stripping j + i gives kuni-.",
         ),
         eval_rule(
             "gem.name.first.o",
@@ -664,7 +759,6 @@ def generate(
             None,
             None,
             False,
-            extra_note="2 of 3 attested o-stem first elements take stem + o-long; counter-example *agjō -> agi-.",
         ),
         eval_rule(
             "gem.name.first.n",
@@ -675,7 +769,7 @@ def generate(
             None,
             None,
             True,
-            extra_note="Weak evidence: 1 of 4 attested n-stem entries with an extract record (*wiljô -> wilja-), plus *uhtô -> uhta- (no entry in extract). Counter-examples: *anô (anu-), *Ingwô (ingwô-), *brunjǭ (brunjō-).",
+            extra_suffix="One additional cited element (*uhtô -> uhta-) has no entry in the pinned extract.",
         ),
     ]
 
@@ -726,7 +820,7 @@ def generate(
             "source_classes": ["noun.u.m"],
             "target_ending": "uz",
             "target_class": "noun.u.f",
-            "note": "Same nominative singular; switches to feminine u-stem declension. Known gap for -munduz: Rosseland stone (N KJ69) has feminine agilamundon ending in -mundo-, while this rule keeps -munduz.",
+            "note": "Same nominative singular; switches to feminine u-stem declension. Review question for -munduz: see inscription n-kj69.",
             "sources": [
                 {"wiktionary": "Appendix:Proto-Germanic_nouns", "dump_date": dump_date},
                 {"inscription": "n-kj69"},
@@ -767,16 +861,22 @@ def generate(
         for tok in ins.get("tokens", []):
             tok_idx = int(tok["index"])
             norm = str(tok.get("normalised") or "").lower()
-            acc_links = [l for l in tok.get("links", []) if l.get("status") == "accepted"]
+            all_links = list(tok.get("links", []))
+            acc_links = [l for l in all_links if l.get("status") == "accepted"]
+            prop_links = [l for l in all_links if l.get("status") == "proposed"]
             if not norm:
                 continue
 
-            # Identify if token is a personal name in Rundata or has an accepted compound/name link.
+            # Identify if token is a personal name in Rundata or has any accepted/proposed compound or name link.
             is_marked = norm in marked_words
             name_link = next((l for l in acc_links if l["entry"] in given_name_by_id), None)
             compound_links = [l for l in acc_links if l["kind"] == "compound"]
+            any_compound_links = [l for l in all_links if l["kind"] == "compound"]
+            any_name_links = [
+                l for l in all_links if l["entry"] in by_id and by_id[l["entry"]]["pos"] == "name"
+            ]
 
-            if not (is_marked or name_link or compound_links):
+            if not (is_marked or name_link or any_compound_links or any_name_links):
                 continue
 
             matched = False
@@ -787,15 +887,36 @@ def generate(
                 e1_id = gn["first_id"]
                 e2_id = gn["second_id"]
                 if e1_id and e2_id:
-                    e1_form = next(iter(first_by_id[e1_id]["forms_map"]))
                     e2_form = second_by_id[e2_id]["ending_form"].lower()
-                    # Confirm runic term came from Wiktionary.
+                    first_forms = sorted(first_by_id[e1_id]["forms_map"])
+                    # Deterministic selection: prefer exact matching form, otherwise lexicographically first.
+                    e1_form = next(
+                        (
+                            ff
+                            for ff in first_forms
+                            if norm == ff + e2_form
+                            or any(
+                                norm == ff + pn_s
+                                for pn_s, pg_s in PN_TO_PGMC_SECOND.items()
+                                if pg_s == e2_form
+                            )
+                        ),
+                        first_forms[0],
+                    )
+                    # Confirm runic term came from Wiktionary and matches the extract's gmq-pro descendants.
                     wik_src = next(
                         (s for s in name_link.get("sources", []) if s.get("kind") == "wiktionary"),
                         None,
                     )
                     wik_runic = wik_src.get("term", "") if wik_src else ""
                     wik_page = wik_src.get("page", gn["page"]) if wik_src else gn["page"]
+                    if wik_runic:
+                        extract_runic = collect_gmq_pro_descendants(recs_by_eid.get(gn["entry_id"], {}))
+                        if nfc(wik_runic) not in extract_runic:
+                            raise RuntimeError(
+                                f"wiktionary_runic mismatch for {ins_id}:{tok_idx} ({gn['entry_id']}): "
+                                f"{wik_runic!r} not in extract descendants {sorted(extract_runic)!r}"
+                            )
                     # Accept automatically only when the token matches the full compound (not an oblique/shortened form
                     # unless Wiktionary directly links it as the name entry itself and the stem boundary is clean).
                     exact_pn = (
@@ -860,6 +981,14 @@ def generate(
                     wik_page = wik_src.get("page", "") if wik_src else ""
                     if not wik_runic:
                         continue
+                    # Verify the runic descendant term actually appears in the linked element's extract record.
+                    if linked_id in recs_by_eid:
+                        extract_runic = collect_gmq_pro_descendants(recs_by_eid[linked_id])
+                        if nfc(wik_runic) not in extract_runic:
+                            raise RuntimeError(
+                                f"wiktionary_runic mismatch for {ins_id}:{tok_idx} ({linked_id}): "
+                                f"{wik_runic!r} not in extract descendants {sorted(extract_runic)!r}"
+                            )
                     # Check if remainder matches a known second element ending.
                     if linked_id in by_id and by_id[linked_id]["pos"] in ("noun", "adj"):
                         for e2_form, e2_ids in sorted(known_second_forms.items()):
@@ -868,11 +997,15 @@ def generate(
                                 e1_lemma = by_id[linked_id]["lemma"]
                                 e1_cls, _ = infer_class_from_record(recs_by_eid.get(linked_id, {}))
                                 e1_stem = derive_stem(e1_lemma, e1_cls) if e1_cls else None
-                                # Confirm prefix derives cleanly from linked_id (e.g. hlewa from *hlewaz a-stem).
+                                # Confirm prefix derives cleanly from linked_id.
+                                # Note: noun.z.n (e.g. *hlewaz -> hlewa-) is allowed ONLY here for attested
+                                # Wiktionary gmq-pro descendants and is NOT added to first_part_rules.
                                 expected_prefix = None
                                 if linked_id in first_by_id and prefix in first_by_id[linked_id]["forms_map"]:
                                     expected_prefix = prefix
-                                elif e1_stem and e1_cls in ("noun.a.m", "noun.a.n", "noun.z.n", "adj.a") and prefix == e1_stem + "a":
+                                elif e1_stem and e1_cls in ("noun.a.m", "noun.a.n", "adj.a") and prefix == e1_stem + "a":
+                                    expected_prefix = prefix
+                                elif e1_stem and e1_cls == "noun.z.n" and prefix == e1_stem + "a":
                                     expected_prefix = prefix
                                 elif e1_stem and e1_cls in ("noun.i.m", "noun.i.f", "noun.i.n", "adj.i") and prefix == e1_stem + "i":
                                     expected_prefix = prefix
@@ -924,18 +1057,21 @@ def generate(
                     if matched:
                         break
 
-            # Otherwise, if Rundata marked it as a personal name (or it has an accepted compound link on a non-common word),
-            # emit it as a proposal for maintainer review. Never emit common nouns like walhakurne.
-            if not matched and is_marked:
+            # Emit a proposal for every token marked as a personal name in Rundata, or carrying any
+            # accepted or proposed compound/name link, that did not match as an accepted attested name.
+            if not matched and (is_marked or any_compound_links or any_name_links):
                 pkey = (ins_id, tok_idx, norm)
                 if pkey not in seen_proposal:
                     seen_proposal.add(pkey)
                     if compound_links:
                         cids = ", ".join(cl["entry"] for cl in compound_links)
-                        reason = f"Compound link ({cids}) did not match a clean known element boundary (reshaped or unattested second/first part)"
-                    elif any(l["entry"] in by_id and by_id[l["entry"]]["pos"] == "name" for l in acc_links):
-                        nids = ", ".join(l["entry"] for l in acc_links)
-                        reason = f"Single-element or non-compound name link ({nids})"
+                        reason = f"Accepted compound link ({cids}) did not match a clean known element boundary (reshaped or unattested second/first part)"
+                    elif any_name_links:
+                        nids = ", ".join(f"{l['entry']} ({l.get('status', 'unknown')})" for l in any_name_links)
+                        reason = f"Name link ({nids}) not auto-accepted (proposed, single-element, or reshaped)"
+                    elif any_compound_links:
+                        cids = ", ".join(f"{l['entry']} ({l.get('status', 'unknown')})" for l in any_compound_links)
+                        reason = f"Proposed compound link ({cids}) pending review"
                     else:
                         reason = "Marked as personal name in Rundata without matching Wiktionary compound-name analysis"
                     proposals.append(
@@ -1057,6 +1193,10 @@ def generate(
 
     review_lines.extend(
         [
+            "## Open review questions",
+            "",
+            "- **Female u-stem (`-munduz`)**: Check inscription `n-kj69` (Rosseland stone) to confirm how the maintainer wants to document the `-munduz` / `-mundo-` gap for `--female` names (moved out of CC BY-SA `data/gem-pro/name-elements.yaml`).",
+            "",
             "## Proposed inscription names",
             "",
             "Each row below cites an inscription ID and token index from `wurda-inscriptions`",
@@ -1104,12 +1244,23 @@ def main(argv: list[str] | None = None) -> int:
     with args.config.open("rb") as fh:
         config = tomllib.load(fh)
 
-    if args.extract.suffix == ".zst" and not args.skip_sha_check:
-        expected = str(config["source"]["extract_sha256"])
-        actual = sha256_file(args.extract)
-        if actual != expected:
-            print(f"error: extract SHA-256 mismatch: expected {expected}, got {actual}", file=sys.stderr)
-            return 1
+    if not args.skip_sha_check:
+        if args.extract.suffix == ".zst":
+            expected = str(config["source"]["extract_sha256"])
+            actual = sha256_file(args.extract)
+            if actual != expected:
+                print(f"error: extract SHA-256 mismatch: expected {expected}, got {actual}", file=sys.stderr)
+                return 1
+        else:
+            expected_content = str(config["source"]["extract_content_sha256"])
+            actual_content = sha256_file(args.extract)
+            if actual_content != expected_content:
+                print(
+                    f"error: extract content SHA-256 mismatch: expected {expected_content}, got {actual_content}",
+                    file=sys.stderr,
+                )
+                return 1
+        verify_inscriptions_pin(args.inscriptions, args.inscriptions_release)
 
     data, review_md, summary = generate(
         extract_path=args.extract,
