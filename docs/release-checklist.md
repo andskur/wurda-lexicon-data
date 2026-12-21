@@ -47,3 +47,20 @@ Items resolved in `2026.10.01-1` (see [docs/review-2026.10.01-1.md](review-2026.
 2. Verify signatures and pack integrity offline (`wurda verify` / `VerifiedManifest::verify_and_parse` + `verify_pack`).
 3. **Important:** Delete the unsigned `v2026.10.01-1-draft` draft release first (or explicitly retag it to `2026.10.01-1`, rename the release title, and delete/replace every unsigned asset with the signed release set) so publishing never creates a `v2026.10.01-1-draft` git tag or ships unsigned draft assets.
 4. Create/publish the non-draft GitHub release tagged `2026.10.01-1` (matching `manifest.json` download URLs) with the signed pack, exports, `.minisig` signatures, `manifest.json`, `SHA256SUMS`, and reports.
+
+## 5. Name Elements Review Record (`2026.10.01-2`)
+
+Release `2026.10.01-2` uses the same pinned `gem-pro-2026-10-01.jsonl.zst` extract and curated layer as `2026.10.01-1`, and adds the format `2.1` `NAME_ELEMENTS` section built from `data/gem-pro/name-elements.yaml`.
+
+- **Reproducibility check:** `scripts/generate_name_elements.py --check` matched the committed `data/gem-pro/name-elements.yaml` and `docs/name-review-2026-12-21.md` byte for byte against the pinned extract and `wurda-inscriptions` `2026.12.20-1` (`e27fea79a6e8fd4e7bea59f1e61aa9958c2eb3a3`).
+- **Mechanical source verification (`0` failures):**
+  - `1` lemma alias (`*sigiz` -> `gem-pro/segaz-1`) verified against cited Wiktionary name etymologies.
+  - `42` first elements (`42` first-part forms) verified against cited Wiktionary compound name entries and accepted inscription links (`gmq-pro` descendants).
+  - `25` second elements (`2` with `female_ending`: `-bergō`, `-hildiz`) verified against cited Wiktionary name entries' endings, head templates, and declension tables (`3` entries whose Wiktionary name pages omit declension tables match their base entry's stem class and gender: `gem-pro/wulfagaizaz-1`, `gem-pro/theudowulfaz-1`, and `gem-pro/fulkamerijaz-1`).
+  - `3` auto-accepted attested names (`DR 12` `hlewagastiz`, `Bo KJ73` `swabaharjaz`, `Bo KJ73` `stainawarijaz`) verified against accepted inscription links and Wiktionary `gmq-pro` descendants.
+  - `6` first-part rules and `5` female rules verified against computed extract counts and gender-switch tables.
+- **Review status (`84` `status: reviewed`, `0` `imported`):**
+  - All `84` review blocks (`1` alias, `42` first elements, `25` second elements, `2` female endings, `3` attested names, `6` first-part rules, `5` female rules) are marked `status: "reviewed"`, `by: "andskur"`, `date: "2026-12-21"`.
+- **Excluded proposals:**
+  - `103` inscription name proposals and `1` unattested first element (`*uhtô`) remain in [docs/name-review-2026-12-21.md](name-review-2026-12-21.md) and are not part of `2026.10.01-2`.
+- **Signing:** Sign `wurda-lexicon-gem-pro-2026.10.01-2.wpk` and `manifest.json` with the existing offline Ed25519 key (`92C302CDDA0F3753`), verify with `wurda verify` using no `--pubkey`, and publish the non-draft GitHub release tagged `2026.10.01-2`.

@@ -22,7 +22,9 @@ lemma_aliases:
       - wiktionary: "Reconstruction:Proto-Germanic/Sigiwarduz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
 first_elements:
   - entry_id: "gem-pro/agjo-1"
     lemma: "agjō"
@@ -34,7 +36,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Agiþewaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/albiz-1"
     lemma: "albiz"
     forms:
@@ -48,7 +52,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Albiharjaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/allaz-1"
     lemma: "allaz"
     forms:
@@ -59,7 +65,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Alarīks"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/amala-1"
     lemma: "amalą"
     forms:
@@ -70,7 +78,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Amalarīks"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/ano-1"
     lemma: "anô"
     forms:
@@ -81,7 +91,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Anulaibaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/ansuz-1"
     lemma: "ansuz"
     forms:
@@ -95,7 +107,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Ansuwaldaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/arnuz-1"
     lemma: "arnuz"
     forms:
@@ -106,7 +120,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Arnuwulfaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/athalaz-1"
     lemma: "aþalaz"
     forms:
@@ -120,7 +136,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Aþalawulfaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/audaz-1"
     lemma: "audaz"
     forms:
@@ -140,7 +158,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Audawulfaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/badwo-1"
     lemma: "badwō"
     forms:
@@ -151,7 +171,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Badwōhildiz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/berhtaz-1"
     lemma: "berhtaz"
     forms:
@@ -162,7 +184,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Berhtamēraz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/brunjo-1"
     lemma: "brunjǭ"
     forms:
@@ -173,7 +197,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Brunjōhildiz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/dugana-1"
     lemma: "duganą"
     forms:
@@ -184,7 +210,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Daugardaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/ermunaz-2"
     lemma: "ermunaz"
     forms:
@@ -195,7 +223,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Ermunahildiz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/frithuz-1"
     lemma: "friþuz"
     forms:
@@ -215,7 +245,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Friþurīks"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/fulka-1"
     lemma: "fulką"
     forms:
@@ -226,7 +258,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Fulkamērijaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/gaizaz-1"
     lemma: "gaizaz"
     forms:
@@ -249,7 +283,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Gaizawulfaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/gunthiz-1"
     lemma: "gunþiz"
     forms:
@@ -266,7 +302,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Gunþiwulfaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/haimaz-1"
     lemma: "haimaz"
     forms:
@@ -277,7 +315,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Haimarīks"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/harjaz-1"
     lemma: "harjaz"
     forms:
@@ -297,7 +337,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Harjawaldaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/hathuz-1"
     lemma: "haþuz"
     forms:
@@ -308,7 +350,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Haþuwulfaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/helpana-1"
     lemma: "helpaną"
     forms:
@@ -319,7 +363,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Helparīks"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/hildiz-1"
     lemma: "hildiz"
     forms:
@@ -333,7 +379,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Hildirīks"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/hlewaz-1"
     lemma: "hlewaz"
     forms:
@@ -346,7 +394,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/hlewaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/hludaz-1"
     lemma: "hlūdaz"
     forms:
@@ -357,7 +407,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Hlūdahildiz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/hrothiz-1"
     lemma: "hrōþiz"
     forms:
@@ -377,7 +429,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Hrōþiwulfaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/ingwo-1"
     lemma: "Ingwô"
     forms:
@@ -388,7 +442,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Ingwômēraz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/kunja-1"
     lemma: "kunją"
     forms:
@@ -399,7 +455,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Kunimunduz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/mahtiz-1"
     lemma: "mahtiz"
     forms:
@@ -410,7 +468,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Mahtihildiz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/mann-1"
     lemma: "mann-"
     forms:
@@ -421,7 +481,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Manngardaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/redaz-1"
     lemma: "rēdaz"
     forms:
@@ -432,7 +494,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Rēdawulfaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/sahsa-1"
     lemma: "sahsą"
     forms:
@@ -443,7 +507,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Sahsamunduz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/segaz-1"
     lemma: "segaz"
     forms:
@@ -463,7 +529,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Sigiwarduz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/stainaz-1"
     lemma: "stainaz"
     forms:
@@ -474,7 +542,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Stainawarjaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/swebaz-1"
     lemma: "swēbaz"
     forms:
@@ -485,7 +555,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Swēbaharjaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/theudo-1"
     lemma: "þeudō"
     forms:
@@ -505,7 +577,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Þeudōwulfaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/thurisaz-1"
     lemma: "þurisaz"
     forms:
@@ -516,7 +590,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Þursahildiz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/uzdaz-1"
     lemma: "uzdaz"
     forms:
@@ -530,7 +606,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Uzdawulfaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/walda-1"
     lemma: "waldą"
     forms:
@@ -541,7 +619,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Waldaharjaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/waluz-1"
     lemma: "waluz"
     forms:
@@ -552,7 +632,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Walubergō"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/wiljo-1"
     lemma: "wiljô"
     forms:
@@ -563,7 +645,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Wiljahelmaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/wulfaz-1"
     lemma: "wulfaz"
     forms:
@@ -577,7 +661,9 @@ first_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Wulfarīks"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
 second_elements:
   - entry_id: "gem-pro/bergo-1"
     lemma: "bergō"
@@ -594,14 +680,18 @@ second_elements:
         - wiktionary: "Reconstruction:Proto-Germanic/Walubergō"
           dump_date: "2026-10-01"
       review:
-        status: "imported"
+        status: "reviewed"
+        by: "andskur"
+        date: "2026-12-21"
     evidence:
       - entry_id: "gem-pro/walubergo-1"
     sources:
       - wiktionary: "Reconstruction:Proto-Germanic/Walubergō"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/berhtaz-1"
     lemma: "berhtaz"
     ending_form: "berhtaz"
@@ -620,7 +710,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Þeudōberhtaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/brandaz-1"
     lemma: "brandaz"
     ending_form: "brandaz"
@@ -636,7 +728,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Hildibrandaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/frithuz-1"
     lemma: "friþuz"
     ending_form: "friþuz"
@@ -649,7 +743,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Gaizafriþuz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/gaizaz-1"
     lemma: "gaizaz"
     ending_form: "gaizaz"
@@ -677,7 +773,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Wulfagaizaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/gardaz-1"
     lemma: "gardaz"
     ending_form: "gardaz"
@@ -693,7 +791,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Manngardaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/gastiz-1"
     lemma: "gastiz"
     ending_form: "gastiz"
@@ -709,7 +809,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Sigigastiz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/harduz-1"
     lemma: "harduz"
     ending_form: "harduz"
@@ -722,7 +824,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Gaizaharduz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/harjaz-1"
     lemma: "harjaz"
     ending_form: "harjaz"
@@ -747,7 +851,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Waldaharjaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/helmaz-1"
     lemma: "helmaz"
     ending_form: "helmaz"
@@ -760,7 +866,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Wiljahelmaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/hildiz-1"
     lemma: "hildiz"
     ending_form: "hildiz"
@@ -791,7 +899,9 @@ second_elements:
         - wiktionary: "Reconstruction:Proto-Germanic/Þursahildiz"
           dump_date: "2026-10-01"
       review:
-        status: "imported"
+        status: "reviewed"
+        by: "andskur"
+        date: "2026-12-21"
     evidence:
       - entry_id: "gem-pro/badwohildiz-1"
       - entry_id: "gem-pro/brunjohildiz-1"
@@ -813,7 +923,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Þursahildiz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/laibo-1"
     lemma: "laibō"
     ending_form: "laibaz"
@@ -832,7 +944,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Gunþilaibaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/meraz-1"
     lemma: "mēraz"
     ending_form: "mēraz"
@@ -854,7 +968,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Þeudōmēraz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/merijaz-1"
     lemma: "mērijaz"
     ending_form: "mērijaz"
@@ -867,7 +983,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Fulkamērijaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/modaz-1"
     lemma: "mōdaz"
     ending_form: "mōdaz"
@@ -880,7 +998,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Harjamōdaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/mundo-1"
     lemma: "mundō"
     ending_form: "munduz"
@@ -905,7 +1025,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Sigimunduz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/riks-1"
     lemma: "rīks"
     ending_form: "rīks"
@@ -948,7 +1070,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Wulfarīks"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/thewaz-1"
     lemma: "þewaz"
     ending_form: "þewaz"
@@ -961,7 +1085,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Agiþewaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/walda-1"
     lemma: "waldą"
     ending_form: "waldaz"
@@ -974,7 +1100,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Ansuwaldaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/waldaz-1"
     lemma: "waldaz"
     ending_form: "waldaz"
@@ -987,7 +1115,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Gaizawaldaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/waldaz-2"
     lemma: "waldaz"
     ending_form: "waldaz"
@@ -1000,7 +1130,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Harjawaldaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/warduz-1"
     lemma: "warduz"
     ending_form: "warduz"
@@ -1013,7 +1145,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Sigiwarduz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/warjaz-1"
     lemma: "warjaz"
     ending_form: "warjaz"
@@ -1026,7 +1160,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Stainawarjaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/winiz-1"
     lemma: "winiz"
     ending_form: "winiz"
@@ -1039,7 +1175,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Audawiniz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - entry_id: "gem-pro/wulfaz-1"
     lemma: "wulfaz"
     ending_form: "wulfaz"
@@ -1079,7 +1217,9 @@ second_elements:
       - wiktionary: "Reconstruction:Proto-Germanic/Uzdawulfaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
 attested_names:
   - inscription_id: "bo-kj73"
     token_index: 5
@@ -1093,7 +1233,9 @@ attested_names:
       - wiktionary: "Reconstruction:Proto-Germanic/Swēbaharjaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - inscription_id: "bo-kj73"
     token_index: 7
     agreed_form: "stainawarijaz"
@@ -1106,7 +1248,9 @@ attested_names:
       - wiktionary: "Reconstruction:Proto-Germanic/Stainawarjaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - inscription_id: "dr-12"
     token_index: 1
     agreed_form: "hlewagastiz"
@@ -1119,7 +1263,9 @@ attested_names:
       - wiktionary: "Reconstruction:Proto-Germanic/hlewaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
 first_part_rules:
   - id: "gem.name.first.a"
     classes:
@@ -1192,7 +1338,9 @@ first_part_rules:
       - wiktionary: "Reconstruction:Proto-Germanic/wulfaz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - id: "gem.name.first.i"
     classes:
       - "noun.i.m"
@@ -1226,7 +1374,9 @@ first_part_rules:
       - wiktionary: "Reconstruction:Proto-Germanic/mahtiz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - id: "gem.name.first.u"
     classes:
       - "noun.u.m"
@@ -1260,7 +1410,9 @@ first_part_rules:
       - wiktionary: "Reconstruction:Proto-Germanic/waluz"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - id: "gem.name.first.ja"
     classes:
       - "noun.ja.m"
@@ -1284,7 +1436,9 @@ first_part_rules:
       - wiktionary: "Reconstruction:Proto-Germanic/kunją"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - id: "gem.name.first.o"
     classes:
       - "noun.o.f"
@@ -1309,7 +1463,9 @@ first_part_rules:
       - wiktionary: "Reconstruction:Proto-Germanic/þeudō"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - id: "gem.name.first.n"
     classes:
       - "noun.an.m"
@@ -1341,7 +1497,9 @@ first_part_rules:
       - wiktionary: "Reconstruction:Proto-Germanic/brunjǭ"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
 female_rules:
   - id: "gem.name.female.a"
     source_ending: "az"
@@ -1354,7 +1512,9 @@ female_rules:
       - wiktionary: "Appendix:Proto-Germanic_adjectives"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - id: "gem.name.female.ja"
     source_ending: "jaz"
     source_classes:
@@ -1366,7 +1526,9 @@ female_rules:
       - wiktionary: "Appendix:Proto-Germanic_adjectives"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - id: "gem.name.female.an"
     source_ending: "ô"
     source_classes:
@@ -1378,7 +1540,9 @@ female_rules:
       - wiktionary: "Appendix:Proto-Germanic_adjectives"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - id: "gem.name.female.i"
     source_ending: "iz"
     source_classes:
@@ -1390,7 +1554,9 @@ female_rules:
       - wiktionary: "Appendix:Proto-Germanic_nouns"
         dump_date: "2026-10-01"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
   - id: "gem.name.female.u"
     source_ending: "uz"
     source_classes:
@@ -1403,4 +1569,6 @@ female_rules:
         dump_date: "2026-10-01"
       - inscription: "n-kj69"
     review:
-      status: "imported"
+      status: "reviewed"
+      by: "andskur"
+      date: "2026-12-21"
