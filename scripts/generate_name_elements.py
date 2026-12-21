@@ -253,6 +253,143 @@ def dump_yaml(value: Any, indent: int = 0) -> str:
     return _yaml_scalar(value)
 
 
+def _parse_yaml_scalar(raw: str) -> Any:
+    raw = raw.strip()
+    if raw == "null":
+        return None
+    if raw == "true":
+        return True
+    if raw == "false":
+        return False
+    if raw == "[]":
+        return []
+    if raw == "{}":
+        return {}
+    if raw.startswith('"') and raw.endswith('"'):
+        return json.loads(raw)
+    if re.fullmatch(r"-?[0-9]+", raw):
+        return int(raw)
+    return raw
+
+
+def _parse_yaml_block(lines: list[tuple[int, str]], idx: int, indent: int) -> tuple[Any, int]:
+    """Parse block YAML produced by dump_yaml() using stdlib only."""
+    if idx >= len(lines) or lines[idx][0] < indent:
+        return None, idx
+    if lines[idx][1].startswith("- "):
+        items: list[Any] = []
+        while idx < len(lines) and lines[idx][0] == indent and lines[idx][1].startswith("- "):
+            rest = lines[idx][1][2:]
+            idx += 1
+            if ":" in rest and not rest.startswith('"'):
+                key, _, val = rest.partition(":")
+                obj: dict[str, Any] = {}
+                val = val.strip()
+                if val:
+                    obj[key.strip()] = _parse_yaml_scalar(val)
+                elif idx < len(lines) and lines[idx][0] > indent:
+                    child, idx = _parse_yaml_block(lines, idx, lines[idx][0])
+                    obj[key.strip()] = child
+                else:
+                    obj[key.strip()] = None
+                if idx < len(lines) and lines[idx][0] == indent + 2:
+                    more, idx = _parse_yaml_block(lines, idx, indent + 2)
+                    if isinstance(more, dict):
+                        obj.update(more)
+                items.append(obj)
+            else:
+                items.append(_parse_yaml_scalar(rest))
+        return items, idx
+
+    obj = {}
+    while idx < len(lines) and lines[idx][0] == indent and not lines[idx][1].startswith("- "):
+        line = lines[idx][1]
+        key, sep, val = line.partition(":")
+        if not sep:
+            raise ValueError(f"Expected ':' in YAML mapping line: {line!r}")
+        idx += 1
+        val = val.strip()
+        if val:
+            obj[key.strip()] = _parse_yaml_scalar(val)
+        elif idx < len(lines) and lines[idx][0] > indent:
+            child, idx = _parse_yaml_block(lines, idx, lines[idx][0])
+            obj[key.strip()] = child
+        else:
+            obj[key.strip()] = None
+    return obj, idx
+
+
+def load_generated_yaml(path: Path) -> dict[str, Any]:
+    """Load a name-elements.yaml file emitted by dump_yaml() using stdlib only."""
+    lines: list[tuple[int, str]] = []
+    for raw_line in path.read_text(encoding="utf-8").splitlines():
+        stripped = raw_line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        indent = len(raw_line) - len(raw_line.lstrip(" "))
+        lines.append((indent, stripped))
+    if not lines:
+        return {}
+    parsed, _ = _parse_yaml_block(lines, 0, lines[0][0])
+    if not isinstance(parsed, dict):
+        raise ValueError(f"Expected YAML mapping at root of {path}")
+    return parsed
+
+
+def _strip_reviews(item: dict[str, Any]) -> dict[str, Any]:
+    out: dict[str, Any] = {}
+    for k, v in item.items():
+        if k == "review":
+            continue
+        if k == "female_ending" and isinstance(v, dict):
+            out[k] = _strip_reviews(v)
+        else:
+            out[k] = v
+    return out
+
+
+def _copy_if_reviewed(old_item: dict[str, Any], new_item: dict[str, Any]) -> int:
+    old_rev = old_item.get("review")
+    if (
+        isinstance(old_rev, dict)
+        and old_rev.get("status") in ("reviewed", "verified")
+        and _strip_reviews(old_item) == _strip_reviews(new_item)
+    ):
+        new_item["review"] = dict(old_rev)
+        return 1
+    return 0
+
+
+def carry_forward_reviews(data: dict[str, Any], existing: dict[str, Any]) -> int:
+    """Preserve reviewed/verified blocks from existing YAML when underlying facts are unchanged."""
+    carried = 0
+    sections = [
+        ("lemma_aliases", lambda x: x.get("alias")),
+        ("first_elements", lambda x: x.get("entry_id")),
+        ("second_elements", lambda x: x.get("entry_id")),
+        ("attested_names", lambda x: (x.get("inscription_id"), x.get("token_index"))),
+        ("first_part_rules", lambda x: x.get("id")),
+        ("female_rules", lambda x: x.get("id")),
+    ]
+    for section, key_fn in sections:
+        old_list = existing.get(section)
+        new_list = data.get(section)
+        if not isinstance(old_list, list) or not isinstance(new_list, list):
+            continue
+        old_by_key = {key_fn(item): item for item in old_list if isinstance(item, dict)}
+        for new_item in new_list:
+            old_item = old_by_key.get(key_fn(new_item))
+            if not old_item:
+                continue
+            carried += _copy_if_reviewed(old_item, new_item)
+            if section == "second_elements":
+                old_fe = old_item.get("female_ending")
+                new_fe = new_item.get("female_ending")
+                if isinstance(old_fe, dict) and isinstance(new_fe, dict):
+                    carried += _copy_if_reviewed(old_fe, new_fe)
+    return carried
+
+
 def sha256_file(path: Path) -> str:
     digest = hashlib.sha256()
     with path.open("rb") as fh:
@@ -1270,6 +1407,10 @@ def main(argv: list[str] | None = None) -> int:
         review_date=args.review_date,
         inscriptions_release=args.inscriptions_release,
     )
+
+    if args.out.is_file():
+        existing_data = load_generated_yaml(args.out)
+        summary["reviews_carried_forward"] = carry_forward_reviews(data, existing_data)
 
     header = (
         "# Proto-Germanic name elements derived from the pinned 2026-10-01 Wiktionary extract\n"
