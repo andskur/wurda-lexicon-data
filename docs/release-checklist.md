@@ -52,7 +52,7 @@ Items resolved in `2026.10.01-1` (see [docs/review-2026.10.01-1.md](review-2026.
 
 Release `2026.10.01-2` uses the same pinned `gem-pro-2026-10-01.jsonl.zst` extract and curated layer as `2026.10.01-1`, and adds the format `2.1` `NAME_ELEMENTS` section built from `data/gem-pro/name-elements.yaml`.
 
-- **Reproducibility check:** `scripts/generate_name_elements.py --check` matched the committed `data/gem-pro/name-elements.yaml` and `docs/name-review-2026-12-21.md` byte for byte against the pinned extract and `wurda-inscriptions` `2026.12.20-1` (`e27fea79a6e8fd4e7bea59f1e61aa9958c2eb3a3`).
+- **Reproducibility check:** `scripts/generate_name_elements.py --check` carries forward `reviewed` and `verified` blocks from the existing output YAML only when the underlying fact content is unchanged (resetting modified facts to `imported`) and matches the committed `data/gem-pro/name-elements.yaml` and `docs/name-review-2026-12-21.md` byte for byte against the pinned extract and `wurda-inscriptions` `2026.12.20-1` (`e27fea79a6e8fd4e7bea59f1e61aa9958c2eb3a3`).
 - **Mechanical source verification (`0` failures):**
   - `1` lemma alias (`*sigiz` -> `gem-pro/segaz-1`) verified against cited Wiktionary name etymologies.
   - `42` first elements (`42` first-part forms) verified against cited Wiktionary compound name entries and accepted inscription links (`gmq-pro` descendants).
