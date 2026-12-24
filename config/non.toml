@@ -26,4 +26,6 @@ head_templates = ["non-noun", "non-proper noun", "non-prop"]
 
 [release]
 min_sdk = "0.1.0"
+# Temporary for Stage 2 preview builds while Wiktionary table differences are tracked
+# and reviewed before an Old Norse release.
 fail_on_unexplained_form_differences = false

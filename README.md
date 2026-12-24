@@ -53,7 +53,7 @@ All content in `wurda-lexicon-data` is licensed under the Creative Commons Attri
 - [curated/gem-pro/](curated/gem-pro/): Per-entry curated YAML files (`224` files covering `303` reviewed operations across irregular nouns, adjectives, verbs, and pronouns).
 - [sources/works.yaml](sources/works.yaml): Scholarly works catalog (`enwiktionary`, `pgd`) cited by curated entries.
 - [reviewers.yaml](reviewers.yaml): Authorized reviewer registry for `reviewed` and `verified` curated changes.
-- [docs/](docs/): Engineering decisions ([docs/decisions.md](docs/decisions.md)), release checklist ([docs/release-checklist.md](docs/release-checklist.md)), review package ([docs/review-2026.10.01-1.md](docs/review-2026.10.01-1.md)), and release notes ([docs/release-notes-v2026.10.01-1.md](docs/release-notes-v2026.10.01-1.md)).
+- [docs/](docs/): Engineering decisions ([docs/decisions.md](docs/decisions.md)), release checklist ([docs/release-checklist.md](docs/release-checklist.md)), review package ([docs/review-2026.10.01-1.md](docs/review-2026.10.01-1.md)), Old Norse preview build instructions ([docs/old-norse-preview.md](docs/old-norse-preview.md)), Old Norse review checklist ([docs/non-review-2026-12-24.md](docs/non-review-2026-12-24.md)), and release notes ([docs/release-notes-v2026.10.01-1.md](docs/release-notes-v2026.10.01-1.md)).
 
 ## Verification
 

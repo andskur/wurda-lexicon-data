@@ -18,6 +18,6 @@ jobs:
     uses: andskur/wurda-ci/.github/workflows/data-ci.yml@97df496bdfb74bf51fddba7985879f854dae3af8
     with:
       checkout-siblings: "wurda-lexicon"
-      lexicon-ref: "c607dfca5a1a8fed213de58cba260f979ba79b9e" # OLD-NORSE-STAGE-DEP
+      lexicon-ref: "98f488cc0eb0cd309966fc48371f04b3a38cc810" # OLD-NORSE-STAGE-DEP
       schema-dir: "../wurda-lexicon/schemas"
       validate-command: "python3 scripts/validate_name_elements.py"
