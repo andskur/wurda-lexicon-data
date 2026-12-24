@@ -18,7 +18,7 @@ Do not upload these raw source files to a release.
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `old-norse` branch of `andskur/wurda-lexicon` (commit `98f488cc0eb0cd309966fc48371f04b3a38cc810` or later on `old-norse`), then run:
+Build `wurda-lexicon-build` from the `old-norse` branch of `andskur/wurda-lexicon` (commit `a94c5af8e4f4dfc1a561370bdb5fc5c393e1e38b` or later on `old-norse`), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
@@ -35,7 +35,55 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
   --output-dir ./out-non-preview
 ```
 
-Running the command twice with the same inputs produces byte-identical `.wpk` output.
+Running the command twice with the same inputs produces byte-identical `.wpk` output:
+
+- Size: `4,946,554` bytes (`53,446` bytes free under the `5,000,000` byte limit)
+- SHA-256: `5754c2935ee05dee9ba4a7afc34ffdd44cf7d9abf6ee495089f1181d5673fdc1`
+- Counts: `30,761` entries, `41,819` senses, `89,628` stored form rows, `11,080` entries with a table (`3,254` Wiktionary, `3,382` Zoega dictionary endings, `4,444` Zoega compound last part resolved on demand)
+
+Note: inferred compound forms are computed on demand from the last part's stored table (`FormOrigin::Generated`) and are not indexed in `FST_FORM`. Searching or analysing an inflected compound form will not match the compound entry.
+
+## Example output (release `wurda` on `old-norse`)
+
+```text
+$ wurda --pack wurda-lexicon-non-2026.12.24-1.wpk --pack wurda-lexicon-gem-pro-2026.10.01-3.wpk --lang non entry úlfr
+ulfr (non/ulfr-1)  noun, masculine, a-stem  attested (English Wiktionary, Zoega (1910))
+Runes: ᚢᛚᚠᛦ (ulfR)  reconstructed
+1. wolf
+2. wolf; ala e-m úlfa, to breed wolves for one, plan mischief (spyr ek þat frá, at Danir muni enn ala oss úlfa); fig. enemy.
+Links: gmq-pro: *ᚹᚢᛚᚠᚨᛉ, gem-pro: *wulfaz (gem-pro/wulfaz-1), ine-pro: *wĺ̥kʷos, osx: wulf, ofs: wolf, ang: ƿulf, goh: wolf, got: 𐍅𐌿𐌻𐍆𐍃
+```
+
+```text
+$ wurda --pack wurda-lexicon-non-2026.12.24-1.wpk --pack wurda-lexicon-gem-pro-2026.10.01-3.wpk forms non/dagr-1
+dagr, noun, masculine, a-stem (non/dagr-1)
+
+            Sg ind.  Sg def.  Pl ind.  Pl def.
+Nominative  dagr     dagrinn  dagar    dagarnir
+Accusative  dag      daginn   daga     dagana
+Genitive    dags     dagsins  daga     daganna
+Dative      degi     deginum  dǫgum    dǫgunum
+```
+
+```text
+$ wurda --pack wurda-lexicon-non-2026.12.24-1.wpk --pack wurda-lexicon-gem-pro-2026.10.01-3.wpk forms non/hornkona-1
+hornkona, noun, feminine, on-stem (non/hornkona-1)
+
+            Sg ind.   Sg def.       Pl ind.     Pl def.
+Nominative  hornkona  hornkonan     hornkonur   hornkonurnar
+Accusative  hornkonu  hornkonuna    hornkonur   hornkonurnar
+Genitive    hornkonu  hornkonunnar  hornkvenna  hornkvennanna
+Dative      hornkonu  hornkonunni   hornkonum   hornkonunum
+```
+
+```text
+$ wurda --pack wurda-lexicon-non-2026.12.24-1.wpk --pack wurda-lexicon-gem-pro-2026.10.01-3.wpk write non/konungr-1
+ᚴᚢᚾᚢᚴᛦ (non/konungr-1)   kunukR   reconstructed, no inscriptions checked yet
+Variants
+  Younger Futhark, long-branch                  ᚴᚢᚾᚢᚴᛦ   kunukR
+  Younger Futhark, short-twig                   ᚴᚢᚿᚢᚴᛧ   kunukR
+  Younger Futhark, staveless (Hälsinge runes)   ᚴᚢᚿᚢᚴᛦ   kunukR
+```
 
 ## Licences and restrictions
 
