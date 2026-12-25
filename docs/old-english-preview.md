@@ -76,6 +76,6 @@ hūshlāford   ang/hushlaford-1   genitive singular (Case=Gen|Number=Sing)   fro
 ## Licences and restrictions
 
 - Wiktionary data is licensed under `CC BY-SA 4.0`, and the built pack carries that licence.
-- Clark Hall (1916) is in the public domain. The builder removes the Project Gutenberg header, footer, and licence text. The pack does not use the Project Gutenberg name.
+- Clark Hall (1916) is in the public domain. The builder removes the Project Gutenberg header, footer, and licence text.
 - No Bosworth-Toller text and no inscription data is in this pack.
 - Without `--clark-hall`, the same command builds a pack from Wiktionary alone.
