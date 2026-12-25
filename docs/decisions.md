@@ -146,3 +146,11 @@ This log records curated-data and source-catalog decisions in `wurda-lexicon-dat
   - First-part rule counts: a-stem `16/18` (`15/17` nouns and adjectives plus determiner `*allaz`; counter-examples `ala-`, `þursa-`), i-stem `5/5`, u-stem `5/5`, ja-stem `2/2` (`harja-` primary, `kuni-` via variant stripping `j` + `i`), o-stem `2/3` (`badwō-`, `þeudō-` vs `agi-`), n-stems `1/4` (`wilja-` vs `anu-`, `ingwô-`, `brunjō-`, marked weak evidence).
   - All new facts start as `review: { status: imported }`.
 - **Spec section:** `wurda-lexicon/docs/spec.md` (`Name elements`, `Attribution`)
+
+## 2026-12-25: Old Frisian from two word lists beside the Wiktionary extract
+
+- **Question:** English Wiktionary has only `542` Old Frisian entries of its own. How does the pack become a useful dictionary without copying a modern one?
+- **Choice:** Add two word lists under `data/ofs/`. `richthofen.jsonl` is transcribed from the scan of Richthofen's dictionary of 1840 (public domain), with German meanings and page numbers. `family-trees.jsonl` holds the Old Frisian words that English Wiktionary lists under Proto-Germanic and Proto-West Germanic words. `config/ofs.toml` names both files, so the builder needs no code for this language's sources.
+- **Joining:** A row with `join` adds to an existing entry. The joins were decided word by word; a row that may be a different word stays an entry of its own (for example `swird`, which Richthofen lists with a reference to `swerd`).
+- **Not used:** Corpus Oudfries and the word list of Hofmann and Popkema (2008), because no open licence is stated for them.
+- **Reason:** Every word keeps a source that can be checked, and nothing is translated or guessed: German meanings stay German, and a meaning taken from an ancestor says so.

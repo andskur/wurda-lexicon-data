@@ -15,6 +15,20 @@ works:
     publisher: Wikimedia Foundation / kaikki.org
     kind: dictionary
     url: https://en.wiktionary.org/wiki/Category:Old_Norse_language
+  enwiktionary-ofs:
+    author: Wiktionary contributors
+    title: English Wiktionary Old Frisian entries (2026-10-30 Wiktextract extract)
+    year: 2026
+    publisher: Wikimedia Foundation / kaikki.org
+    kind: dictionary
+    url: https://en.wiktionary.org/wiki/Category:Old_Frisian_language
+  richthofen-1840:
+    author: Karl von Richthofen
+    title: Altfriesisches Wörterbuch
+    year: 1840
+    publisher: Dieterichsche Buchhandlung, Göttingen (scan of the Wellcome Library copy at the Internet Archive)
+    kind: dictionary
+    url: https://archive.org/details/b22007787
   zoega-1910:
     author: Geir T. Zoega
     title: A Concise Dictionary of Old Icelandic

@@ -52,8 +52,12 @@ All content in `wurda-lexicon-data` is licensed under the Creative Commons Attri
 - [scripts/validate_name_elements.py](scripts/validate_name_elements.py): Schema, ID-map, and licence-separation validator run in CI.
 - [curated/gem-pro/](curated/gem-pro/): Per-entry curated YAML files (`224` files covering `303` reviewed operations across irregular nouns, adjectives, verbs, and pronouns).
 - [sources/works.yaml](sources/works.yaml): Scholarly works catalog (`enwiktionary`, `pgd`) cited by curated entries.
+- [config/ofs.toml](config/ofs.toml): Pinned Old Frisian extract and the two Old Frisian word lists.
+- [data/ofs/richthofen.jsonl](data/ofs/richthofen.jsonl): Headwords, spellings, genders, German meanings and page numbers (`6,686` rows) transcribed from the scan of Richthofen's *Altfriesisches Wörterbuch* (1840).
+- [data/ofs/family-trees.jsonl](data/ofs/family-trees.jsonl): Old Frisian words (`3,546` rows) listed under Proto-Germanic and Proto-West Germanic words in English Wiktionary.
+- [scripts/validate_old_frisian.py](scripts/validate_old_frisian.py): Check of both Old Frisian lists, run in CI.
 - [reviewers.yaml](reviewers.yaml): Authorized reviewer registry for `reviewed` and `verified` curated changes.
-- [docs/](docs/): Engineering decisions ([docs/decisions.md](docs/decisions.md)), release checklist ([docs/release-checklist.md](docs/release-checklist.md)), review package ([docs/review-2026.10.01-1.md](docs/review-2026.10.01-1.md)), Old Norse preview build instructions ([docs/old-norse-preview.md](docs/old-norse-preview.md)), Old Norse review checklist ([docs/non-review-2026-12-24.md](docs/non-review-2026-12-24.md)), and release notes ([docs/release-notes-v2026.10.01-1.md](docs/release-notes-v2026.10.01-1.md)).
+- [docs/](docs/): Engineering decisions ([docs/decisions.md](docs/decisions.md)), release checklist ([docs/release-checklist.md](docs/release-checklist.md)), review package ([docs/review-2026.10.01-1.md](docs/review-2026.10.01-1.md)), Old Norse preview build instructions ([docs/old-norse-preview.md](docs/old-norse-preview.md)), Old Frisian preview build instructions ([docs/old-frisian-preview.md](docs/old-frisian-preview.md)), Old Norse review checklist ([docs/non-review-2026-12-24.md](docs/non-review-2026-12-24.md)), and release notes ([docs/release-notes-v2026.10.01-1.md](docs/release-notes-v2026.10.01-1.md)).
 
 ## Verification
 

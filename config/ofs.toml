@@ -1,0 +1,46 @@
+# Pinned extract and build configuration for Old Frisian (ofs).
+# Local pinned copy stored outside git in ~/.wurda-sources/kaikki.org-dictionary-OldFrisian-2026-10-30.jsonl.gz
+
+[source]
+name = "English Wiktionary via kaikki.org (wiktextract)"
+dump_date = "2026-10-01"
+extracted = "2026-10-30"
+wiktextract_commit = "19f9a30"
+extract = "kaikki.org-dictionary-OldFrisian-2026-10-30.jsonl.gz"
+extract_sha256 = "19bde04a80458382ceaeb010933e4c33c81456f3521aded353184f0db38ab872"
+extract_content_sha256 = "296ff8058a71bbd10a86d84b34eed8865d72a9722b95825b6dfc6a144572ebff"
+
+[language.ofs]
+pairings = ["ofs.anglo-frisian-futhorc"]
+disambiguate_duplicate_keys = true
+skip_form_of = true
+dictionary_attested = true
+head_templates = ["ofs-noun", "ofs-proper noun"]
+table_reader = "old-frisian"
+head_gender = true
+plus_etymology_templates = true
+wiktionary_spellings = true
+
+[language.ofs.slug_replacements]
+"þ" = "th"
+"ð" = "th"
+"ǣ" = "ae"
+"æ" = "ae"
+
+# Two dots over a vowel in a cited spelling mark that it is a vowel of its own; runes do not show it.
+[language.ofs.spelling_replacements]
+"ë" = "e"
+
+# The dictionary of 1840 comes first, because the words of the family trees join its entries.
+[[language.ofs.word_lists]]
+file = "data/ofs/richthofen.jsonl"
+work = "richthofen-1840"
+licence = "Public Domain"
+
+[[language.ofs.word_lists]]
+file = "data/ofs/family-trees.jsonl"
+
+[release]
+min_sdk = "0.1.0"
+# Temporary for preview builds until an Old Frisian release is reviewed.
+fail_on_unexplained_form_differences = false
