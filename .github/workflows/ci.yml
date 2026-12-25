@@ -18,6 +18,6 @@ jobs:
     uses: andskur/wurda-ci/.github/workflows/data-ci.yml@97df496bdfb74bf51fddba7985879f854dae3af8
     with:
       checkout-siblings: "wurda-lexicon"
-      lexicon-ref: "320716acbecb3db5634acd1b48a6b323d9ac4bd1" # GOTHIC-STAGE-DEP
+      lexicon-ref: "c13b786949847b58ce87bf042c7285876a7f6e59" # OLD-ENGLISH-STAGE-DEP
       schema-dir: "../wurda-lexicon/schemas"
       validate-command: "python3 scripts/validate_name_elements.py"
