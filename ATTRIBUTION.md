@@ -20,6 +20,10 @@ Cleasby and Vigfusson, *An Icelandic-English Dictionary* (1874, digitized by `cl
 
 The second edition (Cambridge: University Press, 1916) is in the public domain. The Old English pack takes words, meanings, and spellings from the text of Project Gutenberg eBook 31543. The builder removes the Project Gutenberg header, footer, and licence text.
 
+## Gothic Bible, W. Streitberg (1919), edition of Project Wulfila
+
+Verse numbers and counts in the Gothic pack come from the running text of Wilhelm Streitberg, *Die gotische Bibel* (2nd edition, Heidelberg 1919), in the electronic edition of [Project Wulfila](https://www.wulfila.be/), University of Antwerp (data entry and proofreading by Robert Tannert, David Landau and Tom De Herdt; TEI markup by Tom De Herdt). The file header allows non-commercial use with a reference to the project. Until the project agrees to more, the pack is built for previews only and a release with this text is blocked. The text itself and the project's word analysis are not in this repository or in the pack.
+
 ## Scandinavian Runic-text Database (Rundata) / `wurda-inscriptions`
 
 Inscription IDs, token indexes, and normalised `agreed_form` tokens in `data/gem-pro/name-elements.yaml`, as well as the non-released proposal listing in `docs/name-review-2026-12-21.md`, reference or derive from `wurda-inscriptions` release `2026.12.20-1` (commit `e27fea79a6e8fd4e7bea59f1e61aa9958c2eb3a3`), based on the Scandinavian Runic-text Database (Samnordisk runtextdatabas, Uppsala University, `srd2014`), made available under the Open Database License (ODbL 1.0). All lexicon and name-element definitions themselves remain under CC BY-SA 4.0.

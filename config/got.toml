@@ -24,6 +24,7 @@ head_templates = ["got-noun", "got-proper noun"]
 table_reader = "gothic"
 head_gender = true
 plus_etymology_templates = true
+etymon_templates = true
 
 # The classes a table with this template can have. An entry gets the class that generates its whole
 # table.
