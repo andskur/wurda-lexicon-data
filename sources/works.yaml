@@ -29,6 +29,13 @@ works:
     publisher: Clarendon Press, Oxford
     kind: dictionary
     url: https://github.com/stscoundrel/cleasby-vigfusson-dictionary
+  clark-hall-1916:
+    author: J. R. Clark Hall
+    title: A Concise Anglo-Saxon Dictionary for the Use of Students (2nd edition, revised and enlarged)
+    year: 1916
+    publisher: Cambridge University Press and Macmillan (text from Project Gutenberg no. 31543)
+    kind: dictionary
+    url: https://www.gutenberg.org/ebooks/31543
   barnes-nion-1:
     author: Michael Barnes
     title: "A New Introduction to Old Norse: Part I: Grammar"
