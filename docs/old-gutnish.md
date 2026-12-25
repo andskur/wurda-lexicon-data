@@ -32,23 +32,23 @@ Texts and their letters in the list: `A` is the main text of the law, `S` the sa
 
 ## Runes
 
-The runes of a headword are written with the Old Norse rules and are always marked as reconstructed. The list only respells letters of the manuscripts, each by a rule from Noreen's grammar (see `[runes]` in the settings). Words with *oy*, *ie* or *z* get no runes, because no source gives a rule for them. Words that end in *r* without a linked Old Norse word get none either, since the r could be either of two runes. 1,203 words can be written.
+The runes of a headword are written with the Old Norse rules. They are marked as attested when an inscription from Gotland carries the word in the same spelling, and as reconstructed otherwise. The list only respells letters of the manuscripts, each by a rule from Noreen's grammar (see `[runes]` in the settings). Words with *oy*, *ie* or *z* get no runes, because no source gives a rule for them. Words that end in *r* without a linked Old Norse word get none either, since the r could be either of two runes. 1,203 words can be written.
 
 ## Build command
 
-Build the Old Norse pack first ([old-norse-preview.md](old-norse-preview.md)). Then, with `wurda-lexicon-build` from `andskur/wurda-lexicon` (branch `old-gutnish`, commit `7dd1d7121c170907308cce50ee8f8d4979debfde` or later):
+Build the Old Norse pack first ([old-norse-preview.md](old-norse-preview.md)). Then, with `wurda-lexicon-build` from `andskur/wurda-lexicon` (branch `old-gutnish`, commit `7f678b20377cf322feb25f56f9cb44225d142dce` or later):
 
 ```sh
 ./target/release/wurda-lexicon-build \
   --data-repo /path/to/wurda-lexicon-data \
   --word-list /path/to/wurda-lexicon-data/data/gmq-ogt/word-list.toml \
-  --cross-pack ./out-non-preview/wurda-lexicon-non-2026.12.25-1.wpk \
-  --data-version 2026.12.25-2 \
+  --cross-pack ./out-non-preview/wurda-lexicon-non-2026.12.25-2.wpk \
+  --data-version 2026.12.25-3 \
   --output-dir ./out-ogt-preview
 ```
 
 Running the command twice produces the same bytes:
 
 - Size: `256,298` bytes
-- SHA-256: `715c81277d4d8771f5c0187adf2c17d9f9a3203f418bf05eb4a945eeb5defaf6`
+- SHA-256: `0dbb268b3e36a13fbc6673bcdee424ff7db4406024bf48ed69bd99c1a1656a67`
 - Counts: `1,512` words, `4,880` form lines, `4,208` different forms, `897` words linked to `898` Old Norse entries
