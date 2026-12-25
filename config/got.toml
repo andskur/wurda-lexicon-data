@@ -1,0 +1,31 @@
+# Pinned extract and build configuration for Gothic (got).
+# Local pinned copy stored outside git in ~/.wurda-sources/kaikki.org-dictionary-Gothic-2026-10-30.jsonl.gz
+
+[source]
+name = "English Wiktionary via kaikki.org (wiktextract)"
+dump_date = "2026-10-01"
+extracted = "2026-10-30"
+wiktextract_commit = "19f9a30"
+extract = "kaikki.org-dictionary-Gothic-2026-10-30.jsonl.gz"
+extract_sha256 = "0119b06123b0f663a7d7910e392fa18b2ce723b01113acbd23bd1088ca45d477"
+extract_content_sha256 = "93a9f8b158da97f0e248d9252adb83a9a860755eee1af81997c52ba13e01bcb4"
+
+[language.got]
+# The Gothic alphabet comes first and is the default. The Elder Futhark spelling is a convention.
+pairings = ["got.gothic", "got.elder-futhark"]
+disambiguate_duplicate_keys = true
+disambiguate_shared_numbers = true
+skip_form_of = true
+dictionary_attested = true
+# Page titles are in Gothic letters. The Latin transliteration is the headword.
+headword = "romanization"
+search_spellings = true
+head_templates = ["got-noun", "got-proper noun"]
+table_reader = "gothic"
+head_gender = true
+plus_etymology_templates = true
+
+[release]
+min_sdk = "0.1.0"
+# Temporary while differences between the tables and Morphology are reviewed before a release.
+fail_on_unexplained_form_differences = false
