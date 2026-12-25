@@ -1,0 +1,474 @@
+# Source-cited resolution rules for the Old Norse (non) release pack.
+# Every rule cites a work from sources/works.yaml, a locator, and a reason.
+# No rule marks any fact as human-reviewed; all resolved facts stay imported.
+
+# --- 9 morphology_error: Wiktionary head template vs declension template gender conflicts ---
+
+[[gender]]
+entry_id = "non/arfkaup-1"
+gender = "Neut"
+source_work = "zoega-1910"
+locator = "s.v. arfkaup"
+reason = "Zoega lists arfkaup as neuter and Wiktionary inflects it with non-decl-n-a; Wiktionary head template g=m is a mismatch."
+
+[[clear_class]]
+entry_id = "non/ella-1"
+drop_wiktionary_forms = false
+source_work = "enwiktionary-non"
+locator = "Ella (2026-10-30 extract)"
+reason = "Male given name (Ella, oblique Ellu) declined with weak -a/-u endings; clear mismatched non-decl-f-on class while preserving gender Masc and Wiktionary forms."
+
+[[clear_class]]
+entry_id = "non/fe-1"
+drop_wiktionary_forms = false
+source_work = "zoega-1910"
+locator = "s.v. fé"
+reason = "Zoega lists fé (gen. fjár) as neuter and Wiktionary's table has neuter definite forms (féit, fénu, féin); clear erroneous non-decl-m-u class label."
+
+[[gender]]
+entry_id = "non/fylkir-1"
+gender = "Masc"
+source_work = "zoega-1910"
+locator = "s.v. fylkir"
+reason = "Zoega lists fylkir (gen. -is) as masculine and Wiktionary inflects it with non-decl-m-ja; Wiktionary head template g=n is a mismatch."
+
+[[gender]]
+entry_id = "non/gratr-1"
+gender = "Masc"
+source_work = "zoega-1910"
+locator = "s.v. grátr"
+reason = "Zoega lists grátr as masculine and Wiktionary inflects it with non-decl-m-a; Wiktionary head template g=n is a mismatch."
+
+[[gender]]
+entry_id = "non/hringing-1"
+gender = "Fem"
+source_work = "zoega-1910"
+locator = "s.v. hringing"
+reason = "Zoega lists hringing (pl. -ar) as feminine and Wiktionary inflects it with non-decl-f-o; Wiktionary head template g=m is a mismatch."
+
+[[gender]]
+entry_id = "non/logdir-1"
+gender = "Masc"
+source_work = "enwiktionary-non"
+locator = "lǫgðir (2026-10-30 extract)"
+reason = "Wiktionary gives genitive lǫgðis and masculine ja-stem declension non-decl-m-ja (poetic noun for sword); head template g=n is a mismatch."
+
+[[clear_class]]
+entry_id = "non/slagr-1"
+drop_wiktionary_forms = true
+source_work = "zoega-1910"
+locator = "s.v. slagr"
+reason = "Zoega lists slagr (pl. -ir) as masculine; Wiktionary attached the neuter non-decl-n-a table (slag, slagit, slagirin) to the masculine headword, so both class and wrong forms are dropped."
+
+[[gender]]
+entry_id = "non/thenasta-1"
+gender = "Fem"
+source_work = "zoega-1910"
+locator = "s.v. þénasta"
+reason = "Zoega lists þénasta as feminine and Wiktionary inflects it with non-decl-f-on; Wiktionary head template g=m is a mismatch."
+
+# --- Omitted corrupt entry (keeps permanent ID reserved) ---
+
+[[omit_entry]]
+entry_id = "non/oos-1"
+source_work = "enwiktionary-non"
+locator = "òos (2026-10-30 extract)"
+reason = "Non-standard orthography with grave accent and unexplained gloss 'Estuary' in Wiktionary extract; omitted from pack until verified."
+
+# --- Runic spelling overrides for parenthesized Zoega headwords and skips for non-standard spellings ---
+
+[[runic_spelling]]
+entry_id = "non/goer-v-a-1"
+action = "override"
+text = "gøra"
+source_work = "zoega-1910"
+locator = "s.v. gør(v)a"
+reason = "Strip editorial parentheses denoting optional v solely for Younger Futhark rune-key generation; stored lemma remains gør(v)a."
+
+[[runic_spelling]]
+entry_id = "non/klifra-st-1"
+action = "override"
+text = "klifra"
+source_work = "zoega-1910"
+locator = "s.v. klifra(st)"
+reason = "Strip editorial parentheses denoting optional mediopassive -st solely for Younger Futhark rune-key generation; stored lemma remains klifra(st)."
+
+[[runic_spelling]]
+entry_id = "non/snoeri-s-spjot-1"
+action = "override"
+text = "snœrispjót"
+source_work = "zoega-1910"
+locator = "s.v. snœri(s)spjót"
+reason = "Strip editorial parentheses denoting optional linking -s- solely for Younger Futhark rune-key generation; stored lemma remains snœri(s)spjót."
+
+[[runic_spelling]]
+entry_id = "non/vix-l-tr-1"
+action = "override"
+text = "víxtr"
+source_work = "zoega-1910"
+locator = "s.v. víx(l)tr"
+reason = "Strip editorial parentheses denoting optional l solely for Younger Futhark rune-key generation; stored lemma remains víx(l)tr."
+
+[[runic_spelling]]
+entry_id = "non/ec-1"
+action = "skip"
+source_work = "enwiktionary-non"
+locator = "ec (2026-10-30 extract)"
+reason = "Manuscript spelling variant of ek using non-standard c; skip Younger Futhark spelling key."
+
+[[runic_spelling]]
+entry_id = "non/s-1"
+action = "skip"
+source_work = "enwiktionary-non"
+locator = "-'s (2026-10-30 extract)"
+reason = "Clitic contraction of es containing apostrophe and hyphen; skip Younger Futhark spelling key."
+
+[[runic_spelling]]
+entry_id = "non/wi-1"
+action = "skip"
+source_work = "enwiktionary-non"
+locator = "wīʀ (2026-10-30 extract)"
+reason = "Reconstructed spelling with non-standard w; skip Younger Futhark spelling key."
+
+# --- 34 dangling_target: ambiguous same-language etymology and descendant links ---
+
+[[link_resolution]]
+entry_id = "non/a-7"
+kind = "etymology"
+term = "æ"
+action = "resolve"
+target_id = "non/ae-1"
+source_work = "enwiktionary-non"
+locator = "á (adv #4, 2026-10-30 extract)"
+reason = "Etymology cites æ ('always'), matching adverb non/ae-1 rather than interjection non/ae-2."
+
+[[link_resolution]]
+entry_id = "non/aevi-1"
+kind = "etymology"
+term = "æ"
+action = "resolve"
+target_id = "non/ae-1"
+source_work = "enwiktionary-non"
+locator = "ævi (2026-10-30 extract)"
+reason = "Etymology cites æ ('always/ever'), matching adverb non/ae-1 rather than interjection non/ae-2."
+
+[[link_resolution]]
+entry_id = "non/alr-1"
+kind = "descendant"
+term = "alri"
+action = "resolve"
+target_id = "non/alri-1"
+source_work = "enwiktionary-non"
+locator = "alr (2026-10-30 extract)"
+reason = "Descendant of alr ('alder tree') matches neuter noun non/alri-1 ('alder lumber'), not Zoega's elder-tree entry non/alri-2."
+
+[[link_resolution]]
+entry_id = "non/an-4"
+kind = "descendant"
+term = "en"
+action = "resolve"
+target_id = "non/en-2"
+source_work = "enwiktionary-non"
+locator = "an (cconj, 2026-10-30 extract)"
+reason = "Descendant of an ('than') matches conjunction non/en-2 ('than')."
+
+[[link_resolution]]
+entry_id = "non/aslaug-1"
+kind = "etymology"
+term = "áss"
+action = "resolve"
+target_id = "non/ass-3"
+source_work = "enwiktionary-non"
+locator = "Áslaug (2026-10-30 extract)"
+reason = "Etymology cites áss ('deity'), matching non/ass-3 ('one of the gods, Æsir')."
+
+[[link_resolution]]
+entry_id = "non/at-3"
+kind = "etymology"
+term = "etja"
+action = "resolve"
+target_id = "non/etja-1"
+source_work = "enwiktionary-non"
+locator = "at (noun #1, 2026-10-30 extract)"
+reason = "Etymology of at ('conflict, fight, battle') cites verb non/etja-1 ('to incite to fight')."
+
+[[link_resolution]]
+entry_id = "non/beizl-1"
+kind = "etymology"
+term = "beita"
+action = "resolve"
+target_id = "non/beita-2"
+source_work = "enwiktionary-non"
+locator = "beizl (2026-10-30 extract)"
+reason = "Bridle noun beizl derives from verb non/beita-2 ('to make bite, graze'), not noun non/beita-1 ('bait')."
+
+[[link_resolution]]
+entry_id = "non/brad-2"
+kind = "descendant"
+term = "bræða"
+action = "resolve"
+target_id = "non/braeda-1"
+source_work = "enwiktionary-non"
+locator = "bráð (noun #2, 2026-10-30 extract)"
+reason = "Descendant of bráð ('tar, pitch') matches verb non/braeda-1 ('to melt; to tar, pitch')."
+
+[[link_resolution]]
+entry_id = "non/braut-1"
+kind = "descendant"
+term = "burt"
+action = "resolve"
+target_id = "non/burt-1"
+source_work = "enwiktionary-non"
+locator = "braut (2026-10-30 extract)"
+reason = "Descendant of braut ('road, away') matches adverb non/burt-1 ('= brott'), not noun non/burt-2."
+
+[[link_resolution]]
+entry_id = "non/engi-1"
+kind = "etymology"
+term = "ekki"
+action = "resolve"
+target_id = "non/ekki-2"
+source_work = "enwiktionary-non"
+locator = "engi (pron, 2026-10-30 extract)"
+reason = "Pronoun engi compares neuter pronoun non/ekki-2 ('nothing'), not masculine noun non/ekki-3."
+
+[[link_resolution]]
+entry_id = "non/engi-2"
+kind = "etymology"
+term = "ekki"
+action = "resolve"
+target_id = "non/ekki-2"
+source_work = "enwiktionary-non"
+locator = "engi (det, 2026-10-30 extract)"
+reason = "Determiner engi compares neuter pronoun non/ekki-2 ('nothing'), not masculine noun non/ekki-3."
+
+[[link_resolution]]
+entry_id = "non/eysteinn-1"
+kind = "etymology"
+term = "ey"
+action = "resolve"
+target_id = "non/ey-3"
+source_work = "enwiktionary-non"
+locator = "Eysteinn (2026-10-30 extract)"
+reason = "Etymology explicitly cites ey ('luck'), matching neuter noun non/ey-3 ('luck, fortune')."
+
+[[link_resolution]]
+entry_id = "non/gandr-1"
+kind = "etymology"
+term = "gá"
+action = "omit"
+source_work = "enwiktionary-non"
+locator = "gandr (noun #1, 2026-10-30 extract)"
+reason = "Etymology glosses gá as 'to go', which does not exist in the pack (ga-2 barking, ga-3 attention, ga-4 to heed); link omitted."
+
+[[link_resolution]]
+entry_id = "non/hakon-1"
+kind = "etymology"
+term = "hár"
+action = "resolve"
+target_id = "non/har-2"
+source_work = "enwiktionary-non"
+locator = "Hákon (2026-10-30 extract)"
+reason = "Etymology explicitly cites hár ('high'), matching adjective non/har-2 ('high, tall')."
+
+[[link_resolution]]
+entry_id = "non/heill-ok-saell-1"
+kind = "etymology"
+term = "heill"
+action = "resolve"
+target_id = "non/heill-1"
+source_work = "enwiktionary-non"
+locator = "heill ok sæll (2026-10-30 extract)"
+reason = "Etymology explicitly cites heill ('hale, hail'), matching adjective non/heill-1 ('whole, healthy, hale')."
+
+[[link_resolution]]
+entry_id = "non/heyja-1"
+kind = "etymology"
+term = "há"
+action = "omit"
+source_work = "enwiktionary-non"
+locator = "heyja (2026-10-30 extract)"
+reason = "Etymology cites 'Related to Old Norse há' without gloss; target cannot be settled among ha-1..ha-6 from available sources, so link is omitted."
+
+[[link_resolution]]
+entry_id = "non/hoegr-1"
+kind = "etymology"
+term = "hagr"
+action = "resolve"
+target_id = "non/hagr-1"
+source_work = "enwiktionary-non"
+locator = "hǿgr (2026-10-30 extract)"
+reason = "Adjective hǿgr compares PGmc *hagaz ancestor adjective non/hagr-1 ('handy, skillful')."
+
+[[link_resolution]]
+entry_id = "non/hver-1"
+kind = "etymology"
+term = "hverr"
+action = "resolve"
+target_id = "non/hverr-2"
+source_work = "enwiktionary-non"
+locator = "hver (2026-10-30 extract)"
+reason = "Pronoun hver cites merged pronoun non/hverr-2 ('who, which, each'), not noun non/hverr-1 ('cauldron')."
+
+[[link_resolution]]
+entry_id = "non/idavollr-1"
+kind = "etymology"
+term = "*iðja"
+action = "resolve"
+target_id = "non/idja-1"
+source_work = "enwiktionary-non"
+locator = "Iðavǫllr (2026-10-30 extract)"
+reason = "Etymology refers to noun non/idja-1 ('based on compounds: greenery'), not verb non/idja-2."
+
+[[link_resolution]]
+entry_id = "non/it-2"
+kind = "descendant"
+term = "þit"
+action = "resolve"
+target_id = "non/thit-1"
+source_work = "enwiktionary-non"
+locator = "it (2026-10-30 extract)"
+reason = "Descendant of dual pronoun it matches Wiktionary pronoun entry non/thit-1 ('you two')."
+
+[[link_resolution]]
+entry_id = "non/leikr-1"
+kind = "etymology"
+term = "leikr"
+action = "resolve"
+target_id = "non/leikr-3"
+source_work = "enwiktionary-non"
+locator = "-leikr (2026-10-30 extract)"
+reason = "Suffix -leikr cites noun non/leikr-3 ('play, sport'), not adjective non/leikr-2 ('lay')."
+
+[[link_resolution]]
+entry_id = "non/leygr-1"
+kind = "etymology"
+term = "logi"
+action = "resolve"
+target_id = "non/logi-3"
+source_work = "enwiktionary-non"
+locator = "leygr (2026-10-30 extract)"
+reason = "Etymology explicitly cites logi ('flame'), matching non/logi-3 ('flame, blaze')."
+
+[[link_resolution]]
+entry_id = "non/loki-1"
+kind = "etymology"
+term = "lok"
+action = "resolve"
+target_id = "non/lok-1"
+source_work = "enwiktionary-non"
+locator = "Loki (2026-10-30 extract)"
+reason = "Etymology explicitly cites lok ('lock'), matching non/lok-1 ('bolt, lock')."
+
+[[link_resolution]]
+entry_id = "non/loki-1"
+kind = "etymology"
+term = "*logi"
+gloss_contains = "liar"
+action = "resolve"
+target_id = "non/logi-2"
+source_work = "enwiktionary-non"
+locator = "Loki (2026-10-30 extract)"
+reason = "Etymology explicitly glosses *logi as 'liar, deceiver', matching non/logi-2."
+
+[[link_resolution]]
+entry_id = "non/loki-1"
+kind = "etymology"
+term = "logi"
+gloss_contains = "fire"
+action = "resolve"
+target_id = "non/logi-3"
+source_work = "enwiktionary-non"
+locator = "Loki (2026-10-30 extract)"
+reason = "Etymology explicitly glosses logi as 'fire, blaze', matching non/logi-3."
+
+[[link_resolution]]
+entry_id = "non/loki-1"
+kind = "etymology"
+term = "logi"
+gloss_contains = "flame"
+action = "resolve"
+target_id = "non/logi-3"
+source_work = "enwiktionary-non"
+locator = "Loki (2026-10-30 extract)"
+reason = "Etymology explicitly glosses logi as 'flame, blaze', matching non/logi-3."
+
+[[link_resolution]]
+entry_id = "non/merki-1"
+kind = "etymology"
+term = "mǫrk"
+action = "resolve"
+target_id = "non/mork-2"
+source_work = "enwiktionary-non"
+locator = "merki (2026-10-30 extract)"
+reason = "Etymology derives merki from PGmc *markō ('boundary/borderland'), matching non/mork-2 ('forest, woodland; borderland'), not weight unit non/mork-1."
+
+[[link_resolution]]
+entry_id = "non/mynni-1"
+kind = "etymology"
+term = "munnr"
+action = "resolve"
+target_id = "non/munnr-1"
+source_work = "enwiktionary-non"
+locator = "mynni (2026-10-30 extract)"
+reason = "Etymology explicitly cites munnr ('mouth'), matching Wiktionary noun non/munnr-1 ('mouth')."
+
+[[link_resolution]]
+entry_id = "non/rett-1"
+kind = "etymology"
+term = "réttr"
+action = "resolve"
+target_id = "non/rettr-1"
+source_work = "enwiktionary-non"
+locator = "rétt (2026-10-30 extract)"
+reason = "Adverb rétt derives from adjective non/rettr-1 ('right, straight'), not noun non/rettr-2 ('law')."
+
+[[link_resolution]]
+entry_id = "non/sa-1"
+kind = "etymology"
+term = "sjá"
+action = "resolve"
+target_id = "non/sja-1"
+source_work = "enwiktionary-non"
+locator = "sá (pron #1, 2026-10-30 extract)"
+reason = "Demonstrative pronoun sá relates to demonstrative pronoun non/sja-1 ('this, that'), not verb non/sja-2 ('to see')."
+
+[[link_resolution]]
+entry_id = "non/sanna-1"
+kind = "etymology"
+term = "saðr"
+action = "resolve"
+target_id = "non/sadr-1"
+source_work = "enwiktionary-non"
+locator = "sanna (verb, 2026-10-30 extract)"
+reason = "Verb sanna ('to assert, affirm') derives from PGmc *sanþaz, matching non/sadr-1 ('true'), not non/sadr-2 ('sated')."
+
+[[link_resolution]]
+entry_id = "non/sanna-2"
+kind = "etymology"
+term = "saðr"
+action = "resolve"
+target_id = "non/sadr-1"
+source_work = "enwiktionary-non"
+locator = "sanna (noun, 2026-10-30 extract)"
+reason = "Noun sanna ('assertion') derives from PGmc *sanþaz, matching non/sadr-1 ('true'), not non/sadr-2 ('sated')."
+
+[[link_resolution]]
+entry_id = "non/viti-1"
+kind = "etymology"
+term = "veita"
+action = "resolve"
+target_id = "non/veita-2"
+source_work = "enwiktionary-non"
+locator = "viti (2026-10-30 extract)"
+reason = "Etymology explicitly glosses veita as 'to grant, give; to know, behold', matching verb non/veita-2."
+
+[[link_resolution]]
+entry_id = "non/vorn-1"
+kind = "etymology"
+term = "verja"
+action = "resolve"
+target_id = "non/verja-3"
+source_work = "enwiktionary-non"
+locator = "vǫrn (2026-10-30 extract)"
+reason = "Noun vǫrn ('defence') derives from PGmc *warjaną, matching verb non/verja-3 ('to defend, to ward off')."
