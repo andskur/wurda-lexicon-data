@@ -25,13 +25,15 @@ This file records the release-mode build of the Old Norse (`non`) lexicon pack a
 | `skipped_wiktionary_cells` | `15` | `15` |
 | `unmapped_records` | `100` | `100` |
 
-## 1. Zoega (1910) Digital Text Provenance
+## 1. Zoega (1910) Digital Text Provenance (Release Gate Remains Open)
 
-The release gate on `--zoega` is lifted after verifying `old-icelandic-zoega` 1.2.5 against the GLP/Northvegr digital text mirrored from `norroen.info`:
+Comparison of `old-icelandic-zoega` 1.2.5 against the GLP/Northvegr digital text mirrored from `norroen.info` establishes where the text came from:
 
 - Random sample (`seed=20261225`, 400 entries): `398/400` (`99.50%`) exact, `399/400` (`99.75%`) normalized, `0` missing, `1` differing (`algervi`, truncated to `"f."` in `old-icelandic-zoega` 1.2.5).
 - Full dictionary (29,951 entries): `29,902/29,951` (`99.84%`) exact, `29,905/29,951` (`99.85%`) normalized.
 - Shared exact OCR typos in both texts: `vatn` (`vatris`, `fears`) and `vætr` (`fears`).
+
+However, `oi_zoega_about.html` states no licence, free-use grant, or courtesy credit request for the typed text, and `northvegr.org` returned HTTP 403 during verification. The `--zoega` release gate in `wurda-lexicon-builder` therefore remains in place until the maintainer confirms the reuse terms. The pack metrics in this document were verified against the exact builder pipeline with all `54 + 2` diagnostics at `0` (`uncompared_verb_slots = 0`, `suffix_only_wiktionary_cells = 0`).
 
 Full evidence and required credits are in [zoega-provenance.md](zoega-provenance.md), [ATTRIBUTION.md](../ATTRIBUTION.md), and `sources/works.yaml`.
 

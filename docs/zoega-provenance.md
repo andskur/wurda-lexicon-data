@@ -6,7 +6,12 @@ Date checked: 2026-12-25.
 
 Geir T. Zoega's *A Concise Dictionary of Old Icelandic* (Oxford: Clarendon Press, 1910) is in the public domain. The npm package `old-icelandic-zoega` 1.2.5 (wrapper code MIT-licensed, https://github.com/stscoundrel/old-icelandic-zoega) ships `zoega-no-markup.json` (SHA-256 `c5ebeb8d628c439d5cc7155a30d3a1732ef6f0d981b5ba454d29432b6ed685b3`) without stating where its digital text came from.
 
-The Germanic Lexicon Project (https://germanic-lexicon-project.org/texts/oi_zoega_about.html) documents that Sean Crist scanned the 1910 book for GLP and that Northvegr produced the text edition, free to use with a request for courtesy credit.
+The Germanic Lexicon Project page for Zoega (https://germanic-lexicon-project.org/texts/oi_zoega_about.html) states:
+
+- "Credit: Sean Crist scanned the text and did postprocessing on the images files."
+- External link: "Online text version, produced by Northvegr (northvegr.org)."
+
+That page does not state a licence, a free-use grant, or a courtesy credit request for the typed text. The site-wide About page (https://germanic-lexicon-project.org/about/aa_about.html, July 2020) describes GLP's own crowdsourced OCR corrections as "free data" and "free materials", without stating a licence or Northvegr's own terms. Because `northvegr.org` returned HTTP 403 during verification, Northvegr's own terms could not be read.
 
 ## Comparison Source
 
@@ -36,7 +41,9 @@ Identical non-accidental OCR errors appear verbatim in both `zoega-no-markup.jso
 
 ## Conclusion and Credit
 
-`old-icelandic-zoega` 1.2.5 derives from the same public domain GLP/Northvegr digitization of Zoega (1910). The release gate in `wurda-lexicon-builder` is lifted, and credit is included in `ATTRIBUTION.md`, `sources/works.yaml`, the built `non` pack metadata, and the web app Licences page for:
+`old-icelandic-zoega` 1.2.5 closely matches the GLP/Northvegr digitization of Zoega (1910) (`29,902/29,951` = `99.84%` exact match, sharing identical OCR typos). However, the reuse terms of Northvegr's typed text are not stated on `oi_zoega_about.html` and could not be read from `northvegr.org` (HTTP 403). The `--zoega` release gate in `wurda-lexicon-builder` therefore remains in place until the maintainer confirms those terms.
+
+Credit is included in `ATTRIBUTION.md`, `sources/works.yaml`, the built `non` pack metadata, and the web app Licences page for:
 
 1. Geir T. Zoega, *A Concise Dictionary of Old Icelandic* (Oxford: Clarendon Press, 1910, public domain)
 2. Page scans by Sean Crist for the Germanic Lexicon Project (`https://germanic-lexicon-project.org/texts/oi_zoega_about.html`)
