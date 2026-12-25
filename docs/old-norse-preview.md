@@ -18,7 +18,7 @@ Do not upload these raw source files to a release.
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `old-norse` branch of `andskur/wurda-lexicon` (commit `a94c5af8e4f4dfc1a561370bdb5fc5c393e1e38b` or later on `old-norse`), then run:
+Build `wurda-lexicon-build` from the `old-norse` branch of `andskur/wurda-lexicon` (commit `d33d2333ac6672163f4f96301960f096d6e7414d` or later on `old-norse`), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
@@ -37,11 +37,11 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
 
 Running the command twice with the same inputs produces byte-identical `.wpk` output:
 
-- Size: `4,946,554` bytes (`53,446` bytes free under the `5,000,000` byte limit)
-- SHA-256: `5754c2935ee05dee9ba4a7afc34ffdd44cf7d9abf6ee495089f1181d5673fdc1`
-- Counts: `30,761` entries, `41,819` senses, `89,628` stored form rows, `11,080` entries with a table (`3,254` Wiktionary, `3,382` Zoega dictionary endings, `4,444` Zoega compound last part resolved on demand)
+- Size: `4,958,010` bytes (`41,990` bytes free under the `5,000,000` byte limit)
+- SHA-256: `8eb1a60b51e461d437e3bfbc9c5c45de7fbd3cdcf675579402cdb776c18fbedb`
+- Counts: `30,761` entries, `41,819` senses, `90,305` stored form rows, `0` skipped secondary Wiktionary tables, `0` Wiktionary contradictions, `4,357` `compound_last_part` + `10` `compound_stigr_source` (43 compounds blocked from false shorter splits)
 
-Note: inferred compound forms are computed on demand from the last part's stored table (`FormOrigin::Generated`) and are not indexed in `FST_FORM`. Searching or analysing an inflected compound form will not match the compound entry.
+Note: inferred compound forms are computed on demand from the last part's stored table (`FormOrigin::Generated`) and are not indexed in `FST_FORM`. Searching or analysing an inflected compound form resolves through `Pack::by_compound_form`.
 
 ## Example output (release `wurda` on `old-norse`)
 
