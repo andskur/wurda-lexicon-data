@@ -16,6 +16,12 @@ The 1910 Oxford / Clarendon Press book by Geir T. Zoega is in the public domain.
 
 Cleasby and Vigfusson, *An Icelandic-English Dictionary* (1874, digitized by `cleasby-vigfusson-dictionary`), is used only for cross-checking OCR errors and is not included in the Old Norse pack.
 
+## Hugo Pipping, Guta lag och Guta saga jämte ordbok (1905-1907)
+
+The Old Gutnish word list in `data/gmq-ogt/` is read from the glossary of this edition (Samfund til udgivelse af gammel nordisk litteratur, Copenhagen; https://archive.org/details/gutalagochgutas00pippgoog). Hugo Pipping died in 1944 and the book is in the public domain. The English meanings are translations made for this project and are licensed under CC BY-SA 4.0 with the rest of the list.
+
+Adolf Noreen, *Altschwedische Grammatik* (Halle, 1904; https://archive.org/details/altschwedischegr00noreuoft) is cited for the sound rules, and C. J. Schlyter, *Corpus iuris Sueo-Gotorum antiqui* VII (Lund, 1852; https://archive.org/details/corpusiurissueo11swedgoog) was used to compare meanings. Both are in the public domain. Links that Wiktionary gives as a pair rest on English Wiktionary, credited above.
+
 ## Scandinavian Runic-text Database (Rundata) / `wurda-inscriptions`
 
 Inscription IDs, token indexes, and normalised `agreed_form` tokens in `data/gem-pro/name-elements.yaml`, as well as the non-released proposal listing in `docs/name-review-2026-12-21.md`, reference or derive from `wurda-inscriptions` release `2026.12.20-1` (commit `e27fea79a6e8fd4e7bea59f1e61aa9958c2eb3a3`), based on the Scandinavian Runic-text Database (Samnordisk runtextdatabas, Uppsala University, `srd2014`), made available under the Open Database License (ODbL 1.0). All lexicon and name-element definitions themselves remain under CC BY-SA 4.0.
