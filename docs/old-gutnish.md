@@ -21,7 +21,7 @@ Texts and their letters in the list: `A` is the main text of the law, `S` the sa
 - The scan's own text is too poor to use, so the glossary was read from the page images. Every place was then looked up in the text of the edition by a program: 12,035 references agreed. 200 words picked at random were compared with the page images again: 200 were right.
 - The spelling is the edition's. Cross references and four words that the edition calls scribal errors are left out as words.
 - `headword_attested` is `false` for the 605 words whose dictionary form does not stand in a text itself (Pipping prints an asterisk); their forms do.
-- 131 words, mostly compounds, have no places of their own. For 102 of them the edition gives the places under another word, named in `places_under`.
+- 131 words, mostly compounds, have no places of their own. For all but two of them the edition gives the places under another word, named in `places_under`.
 - Some words were first misread by the program that split the glossary into fields (49 form lines and 12 headwords of two words). They were found by checking the finished list, and corrected.
 - The English meanings are translations of Pipping's Swedish ones, which stand beside them. They are not taken from the Old Norse word, because the two can differ: Old Gutnish *lamb* means a sheep.
 - The meanings were compared with C. J. Schlyter's glossary to the same law (1852). For 1,218 words a comparison was possible. In seven the two scholars disagree, and Pipping's meaning is kept: *hel* 51:9, *gyrþla* 30:8, *tassal* 61:5, *harund* 28:3, *inna* 3:23, *caup manna schepr* 65:17, *schiauþa* 29:12.
@@ -36,7 +36,7 @@ The runes of a headword are written with the Old Norse rules and are always mark
 
 ## Build command
 
-Build the Old Norse pack first ([old-norse-preview.md](old-norse-preview.md)). Then, with `wurda-lexicon-build` from `andskur/wurda-lexicon` (branch `old-gutnish`, commit `52b21c51826ebb1b273758bb4c59af5f5938fcb6` or later):
+Build the Old Norse pack first ([old-norse-preview.md](old-norse-preview.md)). Then, with `wurda-lexicon-build` from `andskur/wurda-lexicon` (branch `old-gutnish`, commit `a5958fc8a6318ad90c7931d756bc983a085e13dd` or later):
 
 ```sh
 ./target/release/wurda-lexicon-build \
@@ -49,6 +49,6 @@ Build the Old Norse pack first ([old-norse-preview.md](old-norse-preview.md)). T
 
 Running the command twice produces the same bytes:
 
-- Size: `256,578` bytes
-- SHA-256: `f5bf404e311bce6a4c80c0f4709bc799c67a1b887081f6b3badca31c4c11349d`
+- Size: `256,152` bytes
+- SHA-256: `20e231a917e902f4efe6b82a9b5737240553e45a0b7a3710f0c6a2027f2a0cc9`
 - Counts: `1,512` words, `4,880` form lines, `4,208` different forms, `895` words linked to `896` Old Norse entries

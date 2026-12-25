@@ -3,8 +3,11 @@
 
 language = "gmq-ogt"
 related_language = "non"
+language_name = "Old Gutnish"
+place_label = "On Gotland"
+inscription_prefixes = ["G "]
 words = "words.jsonl"
-words_sha256 = "5230cec3ec3eb17556226d60c20bfe8daf3034e67d0bd48e7f908ad2ca635713"
+words_sha256 = "883bfb8e9881d34d33d8b5723e96c5e5bf5ee6cb95ee1b7225bf388742f3322d"
 work = "pipping-1905"
 licence = "CC BY-SA 4.0"
 attribution = "Hugo Pipping, Guta lag och Guta saga jämte ordbok (Copenhagen, 1905-1907), public domain; English meanings translated from Pipping's Swedish by Wurda contributors, CC BY-SA 4.0"
