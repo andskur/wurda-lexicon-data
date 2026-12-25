@@ -23,6 +23,7 @@ headword = "canonical"
 search_spellings = true
 head_gender = true
 plus_etymology_templates = true
+etymon_templates = true
 # Old English names the default spelling only; the futhorc has several signs for c, g and h.
 default_rune_keys_only = true
 

@@ -18,7 +18,7 @@ Do not upload these raw source files to a release.
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `old-english` branch of `andskur/wurda-lexicon` (commit `c13b786949847b58ce87bf042c7285876a7f6e59` or later), then run:
+Build `wurda-lexicon-build` from the `old-english` branch of `andskur/wurda-lexicon` (commit `00791887ce6d76f00d567ca7295cb48d4cb42e8f` or later), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
@@ -37,8 +37,8 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
 
 Two runs with the same inputs give the same `.wpk` file, byte for byte:
 
-- Size: `6,930,725` bytes, under the limit of `7,000,000` bytes for Old English
-- SHA-256: `ce775019b0dfbf1bd6df8101b175872117a73b663939382d2f30f7728ab885be`
+- Size: `6,925,125` bytes, under the limit of `7,000,000` bytes for Old English
+- SHA-256: `af635f3b7de2a3fbb3db77367fad039ef4b7365900399950b882318b81718324`
 - Counts: `34,511` entries, `52,240` senses, `314,969` stored forms
 
 ## Where the words come from
