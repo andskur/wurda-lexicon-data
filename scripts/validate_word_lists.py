@@ -6,6 +6,7 @@ from __future__ import annotations
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 import tomllib
 
@@ -13,6 +14,10 @@ from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = ROOT / "schemas" / "word-list.schema.json"
+# Grammar labels and remarks of the edition belong in "slot" and "note", never in "form".
+EDITOR_TEXT = re.compile(
+    r"[0-9:;,=?]|\b(refl|imper(at)?|pass|sup|ptc|felskr|läs|utgår|jfr|se not|från|[ABS] har|Säve)\b"
+)
 
 
 def check(config_path: Path, validator: Draft202012Validator) -> list[str]:
@@ -35,6 +40,8 @@ def check(config_path: Path, validator: Draft202012Validator) -> list[str]:
         for form in word.get("forms", []):
             if form["text"] not in texts:
                 errors.append(f"line {number}: unknown text {form['text']}")
+            if EDITOR_TEXT.search(form["form"]):
+                errors.append(f"line {number}: {form['form']!r} has a remark of the edition in it")
             if not form.get("at") and not form.get("count"):
                 errors.append(f"line {number}: {form['form']} has no place")
         related = word.get("related")

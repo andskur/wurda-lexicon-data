@@ -36,19 +36,19 @@ The runes of a headword are written with the Old Norse rules. They are marked as
 
 ## Build command
 
-Build the Old Norse pack first ([old-norse-preview.md](old-norse-preview.md)). Then, with `wurda-lexicon-build` from `andskur/wurda-lexicon` (branch `old-gutnish`, commit `7f678b20377cf322feb25f56f9cb44225d142dce` or later):
+Build the Old Norse pack first ([old-norse-preview.md](old-norse-preview.md)). Then, with `wurda-lexicon-build` from `andskur/wurda-lexicon` (branch `old-gutnish`, commit `e20d5c39eb50925bbf48553a56760c461955edfa` or later):
 
 ```sh
 ./target/release/wurda-lexicon-build \
   --data-repo /path/to/wurda-lexicon-data \
   --word-list /path/to/wurda-lexicon-data/data/gmq-ogt/word-list.toml \
   --cross-pack ./out-non-preview/wurda-lexicon-non-2026.12.25-2.wpk \
-  --data-version 2026.12.25-3 \
+  --data-version 2026.12.25-4 \
   --output-dir ./out-ogt-preview
 ```
 
 Running the command twice produces the same bytes:
 
-- Size: `256,298` bytes
-- SHA-256: `0dbb268b3e36a13fbc6673bcdee424ff7db4406024bf48ed69bd99c1a1656a67`
-- Counts: `1,512` words, `4,880` form lines, `4,208` different forms, `897` words linked to `898` Old Norse entries
+- Size: `256,212` bytes
+- SHA-256: `20baafd6ff49a271de7857a146beef5e2c0670d7b8dff9013d1cd898c53dfb37`
+- Counts: `1,512` words, `4,880` form lines, `4,207` different forms, `897` words linked to `898` Old Norse entries
