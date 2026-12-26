@@ -30,7 +30,7 @@ Adolf Noreen, *Altschwedische Grammatik* (Halle, 1904; https://archive.org/detai
 
 ## Gothic Bible, W. Streitberg (1919), edition of Project Wulfila
 
-Verse numbers and counts in the Gothic pack come from the running text of Wilhelm Streitberg, *Die gotische Bibel* (2nd edition, Heidelberg 1919), in the electronic edition of [Project Wulfila](https://www.wulfila.be/), University of Antwerp (data entry and proofreading by Robert Tannert, David Landau and Tom De Herdt; TEI markup by Tom De Herdt). The file header allows non-commercial use with a reference to the project. Until the project agrees to more, the pack is built for previews only and a release with this text is blocked. The text itself and the project's word analysis are not in this repository or in the pack.
+A Gothic pack has verse numbers and counts only when it is built with `--text`. They come from the running text of Wilhelm Streitberg, *Die gotische Bibel* (2nd edition, Heidelberg 1919), in the electronic edition of [Project Wulfila](https://www.wulfila.be/), University of Antwerp (data entry and proofreading by Robert Tannert, David Landau and Tom De Herdt; TEI markup by Tom De Herdt). The file header allows non-commercial use with a reference to the project. Until the project agrees to more, the pack is built for previews only and a release with this text is blocked. The text itself and the project's word analysis are not in this repository or in the pack.
 
 ## Scandinavian Runic-text Database (Rundata) / `wurda-inscriptions`
 

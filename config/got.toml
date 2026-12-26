@@ -25,6 +25,8 @@ table_reader = "gothic"
 head_gender = true
 plus_etymology_templates = true
 etymon_templates = true
+link_homographs = true
+resolutions_file = "config/got-resolutions.toml"
 
 # The classes a table with this template can have. An entry gets the class that generates its whole
 # table.
@@ -65,6 +67,8 @@ etymon_templates = true
 name = "Gothic Bible"
 edition = "W. Streitberg, Die gotische Bibel, 2nd ed., Heidelberg 1919"
 url = "https://www.wulfila.be/gothic/"
+# As in the header of the file.
+licence = "Freely available for non-commercial use with a reference to the project; the pack holds verse numbers only"
 attribution = "Text of W. Streitberg, Die gotische Bibel (1919), digital edition of Project Wulfila, University of Antwerp"
 sha256 = "ef5da62f5327d7acc88ccb78f3e8cca25fa242f18c9b5b9aa18791d032e68d86"
 books = [
@@ -78,5 +82,7 @@ cleared_for_release = false
 
 [release]
 min_sdk = "0.9.0"
-# Temporary while differences between the tables and Morphology are reviewed before a release.
+# Where a Wiktionary table and Morphology differ, the pack shows the Wiktionary form. The
+# differences are listed in docs/got-review-2026-12-26.md. No person has checked them one by one, and
+# they do not stop a release, because the pack gives what its source has.
 fail_on_unexplained_form_differences = false
