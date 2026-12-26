@@ -1,0 +1,683 @@
+# Source-cited resolution rules for the Old English (ang) release pack.
+# Every rule names a work from sources/works.yaml, a place in it, and a reason.
+# No rule marks a fact as reviewed by a person; all resolved facts stay imported.
+
+# Headwords with a letter or a mark that has no rune. The words stay in the dictionary, only the
+# rune spelling is left out.
+
+[[runic_spelling]]
+entry_id = "ang/a-8"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "aƀƀ (2026-10-30 extract)"
+reason = "Manuscript abbreviation (scribal abbreviation of abbadisse); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/a-9"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "aƀƀ (2026-10-30 extract)"
+reason = "Manuscript abbreviation (scribal abbreviation of abbad); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/a-e-1"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "aƀƀe (2026-10-30 extract)"
+reason = "Manuscript abbreviation (scribal abbreviation of abbadisse); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/ap-1"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "apƚ (2026-10-30 extract)"
+reason = "Manuscript abbreviation (scribal abbreviation of apostol); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/ar-5"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "arƀ (2026-10-30 extract)"
+reason = "Manuscript abbreviation (scribal abbreviation of arċebisċop); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/dryht-2"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "dryht̄ (2026-10-30 extract)"
+reason = "Manuscript abbreviation (abbreviation of dryhten); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/entry-1"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "ł (2026-10-30 extract)"
+reason = "Manuscript abbreviation (scribal abbreviation of oþþe \"or\"); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/entry-10"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "ꝧ (2026-10-30 extract)"
+reason = "Manuscript abbreviation (abbreviation of þurh); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/entry-2"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "ƀ (2026-10-30 extract)"
+reason = "Manuscript abbreviation (scribal abbreviation of bisċeop); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/entry-8"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "⁊ (2026-10-30 extract)"
+reason = "Manuscript abbreviation (scribal abbreviation of and \"and\"); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/entry-9"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "ꝥ (2026-10-30 extract)"
+reason = "Manuscript abbreviation (scribal abbreviation of þæt); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/hrofec-1"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "Hrofec̃. (2026-10-30 extract)"
+reason = "Manuscript abbreviation (scribal abbreviation of Hrofesċeaster); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/k-1"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "Kƚ (2026-10-30 extract)"
+reason = "Manuscript abbreviation (scribal abbreviation of calend); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/pes-maessa-1"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "Χp̃es mæssa (2026-10-30 extract)"
+reason = "Manuscript abbreviation with the Greek letter chi; it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/thon-1"
+action = "skip"
+source_work = "enwiktionary-ang"
+locator = "þon̄ (2026-10-30 extract)"
+reason = "Manuscript abbreviation (scribal abbreviation of þonne); it stands for a word and is not a spelling of its sounds."
+
+[[runic_spelling]]
+entry_id = "ang/reliquias-1"
+action = "skip"
+source_work = "clark-hall-1916"
+locator = "s.v. reliquias"
+reason = "Latin word with q, a letter that the futhorc has no sign for."
+
+[[runic_spelling]]
+entry_id = "ang/reliquiasocn-1"
+action = "skip"
+source_work = "clark-hall-1916"
+locator = "s.v. reliquiasōcn"
+reason = "Latin word with q, a letter that the futhorc has no sign for."
+
+# Links in an etymology that could mean more than one entry with the same spelling. A link is left out
+# when the etymology does not settle it.
+
+[[link_resolution]]
+entry_id = "ang/ablysian-1"
+kind = "etymology"
+term = "blysċan"
+action = "resolve"
+target_id = "ang/blyscan-1"
+source_work = "enwiktionary-ang"
+locator = "ablysian (2026-10-30 extract)"
+reason = "The etymology names the verb and glosses it \"to redden\", as Wiktionary's entry does. Wiktionary has only one entry for this word; the other one is from Clark Hall."
+
+[[link_resolution]]
+entry_id = "ang/aer-5"
+kind = "etymology"
+term = "ǣr"
+action = "omit"
+source_work = "enwiktionary-ang"
+locator = "ær- (2026-10-30 extract)"
+reason = "The etymology glosses ǣr as \"ere, before\", which fits the adverb, the conjunction and the preposition alike."
+
+[[link_resolution]]
+entry_id = "ang/agen-2"
+kind = "etymology"
+term = "onġēan"
+action = "resolve"
+target_id = "ang/ongean-1"
+source_work = "enwiktionary-ang"
+locator = "agen (2026-10-30 extract)"
+reason = "The adverb aġēn is a variant of the adverb onġēan."
+
+[[link_resolution]]
+entry_id = "ang/agen-4"
+kind = "etymology"
+term = "onġēan"
+action = "resolve"
+target_id = "ang/ongean-1"
+source_work = "enwiktionary-ang"
+locator = "agen (2026-10-30 extract)"
+reason = "The etymology glosses onġēan as \"again, eft, back\", the senses of the adverb."
+
+[[link_resolution]]
+entry_id = "ang/agen-5"
+kind = "etymology"
+term = "onġēan"
+action = "resolve"
+target_id = "ang/ongean-2"
+source_work = "enwiktionary-ang"
+locator = "agen (2026-10-30 extract)"
+reason = "The preposition aġēn (\"against, towards\") is a variant of the preposition onġēan."
+
+[[link_resolution]]
+entry_id = "ang/aglac-1"
+kind = "etymology"
+term = "ācol"
+action = "resolve"
+target_id = "ang/acol-1"
+source_work = "enwiktionary-ang"
+locator = "aglac (2026-10-30 extract)"
+reason = "The etymology glosses ācol as \"frightened, terrified\". Wiktionary has only one entry for this word; the other one is from Clark Hall."
+
+[[link_resolution]]
+entry_id = "ang/ang-1"
+kind = "etymology"
+term = "ange"
+action = "resolve"
+target_id = "ang/ange-1"
+source_work = "enwiktionary-ang"
+locator = "ang- (2026-10-30 extract)"
+reason = "The etymology names ange beside enge, for the meaning \"narrow, tight\"; that is the adjective."
+
+[[link_resolution]]
+entry_id = "ang/cippian-1"
+kind = "etymology"
+term = "ċipp"
+action = "resolve"
+target_id = "ang/cipp-1"
+source_work = "enwiktionary-ang"
+locator = "Reconstruction:Old English/cippian (2026-10-30 extract)"
+reason = "The etymology glosses ċipp as \"chip\"."
+
+[[link_resolution]]
+entry_id = "ang/costian-1"
+kind = "etymology"
+term = "cost"
+action = "resolve"
+target_id = "ang/cost-2"
+source_work = "enwiktionary-ang"
+locator = "costian (2026-10-30 extract)"
+reason = "The etymology glosses cost as \"option, possibility; manner, condition\", the noun."
+
+[[link_resolution]]
+entry_id = "ang/cuppe-1"
+kind = "etymology"
+term = "copp"
+action = "resolve"
+target_id = "ang/copp-1"
+source_work = "enwiktionary-ang"
+locator = "cuppe (2026-10-30 extract)"
+reason = "The etymology glosses copp as \"vessel; cup\"."
+
+[[link_resolution]]
+entry_id = "ang/dwaes-1"
+kind = "etymology"
+term = "dysiġ"
+action = "resolve"
+target_id = "ang/dysig-1"
+source_work = "enwiktionary-ang"
+locator = "dwæs (2026-10-30 extract)"
+reason = "The etymology glosses dysiġ as \"foolish, stupid, dizzy\", the adjective."
+
+[[link_resolution]]
+entry_id = "ang/dwaes-2"
+kind = "etymology"
+term = "dysiġ"
+action = "resolve"
+target_id = "ang/dysig-1"
+source_work = "enwiktionary-ang"
+locator = "dwæs (2026-10-30 extract)"
+reason = "The etymology glosses dysiġ as \"foolish, stupid, dizzy\", the adjective."
+
+[[link_resolution]]
+entry_id = "ang/fleard-1"
+kind = "etymology"
+term = "flāh"
+action = "resolve"
+target_id = "ang/flah-1"
+source_work = "enwiktionary-ang"
+locator = "fleard (2026-10-30 extract)"
+reason = "The etymology glosses flāh as \"insidious, artful, deceitful, fraudulent\", the adjective."
+
+[[link_resolution]]
+entry_id = "ang/forcippian-1"
+kind = "etymology"
+term = "ċipp"
+action = "resolve"
+target_id = "ang/cipp-1"
+source_work = "enwiktionary-ang"
+locator = "forcippian (2026-10-30 extract)"
+reason = "The etymology glosses ċipp as \"chip\"."
+
+[[link_resolution]]
+entry_id = "ang/fruma-1"
+kind = "etymology"
+term = "for"
+action = "resolve"
+target_id = "ang/for-3"
+source_work = "enwiktionary-ang"
+locator = "fruma (2026-10-30 extract)"
+reason = "The link goes to the preposition. Wiktionary has only one entry for this word; the other one is from Clark Hall."
+
+[[link_resolution]]
+entry_id = "ang/full-4"
+kind = "etymology"
+term = "full"
+action = "resolve"
+target_id = "ang/full-2"
+source_work = "enwiktionary-ang"
+locator = "full- (2026-10-30 extract)"
+reason = "The etymology glosses full as \"full, complete\", the adjective."
+
+[[link_resolution]]
+entry_id = "ang/fysan-1"
+kind = "etymology"
+term = "fūs"
+action = "omit"
+source_work = "enwiktionary-ang"
+locator = "fysan (2026-10-30 extract)"
+reason = "The etymology gives no gloss, and Wiktionary traces the adjective and the noun to the same word."
+
+[[link_resolution]]
+entry_id = "ang/gaelan-1"
+kind = "etymology"
+term = "*gāl"
+action = "resolve"
+target_id = "ang/gal-2"
+source_work = "enwiktionary-ang"
+locator = "gælan (2026-10-30 extract)"
+reason = "The etymology means the assumed word *gāl \"obstacle, boundary\"; Wiktionary's reconstruction page has the sense \"obstacle\"."
+
+[[link_resolution]]
+entry_id = "ang/geaflas-1"
+kind = "etymology"
+term = "ġeagl"
+action = "resolve"
+target_id = "ang/geagl-2"
+source_work = "enwiktionary-ang"
+locator = "geaflas (2026-10-30 extract)"
+reason = "The etymology glosses ġeagl as \"jaw, jowl\"."
+
+[[link_resolution]]
+entry_id = "ang/gelome-1"
+kind = "etymology"
+term = "lama"
+action = "resolve"
+target_id = "ang/lama-1"
+source_work = "enwiktionary-ang"
+locator = "gelome (2026-10-30 extract)"
+reason = "The etymology glosses lama as \"lame\". Wiktionary has only one entry for this word; the other one is from Clark Hall."
+
+[[link_resolution]]
+entry_id = "ang/genge-2"
+kind = "etymology"
+term = "genġe"
+action = "omit"
+source_work = "enwiktionary-ang"
+locator = "genge (2026-10-30 extract)"
+reason = "The etymology glosses genġe as \"gang, flock, company\", a sense that neither entry has."
+
+[[link_resolution]]
+entry_id = "ang/gydda-2"
+kind = "descendant"
+term = "gydda"
+action = "omit"
+source_work = "enwiktionary-ang"
+locator = "Reconstruction:Old English/gydda (2026-10-30 extract)"
+reason = "Neither the bird nor the proverb is the word \"priest\" that this list of descendants belongs to."
+
+[[link_resolution]]
+entry_id = "ang/haeftan-1"
+kind = "etymology"
+term = "hæft"
+action = "omit"
+source_work = "enwiktionary-ang"
+locator = "hæftan (2026-10-30 extract)"
+reason = "The etymology gives no gloss, so the handle and the captive are both possible."
+
+[[link_resolution]]
+entry_id = "ang/heald-1"
+kind = "etymology"
+term = "heald"
+action = "resolve"
+target_id = "ang/heald-2"
+source_work = "enwiktionary-ang"
+locator = "-heald (2026-10-30 extract)"
+reason = "The etymology glosses heald as \"bent, inclined toward\", the adjective."
+
+[[link_resolution]]
+entry_id = "ang/hold-1"
+kind = "etymology"
+term = "heald"
+action = "resolve"
+target_id = "ang/heald-2"
+source_work = "enwiktionary-ang"
+locator = "hold (2026-10-30 extract)"
+reason = "The etymology speaks of a root meaning \"lean, incline\"; that is the adjective \"bent, inclined\"."
+
+[[link_resolution]]
+entry_id = "ang/hund-4"
+kind = "etymology"
+term = "hund"
+action = "resolve"
+target_id = "ang/hund-2"
+source_work = "enwiktionary-ang"
+locator = "hund- (2026-10-30 extract)"
+reason = "The etymology glosses hund as \"hundred\"."
+
+[[link_resolution]]
+entry_id = "ang/ieg-1"
+kind = "etymology"
+term = "ēa"
+action = "resolve"
+target_id = "ang/ea-2"
+source_work = "enwiktionary-ang"
+locator = "ieg (2026-10-30 extract)"
+reason = "The etymology derives ēa from *ahwō \"river\"; that is the noun \"river\"."
+
+[[link_resolution]]
+entry_id = "ang/lareow-1"
+kind = "etymology"
+term = "þēow"
+action = "resolve"
+target_id = "ang/theow-2"
+source_work = "enwiktionary-ang"
+locator = "lareow (2026-10-30 extract)"
+reason = "The etymology glosses þēow as \"servant; minister\", the noun."
+
+[[link_resolution]]
+entry_id = "ang/liefan-1"
+kind = "etymology"
+term = "lēaf"
+action = "resolve"
+target_id = "ang/leaf-2"
+source_work = "enwiktionary-ang"
+locator = "liefan (2026-10-30 extract)"
+reason = "The etymology glosses lēaf as \"permission, leave\"."
+
+[[link_resolution]]
+entry_id = "ang/liefan-2"
+kind = "etymology"
+term = "lēof"
+action = "resolve"
+target_id = "ang/leof-1"
+source_work = "enwiktionary-ang"
+locator = "liefan (2026-10-30 extract)"
+reason = "The etymology glosses lēof as \"lief, dear\", the adjective."
+
+[[link_resolution]]
+entry_id = "ang/lysu-1"
+kind = "etymology"
+term = "lyswen"
+action = "resolve"
+target_id = "ang/lyswen-1"
+source_work = "enwiktionary-ang"
+locator = "lysu (2026-10-30 extract)"
+reason = "The etymology glosses lyswen as \"corrupt, purulent\", the adjective."
+
+[[link_resolution]]
+entry_id = "ang/lysu-1"
+kind = "etymology"
+term = "lēas"
+action = "resolve"
+target_id = "ang/leas-2"
+source_work = "enwiktionary-ang"
+locator = "lysu (2026-10-30 extract)"
+reason = "The etymology glosses lēas as \"false, lax\", the adjective."
+
+[[link_resolution]]
+entry_id = "ang/lysu-2"
+kind = "etymology"
+term = "lyswen"
+action = "resolve"
+target_id = "ang/lyswen-1"
+source_work = "enwiktionary-ang"
+locator = "lysu (2026-10-30 extract)"
+reason = "The etymology glosses lyswen as \"corrupt, purulent\", the adjective."
+
+[[link_resolution]]
+entry_id = "ang/lysu-2"
+kind = "etymology"
+term = "lēas"
+action = "resolve"
+target_id = "ang/leas-2"
+source_work = "enwiktionary-ang"
+locator = "lysu (2026-10-30 extract)"
+reason = "The etymology glosses lēas as \"false, lax\", the adjective."
+
+[[link_resolution]]
+entry_id = "ang/ne-5"
+kind = "etymology"
+term = "ne"
+action = "resolve"
+target_id = "ang/ne-3"
+source_work = "enwiktionary-ang"
+locator = "ne- (2026-10-30 extract)"
+reason = "The etymology glosses ne as \"not\", the adverb."
+
+[[link_resolution]]
+entry_id = "ang/notu-1"
+kind = "etymology"
+term = "nytt"
+action = "resolve"
+target_id = "ang/nytt-2"
+source_work = "enwiktionary-ang"
+locator = "notu (2026-10-30 extract)"
+reason = "The etymology glosses nytt as \"use\", the noun."
+
+[[link_resolution]]
+entry_id = "ang/regn-2"
+kind = "etymology"
+term = "reġnian"
+action = "resolve"
+target_id = "ang/regnian-1"
+source_work = "enwiktionary-ang"
+locator = "regn- (2026-10-30 extract)"
+reason = "The etymology glosses the verb as \"to prepare, arrange, order\"."
+
+[[link_resolution]]
+entry_id = "ang/sam-3"
+kind = "etymology"
+term = "same"
+action = "resolve"
+target_id = "ang/same-1"
+source_work = "enwiktionary-ang"
+locator = "sam- (2026-10-30 extract)"
+reason = "Wiktionary has only one entry for this word; the other one is from Clark Hall."
+
+[[link_resolution]]
+entry_id = "ang/stefna-1"
+kind = "etymology"
+term = "stemn"
+action = "resolve"
+target_id = "ang/stemn-1"
+source_work = "enwiktionary-ang"
+locator = "stefna (2026-10-30 extract)"
+reason = "stefna \"prow, stern\" is a variant of stemn \"stem\"; the other stemn is a form of stefn \"voice\"."
+
+[[link_resolution]]
+entry_id = "ang/sum-1"
+kind = "etymology"
+term = "same"
+action = "resolve"
+target_id = "ang/same-1"
+source_work = "enwiktionary-ang"
+locator = "-sum (2026-10-30 extract)"
+reason = "Wiktionary has only one entry for this word; the other one is from Clark Hall."
+
+[[link_resolution]]
+entry_id = "ang/teag-1"
+kind = "etymology"
+term = "tēon"
+action = "resolve"
+target_id = "ang/teon-2"
+source_work = "enwiktionary-ang"
+locator = "teag (2026-10-30 extract)"
+reason = "The etymology glosses tēon as \"to pull, train\"."
+
+[[link_resolution]]
+entry_id = "ang/thurh-2"
+kind = "etymology"
+term = "þurh"
+action = "resolve"
+target_id = "ang/thurh-1"
+source_work = "enwiktionary-ang"
+locator = "þurh- (2026-10-30 extract)"
+reason = "Wiktionary has only one entry for this word; the other one is from Clark Hall."
+
+[[link_resolution]]
+entry_id = "ang/umbor-1"
+kind = "etymology"
+term = "byre"
+action = "resolve"
+target_id = "ang/byre-1"
+source_work = "enwiktionary-ang"
+locator = "umbor (2026-10-30 extract)"
+reason = "The etymology glosses byre as \"son, child, descendant\"."
+
+[[link_resolution]]
+entry_id = "ang/under-2"
+kind = "etymology"
+term = "under"
+action = "resolve"
+target_id = "ang/under-1"
+source_work = "enwiktionary-ang"
+locator = "under- (2026-10-30 extract)"
+reason = "Wiktionary has only one entry for this word; the other one is from Clark Hall."
+
+[[link_resolution]]
+entry_id = "ang/under-3"
+kind = "etymology"
+term = "under"
+action = "resolve"
+target_id = "ang/under-1"
+source_work = "enwiktionary-ang"
+locator = "under- (2026-10-30 extract)"
+reason = "Wiktionary has only one entry for this word; the other one is from Clark Hall."
+
+[[link_resolution]]
+entry_id = "ang/utlaga-1"
+kind = "etymology"
+term = "lagu"
+action = "resolve"
+target_id = "ang/lagu-2"
+source_work = "enwiktionary-ang"
+locator = "utlaga (2026-10-30 extract)"
+reason = "The etymology glosses lagu as \"law\"."
+
+[[link_resolution]]
+entry_id = "ang/waefer-1"
+kind = "etymology"
+term = "wafian"
+action = "resolve"
+target_id = "ang/wafian-2"
+source_work = "enwiktionary-ang"
+locator = "wæfer- (2026-10-30 extract)"
+reason = "The etymology glosses wafian as \"to be agitated, astonished, amazed\"."
+
+[[link_resolution]]
+entry_id = "ang/wis-1"
+kind = "etymology"
+term = "wīse"
+action = "resolve"
+target_id = "ang/wise-2"
+source_work = "enwiktionary-ang"
+locator = "-wis (2026-10-30 extract)"
+reason = "The etymology glosses wīse as \"wise, manner, direction\", the noun \"way, manner\"."
+
+[[link_resolution]]
+entry_id = "ang/wist-1"
+kind = "etymology"
+term = "wist"
+action = "resolve"
+target_id = "ang/wist-2"
+source_work = "enwiktionary-ang"
+locator = "-wist (2026-10-30 extract)"
+reason = "The etymology glosses wist as \"being\"."
+
+[[link_resolution]]
+entry_id = "ang/wist-1"
+kind = "etymology"
+term = "wesan"
+action = "resolve"
+target_id = "ang/wesan-1"
+source_work = "enwiktionary-ang"
+locator = "-wist (2026-10-30 extract)"
+reason = "The etymology glosses wesan as \"to be\"."
+
+[[link_resolution]]
+entry_id = "ang/with-1"
+kind = "etymology"
+term = "wiþer"
+action = "resolve"
+target_id = "ang/wither-1"
+source_work = "enwiktionary-ang"
+locator = "wiþ (2026-10-30 extract)"
+reason = "The etymology speaks of a preposition. Wiktionary has only one entry for this word; the other one is from Clark Hall."
+
+[[link_resolution]]
+entry_id = "ang/with-2"
+kind = "etymology"
+term = "wiþer"
+action = "resolve"
+target_id = "ang/wither-1"
+source_work = "enwiktionary-ang"
+locator = "wiþ (2026-10-30 extract)"
+reason = "The etymology speaks of a preposition. Wiktionary has only one entry for this word; the other one is from Clark Hall."
+
+[[link_resolution]]
+entry_id = "ang/with-3"
+kind = "etymology"
+term = "wiþ"
+action = "resolve"
+target_id = "ang/with-2"
+source_work = "enwiktionary-ang"
+locator = "wiþ- (2026-10-30 extract)"
+reason = "The etymology glosses wiþ as \"against\", the preposition."
+
+[[link_resolution]]
+entry_id = "ang/wither-2"
+kind = "etymology"
+term = "wiþer"
+action = "resolve"
+target_id = "ang/wither-1"
+source_work = "enwiktionary-ang"
+locator = "wiþer- (2026-10-30 extract)"
+reason = "Wiktionary has only one entry for this word; the other one is from Clark Hall."
+
+[[link_resolution]]
+entry_id = "ang/wregan-1"
+kind = "etymology"
+term = "wrōht"
+action = "resolve"
+target_id = "ang/wroht-1"
+source_work = "enwiktionary-ang"
+locator = "wregan (2026-10-30 extract)"
+reason = "The etymology glosses wrōht as \"blame, accusation\"."
+
+[[link_resolution]]
+entry_id = "ang/wyrgan-1"
+kind = "etymology"
+term = "wearg"
+action = "resolve"
+target_id = "ang/wearg-1"
+source_work = "enwiktionary-ang"
+locator = "wyrgan (2026-10-30 extract)"
+reason = "The etymology means the noun \"outlaw\". Wiktionary has only one entry for this word; the other one is from Clark Hall."
