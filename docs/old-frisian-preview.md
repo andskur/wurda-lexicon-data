@@ -15,7 +15,7 @@ The two word lists in `data/ofs/` are part of this repository. [ATTRIBUTION.md](
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `old-frisian` branch of `andskur/wurda-lexicon` (commit `ecdbe55d517e792b970c118b365329727e697589` or later on that branch), then run:
+Build `wurda-lexicon-build` from the `old-frisian` branch of `andskur/wurda-lexicon` (commit `03c5dc86816948a34749a12a6afcaa599be47ebf` or later on that branch), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
@@ -33,10 +33,10 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
 
 Running the command twice with the same inputs produces byte-identical `.wpk` output:
 
-- Size: `917,771` bytes
-- SHA-256: `a7f2d5d9e1642c66a1eed5609a7956429a0dda07bfd133efeaabd48e2ee3e15b`
-- Counts: `9,033` entries, `10,533` senses, `2,981` stored forms, `202` entries with a table
-- Word lists: `6,337` entries from Richthofen and `349` rows joined to a Wiktionary entry; `2,078` entries from the family trees and `1,468` rows joined to another entry
+- Size: `919,190` bytes
+- SHA-256: `2e4516d1c29d70e9fa4b01d493985dc4aa987a835fd530a4490cc27525ced0da`
+- Counts: `9,033` entries, `10,536` senses, `2,981` stored forms, `202` entries with a table
+- Word lists: `6,337` entries from Richthofen and `349` rows joined to a Wiktionary entry; `2,078` entries from the family trees and `1,471` rows joined to another entry
 - `97` forms differ between the Wurda tables and Wiktionary, mostly past participles with `e-` and vowel length in a few words. Wiktionary's forms are the ones stored.
 
 ## Release build
@@ -45,7 +45,7 @@ With `--mode release` the same command stops on every blocking error. There are 
 
 ```sh
   --download-base-url https://github.com/andskur/wurda-lexicon-data/releases/download/ofs-2026.12.26-1 \
-  --write-id-map
+  --write-id-map ids/ofs.tsv
 ```
 
 ## What to keep in mind

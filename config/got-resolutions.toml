@@ -1,0 +1,32 @@
+# Source-cited resolution rules for the Gothic (got) pack.
+# Every rule cites a work from sources/works.yaml, a locator, and a reason.
+
+[[drop_form]]
+entry_id = "got/swairban-1"
+form = "biswaurft"
+source_work = "enwiktionary-got"
+locator = "Reconstruction:Gothic/𐍃𐍅𐌰𐌹𐍂𐌱𐌰𐌽 (2026-10-30 extract)"
+reason = "The second person singular past of swairban has the prefix bi-, and no other cell of the table has it. The form stands in the table of biswairban."
+
+# The Proto-Germanic pack does not list these Gothic words among the descendants of either homograph,
+# but the pages on Wiktionary do.
+
+[[link_resolution]]
+entry_id = "got/hafjan-1"
+kind = "etymology"
+term = "*habjaną"
+action = "resolve"
+target_id = "gem-pro/habjana-2"
+source_work = "enwiktionary"
+locator = "Reconstruction:Proto-Germanic/habjaną, etymology 2 (2026-10-01 dump)"
+reason = "hafjan 'to lift' is listed as a descendant of *habjaną 'to lift, heave', and haban as one of *habjaną 'to have'."
+
+[[link_resolution]]
+entry_id = "got/laiwa-1"
+kind = "etymology"
+term = "*lewô"
+action = "resolve"
+target_id = "gem-pro/lewo-2"
+source_work = "enwiktionary"
+locator = "Reconstruction:Proto-Germanic/lewô, etymology 2 (2026-10-01 dump)"
+reason = "laiwa 'lion' is listed as a descendant of *lewô 'lion', not of *lewô 'scythe'."

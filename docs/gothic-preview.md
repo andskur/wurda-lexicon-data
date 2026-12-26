@@ -18,7 +18,7 @@ Do not upload these raw source files to a release.
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `gothic` branch of `andskur/wurda-lexicon` (commit `fea32b27a53a1b602299f640edbff7d36ee2b325` or later on `gothic`), then run:
+Build `wurda-lexicon-build` from the `gothic` branch of `andskur/wurda-lexicon` (commit `0cc292dcebcaf1a39b2ac58eacfb82434e500052` or later on `gothic`), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
@@ -37,16 +37,16 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
 
 Running the command twice with the same inputs produces byte-identical `.wpk` output:
 
-- Size: `1,927,714` bytes
-- SHA-256: `ef1439e3f1a530b38aea7dd36589b1c35bbb47486393774578eb900139ace49d`
+- Size: `1,928,738` bytes
+- SHA-256: `9aefccb653cfda3f7719ebdd79d87252d35083e5ee9caef8c3999ae8da2664b2`
 - Counts: `3,675` entries, `4,240` senses, `97,675` form rows
 
 ### Release pack
 
 Leave out `--text`, and use `--mode release` and `--download-base-url https://github.com/andskur/wurda-lexicon-data/releases/download/got-2026.12.26-1`. This builds a pack in which no table form is attested and all words stay attested:
 
-- Size: `1,875,037` bytes
-- SHA-256: `a3e4ed1aeff59f1fc8d9461a861713cbf9c5eb5a8471e2543c7a619d014c62ef`
+- Size: `1,875,885` bytes
+- SHA-256: `06d4dcd86b44a581174fe0bc7e97f6a374a1e647609b771298f9ec6d7e0b413b`
 - `0` blocking errors
 
 ## Forms and the Gothic Bible
@@ -60,7 +60,7 @@ A table form is attested when its spelling occurs in the text, and the pack stor
 
 - `text_not_cleared` stops a release build with `--text`: the header of the TEI file allows use for non-commercial purposes only. Project Wulfila has to agree first. Then set `cleared_for_release = true` in `config/got.toml`.
 - `101` source records are not mapped, all listed in the review: `37` contractions (such as words with an attached `-uh`), `35` phrases, `27` letters of the alphabet and `2` pages without a headword. They need a word class in the pack format or stay out.
-- `143` table cells differ between Wiktionary and the Morphology engine. The Wiktionary form is the one that is shown.
+- `142` table cells differ between Wiktionary and the Morphology engine. The Wiktionary form is the one that is shown.
 
 ## Licences and restrictions
 

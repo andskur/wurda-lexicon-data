@@ -417,6 +417,7 @@ ofs/baria-1	baria	verb	richthofen-1840:baria		active	2026-12-26
 ofs/bark-1	bark	noun	ofs:bark		active	2026-12-26
 ofs/barm-1	barm	x	richthofen-1840:barm		active	2026-12-26
 ofs/barm-2	barm	noun	ofs:barm		active	2026-12-26
+ofs/barm-3	barm	noun	ofs:barm	2	active	2026-12-26
 ofs/barn-1	barn	noun	ofs:barn		active	2026-12-26
 ofs/barna-1	barna	verb	richthofen-1840:barna		active	2026-12-26
 ofs/bars-1	bars	noun	ofs:bars		active	2026-12-26
@@ -1064,6 +1065,7 @@ ofs/broderlikheit-1	broderlikheit	noun	richthofen-1840:broderlikheit		active	202
 ofs/broerschip-1	broerschip	noun	richthofen-1840:broerschip		active	2026-12-26
 ofs/broia-1	brōia	verb	ofs:brōia		active	2026-12-26
 ofs/brok-1	brok	noun	richthofen-1840:brok		active	2026-12-26
+ofs/brok-2	brōk	noun	ofs:brōk		active	2026-12-26
 ofs/brokgerdel-1	brokgerdel	noun	richthofen-1840:brokgerdel		active	2026-12-26
 ofs/brolop-1	brōlop	noun	ofs:brōlop		active	2026-12-26
 ofs/brom-1	brōm	noun	Reconstruction:Old Frisian/brom		active	2026-12-26
@@ -3100,7 +3102,6 @@ ofs/hetinge-1	hetinge	noun	richthofen-1840:hetinge		active	2026-12-26
 ofs/hetselia-1	hetselia	verb	ofs:hetselia		active	2026-12-26
 ofs/heva-1	heva	verb	richthofen-1840:heva		active	2026-12-26
 ofs/heva-2	heva	x	richthofen-1840:heva		active	2026-12-26
-ofs/heva-3	heva	verb	ofs:heva		active	2026-12-26
 ofs/hexil-1	hexil	noun	richthofen-1840:hexil		active	2026-12-26
 ofs/hexna-1	hexna	verb	richthofen-1840:hexna		active	2026-12-26
 ofs/hi-1	hī	pron	hi		active	2026-12-26
@@ -8784,7 +8785,6 @@ ofs/wiaka-1	wiaka	verb	richthofen-1840:wiaka		active	2026-12-26
 ofs/wich-1	wich	noun	richthofen-1840:wich		active	2026-12-26
 ofs/wichelie-1	wīchelīe	noun	ofs:wīchelīe		active	2026-12-26
 ofs/wicht-1	wicht	noun	richthofen-1840:wicht		active	2026-12-26
-ofs/wicht-2	wicht	noun	ofs:wicht		active	2026-12-26
 ofs/wichtich-1	wichtich	adj	richthofen-1840:wichtich		active	2026-12-26
 ofs/wid-1	wid	adj	richthofen-1840:wid		active	2026-12-26
 ofs/wide-1	wide	noun	richthofen-1840:wide		active	2026-12-26

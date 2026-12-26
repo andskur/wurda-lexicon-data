@@ -22,6 +22,9 @@ plus_etymology_templates = true
 # The headword line has the length marks that page titles leave out.
 headword = "canonical"
 wiktionary_spellings = true
+# A link to a Proto-Germanic word with homographs goes to the one that lists the Old Frisian word
+# among its descendants, or else to the one with the meaning of the link.
+link_homographs = true
 
 [language.ofs.slug_replacements]
 "þ" = "th"

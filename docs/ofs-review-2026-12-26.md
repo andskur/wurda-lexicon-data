@@ -6,9 +6,9 @@ This file records the release-mode build of the Old Frisian (`ofs`) lexicon pack
 
 - **Command:** the command in [old-frisian-preview.md](old-frisian-preview.md) with `--mode release`
 - **Minimum SDK:** `0.11.0`. This is an assumption: Gothic takes `0.9.0` and Old English `0.10.0`. Set the real version before signing.
-- **Pack size:** `917,771` bytes, limit `5,000,000`
-- **Pack SHA-256 (two builds, identical):** `a7f2d5d9e1642c66a1eed5609a7956429a0dda07bfd133efeaabd48e2ee3e15b`
-- **Counts:** `9,033` entries, `10,533` senses, `2,981` form rows, `0` blocking errors
+- **Pack size:** `919,190` bytes, limit `5,000,000`
+- **Pack SHA-256 (two builds, identical):** `2e4516d1c29d70e9fa4b01d493985dc4aa987a835fd530a4490cc27525ced0da`
+- **Counts:** `9,033` entries, `10,536` senses, `2,981` form rows, `0` blocking errors
 - **Stable IDs:** `ids/ofs.tsv` holds `9,034` IDs: one for every entry, and `ofs/entry-1`, which leads to `ofs/kombu-1`.
 
 `config/ofs.toml` has `fail_on_unexplained_form_differences = false`, so the 97 differences below are reported and do not stop the build. They are all listed or counted here.
@@ -16,9 +16,15 @@ This file records the release-mode build of the Old Frisian (`ofs`) lexicon pack
 ## Where the words come from
 
 - Richthofen (1840): `6,337` entries of their own, and `349` articles that join a Wiktionary entry.
-- The family trees of Wiktionary's Proto-Germanic and Proto-West Germanic pages: `2,078` entries of their own, and `1,468` words that join another entry.
+- The family trees of Wiktionary's Proto-Germanic and Proto-West Germanic pages: `2,078` entries of their own, and `1,471` words that join another entry.
 - The other entries come from Wiktionary's Old Frisian pages.
 - The page `ᚳᚩᛒᚢ` is a word in runes. It is a rune spelling of `kombu` "comb" and not an entry of its own.
+
+## Look-alike ancestors
+
+Some ancestor pages hold two words of the same spelling. The word list is checked against the page for each of them, so that an Old Frisian word has the meaning of the word that lists it. This changed `heva` "to lift", `wicht` "weight", `siā` "retainer, warrior" and the ancestor of `fāch` "hostile", split `barm` "lap; bosom" from `barm`, `berm` "border, edge; bank", and added `brōk` "brook, stream; marsh" and `ēwe`, `ē`, `ā` "law".
+
+With `link_homographs = true`, `52` links go to the Proto-Germanic homograph that lists the Old Frisian word or has the meaning of the link. All of them were read one by one against the meanings of both words.
 
 ## Table cells where Wiktionary and the Morphology engine differ (`97` in `54` entries)
 

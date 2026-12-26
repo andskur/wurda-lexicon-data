@@ -6,14 +6,14 @@ This file records the release-mode build of the Gothic (`got`) lexicon pack and 
 
 - **Command:** the command in [gothic-preview.md](gothic-preview.md) with `--mode release`, `--data-version 2026.12.26-1`, `--build-date 2026-12-26` and without `--text`
 - **Minimum SDK:** `0.9.0`
-- **Pack size:** `1,875,037` bytes, limit `5,000,000`
-- **Pack SHA-256 (two builds, identical):** `a3e4ed1aeff59f1fc8d9461a861713cbf9c5eb5a8471e2543c7a619d014c62ef`
+- **Pack size:** `1,875,885` bytes, limit `5,000,000`
+- **Pack SHA-256 (two builds, identical):** `06d4dcd86b44a581174fe0bc7e97f6a374a1e647609b771298f9ec6d7e0b413b`
 - **Counts:** `3,675` entries, `4,240` senses, `97,675` form rows, `0` blocking errors
 - **Stable IDs:** `ids/got.tsv` holds all `3,675` IDs. A second build adds none.
 
-The pack with Bible verses (`--text`) is `1,927,714` bytes, SHA-256 `ef1439e3f1a530b38aea7dd36589b1c35bbb47486393774578eb900139ace49d`. It has the same words, forms and links, and only the verses in addition. Its release build stops with `text_not_cleared` until Project Wulfila has agreed.
+The pack with Bible verses (`--text`) is `1,928,738` bytes, SHA-256 `9aefccb653cfda3f7719ebdd79d87252d35083e5ee9caef8c3999ae8da2664b2`. It has the same words, forms and links, and only the verses in addition. Its release build stops with `text_not_cleared` until Project Wulfila has agreed.
 
-## Table cells where Wiktionary and the Morphology engine differ (`143`)
+## Table cells where Wiktionary and the Morphology engine differ (`142`)
 
 The pack stores the form of Wiktionary in all of them.
 
@@ -84,7 +84,6 @@ The pack stores the form of Wiktionary in all of them.
 | `got/sigqan-1` | `verb.st.3` | sāht | sagqt |
 | `got/steigan-1` | `verb.st.1` | staigt | staiht |
 | `got/stigqan-1` | `verb.st.3` | stānht | stagqt |
-| `got/swairban-1` | `verb.st.3` | biswaurft | swarft |
 | `got/thairhgaggan-1` | `verb.st.7` | þairhiddjēs | þairhiddjat |
 | `got/thairhwakan-1` | `verb.st.6` | þairhwōkt | þairhwōht |
 | `got/thriskan-1` | `verb.st.3` | þraskt | þrasht |
@@ -211,3 +210,14 @@ Contractions, phrases and single letters have no word class in the pack format.
 | unmapped pos: phrase | `35` | 𐌰𐌱𐌿, 𐌰𐍆𐌰𐍂𐌿𐌷, 𐌰𐌻𐌻𐌿𐌷, 𐌸𐌰𐌽𐌴𐌹, 𐍈𐌰𐌽𐌿𐌷, 𐌰𐌹𐌽𐌶𐌿, 𐌹𐌽𐌿𐌷𐍃𐌰𐌽𐌳𐌹𐌳𐌴𐌳𐌿𐌽, 𐌰𐌽𐌸𐌰𐍂𐌰𐌽𐌿, 𐌰𐌽𐌸𐌰𐍂𐌿𐌷, 𐌵𐌹𐌼𐌰𐌹𐌿, 𐍆𐍂𐌰𐌷𐌿𐌷, 𐍆𐍂𐌰𐌼𐌿𐌷, 𐌷𐌰𐌹𐌻𐌹𐌳𐌴𐌳𐌹𐌿, 𐌷𐌰𐌱𐌰𐌹𐌿, 𐌼𐌰𐌲𐌿𐍄𐍃𐌿, 𐍃𐌹𐌾𐌰𐌹𐌳𐌿, 𐍃𐌺𐌿𐌻𐌳𐌿, 𐍅𐌹𐌻𐌴𐌹𐌳𐌿, 𐍅𐌹𐌻𐌴𐌹𐌶𐌿, 𐍅𐌹𐍄𐌿𐌳𐌿, 𐌿𐌱𐌿𐌷𐍅𐍉𐍀𐌹𐌳𐌰, 𐍃𐌰𐌿, 𐌿𐌶𐌿, 𐍃𐌹𐌰𐌹𐌿, 𐍃𐍅𐌰𐌿, 𐌲𐌰𐌿𐌻𐌰𐌿𐌱𐌾𐌰𐍄𐍃, 𐌲𐌰𐌿𐌻𐌰𐌿𐌱𐌴𐌹𐍃, 𐌱𐌹𐌿𐌲𐌹𐍄𐌰𐌹, 𐌲𐌰𐌿𐍈𐌰𐍃𐌴𐍈𐌹, 𐌲𐌰𐌸𐌰𐌿𐌻𐌰𐌿𐌱𐌹𐌳𐌴𐌳𐌴𐌹𐌸, 𐌲𐌰𐌱𐌰𐌳𐌰𐌿𐌸𐌽𐌹𐌸, 𐌱𐌹𐌾𐌰𐌽𐌳𐌶𐌿𐌸𐌸𐌰𐌽, 𐌰𐌽𐌿𐌸𐌸𐌰𐌽𐌽𐌹𐌿𐌾𐌰𐌹𐌸, 𐌼𐌹𐌸𐌽𐌹𐌵𐌰𐌼, 𐌳𐌹𐌶𐌿𐌷𐌸𐌰𐌽𐍃𐌰𐍄 |
 | unmapped pos: character | `27` | 𐍈, 𐌰, 𐌱, 𐌲, 𐌳, 𐌴, 𐌵, 𐌶, 𐌷, 𐌸, 𐌹, 𐌺, 𐌻, 𐌾, 𐌽, 𐌼, 𐌿, 𐍀, 𐍁, 𐍂, 𐍃, 𐍄, 𐍅, 𐍆, 𐍇, 𐍉, 𐍊 |
 | empty lemma | `2` | ƕ, Ƕ |
+
+## Corrections with a source
+
+The rules are in [config/got-resolutions.toml](../config/got-resolutions.toml).
+
+- `got/swairban-1`: the Wiktionary table has `biswaurft` for the second person singular past, a form of `biswairban`. It is left out, and the Morphology engine gives `swarft`. The table of `biswairban` has the same form, and there it stays as Wiktionary has it.
+- `got/hafjan-1` and `got/laiwa-1` lead to `gem-pro/habjana-2` ("to lift, heave") and `gem-pro/lewo-2` ("lion").
+
+## Links to words with homographs
+
+`37` more links to a Proto-Germanic word with homographs are decided by the build (`link_homographs` in `config/got.toml`): the homograph that lists the Gothic word among its descendants, or else the one with the meaning that the link gives. Ten words keep an open link, because the pack and the link do not decide: `a-2`, `an-1`, `bibaurgeins-1`, `eis-1`, `hriggs-1`, `hwelauths-1`, `jan-1`, `lukan-1`, `o-1` and `samalauths-1`.

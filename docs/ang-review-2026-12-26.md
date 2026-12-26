@@ -6,8 +6,8 @@ This file records the release-mode build of the Old English (`ang`) lexicon pack
 
 - **Command:** the command in [old-english-preview.md](old-english-preview.md) with `--mode release`
 - **Minimum SDK:** `0.10.0`
-- **Pack size:** `6,926,194` bytes, limit `7,000,000` for this language
-- **Pack SHA-256 (two builds, identical):** `11a2c693f8d637079d276211901fc943ace91ecd4c4dc2370a52f5b9b3a43a2e`
+- **Pack size:** `6,926,322` bytes, limit `7,000,000` for this language
+- **Pack SHA-256 (two builds, identical):** `50b680b184fd3a036132d88786e03d84625d46b30540dc0c8c33fac408d6797d`
 - **Counts:** `34,512` entries, `52,244` senses, `314,987` form rows, `0` blocking errors
 - **Stable IDs:** `ids/ang.tsv` holds all `34,512` IDs. A second build adds none.
 
@@ -96,3 +96,7 @@ The pack stores the form of Wiktionary in all of them.
 - `157` table cells were skipped: a table of another part of speech on the page, or a broken cell.
 - `777` entries have a Wiktionary table that the engine cannot make itself. The stored table is used.
 - `408` articles of Clark Hall could not be read, and `954` of his cross references could not be tied to a word. `clark-hall-report.json` lists them.
+
+## Links to Proto-Germanic words with homographs
+
+`33` more links, in `32` words, are decided by the build (`link_homographs` in `config/ang.toml`): the homograph that lists the Old English word among its descendants, or else the one with the meaning that the link gives. All were read one by one against the meanings of the homographs. Examples: `ang/hebban-1` ("to lift, raise") leads to `gem-pro/habjana-2` ("to lift, heave"), `ang/loga-1` ("liar") to `gem-pro/lugo-1` ("liar") and `ang/wesan-2` ("to consume or feast") to `gem-pro/wesana-2` ("to consume, feast").
