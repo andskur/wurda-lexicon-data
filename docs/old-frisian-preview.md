@@ -15,7 +15,7 @@ The two word lists in `data/ofs/` are part of this repository. [ATTRIBUTION.md](
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `old-frisian` branch of `andskur/wurda-lexicon` (commit `03c5dc86816948a34749a12a6afcaa599be47ebf` or later on that branch), then run:
+Build `wurda-lexicon-build` from the `old-frisian` branch of `andskur/wurda-lexicon` (commit `cc71a46ba0df300f53339bca5ad8c6643886bbdc` or later on that branch), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
