@@ -26,6 +26,7 @@ plus_etymology_templates = true
 etymon_templates = true
 # Old English names the default spelling only; the futhorc has several signs for c, g and h.
 default_rune_keys_only = true
+resolutions_file = "config/ang-resolutions.toml"
 
 # Letters in entry ids: ċ and ġ lose their dot like all marks, the rest follow the usual spelling
 # of Old English names in English.

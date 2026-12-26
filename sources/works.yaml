@@ -15,6 +15,13 @@ works:
     publisher: Wikimedia Foundation / kaikki.org
     kind: dictionary
     url: https://en.wiktionary.org/wiki/Category:Old_Norse_language
+  enwiktionary-ang:
+    author: Wiktionary contributors
+    title: English Wiktionary Old English entries (2026-10-30 Wiktextract extract)
+    year: 2026
+    publisher: Wikimedia Foundation / kaikki.org
+    kind: dictionary
+    url: https://en.wiktionary.org/wiki/Category:Old_English_language
   zoega-1910:
     author: Geir T. Zoega
     title: A Concise Dictionary of Old Icelandic
