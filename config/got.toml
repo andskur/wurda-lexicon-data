@@ -82,6 +82,7 @@ cleared_for_release = false
 
 [release]
 min_sdk = "0.9.0"
-# Where a Wiktionary table and Morphology differ, the pack shows the Wiktionary form. All differences
-# are reviewed and listed in docs/got-review-2026-12-26.md, so they do not stop a release.
+# Where a Wiktionary table and Morphology differ, the pack shows the Wiktionary form. The
+# differences are listed in docs/got-review-2026-12-26.md. No person has checked them one by one, and
+# they do not stop a release, because the pack gives what its source has.
 fail_on_unexplained_form_differences = false
