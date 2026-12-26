@@ -1,0 +1,32 @@
+# Pinned extract and build configuration for Old Norse (non).
+# Local pinned copy stored outside git in ~/.wurda-sources/kaikki.org-dictionary-OldNorse-2026-10-30.jsonl.gz
+
+[source]
+name = "English Wiktionary via kaikki.org (wiktextract)"
+dump_date = "2026-10-01"
+extracted = "2026-10-30"
+wiktextract_commit = "19f9a30"
+extract = "kaikki.org-dictionary-OldNorse-2026-10-30.jsonl.gz"
+extract_sha256 = "ac9074feab199424c751c42ad6fa7725fff513d1e6deafa67fb8f91fd0b959ea"
+extract_content_sha256 = "3d661ea0667ef3954a2df3d0726196f41b9f9d1458b9d3fe4dbaafb29bb3246b"
+
+[language.non]
+pairings = ["non.younger-futhark.long-branch"]
+disambiguate_duplicate_keys = true
+skip_form_of = true
+dictionary_attested = true
+shared_rune_key_family = "younger-futhark"
+head_templates = ["non-noun", "non-proper noun", "non-prop"]
+resolutions_file = "config/non-resolutions.toml"
+
+[language.non.slug_replacements]
+"ð" = "d"
+"ø" = "oe"
+"œ" = "oe"
+"ǫ" = "o"
+
+[release]
+min_sdk = "0.8.0"
+# Remaining Wiktionary table differences are grouped and explained in
+# docs/non-review-2026-12-25.md (following the same convention as gem-pro).
+fail_on_unexplained_form_differences = false

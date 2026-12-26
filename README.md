@@ -47,13 +47,14 @@ All content in `wurda-lexicon-data` is licensed under the Creative Commons Attri
 - [ids/gem-pro.tsv](ids/gem-pro.tsv): Stable permanent entry ID map (`5,764` rows plus header).
 - [data/language-names.tsv](data/language-names.tsv): Language-code to English-name lookup table (`405` codes plus header and attribution comment) derived from the pinned `2026-10-01` Wiktextract extract.
 - [data/gem-pro/name-elements.yaml](data/gem-pro/name-elements.yaml): Curated Proto-Germanic name elements (`42` first elements, `25` second elements, `3` attested two-element names, `1` lemma alias, and both rule tables) derived from the pinned `2026-10-01` extract and accepted matches in `wurda-inscriptions` `2026.12.20-1`, validated against [schemas/name-elements.schema.json](schemas/name-elements.schema.json).
+- [data/gmq-ogt/](data/gmq-ogt/): Old Gutnish word list (`1,512` words) read from Pipping's edition of *Guta lag* and *Guta saga*, with its settings; described in [docs/old-gutnish.md](docs/old-gutnish.md) and checked in CI by [scripts/validate_word_lists.py](scripts/validate_word_lists.py).
 - [scripts/extract_language_names.py](scripts/extract_language_names.py): Deterministic Python 3 stdlib script that regenerates and `--check`s [data/language-names.tsv](data/language-names.tsv) from the pinned extract.
 - [scripts/generate_name_elements.py](scripts/generate_name_elements.py): Deterministic Python 3 stdlib script (plus the `zstd` CLI for `.jsonl.zst` inputs) that regenerates [data/gem-pro/name-elements.yaml](data/gem-pro/name-elements.yaml) and [docs/name-review-2026-12-21.md](docs/name-review-2026-12-21.md).
 - [scripts/validate_name_elements.py](scripts/validate_name_elements.py): Schema, ID-map, and licence-separation validator run in CI.
 - [curated/gem-pro/](curated/gem-pro/): Per-entry curated YAML files (`224` files covering `303` reviewed operations across irregular nouns, adjectives, verbs, and pronouns).
 - [sources/works.yaml](sources/works.yaml): Scholarly works catalog (`enwiktionary`, `pgd`) cited by curated entries.
 - [reviewers.yaml](reviewers.yaml): Authorized reviewer registry for `reviewed` and `verified` curated changes.
-- [docs/](docs/): Engineering decisions ([docs/decisions.md](docs/decisions.md)), release checklist ([docs/release-checklist.md](docs/release-checklist.md)), review package ([docs/review-2026.10.01-1.md](docs/review-2026.10.01-1.md)), and release notes ([docs/release-notes-v2026.10.01-1.md](docs/release-notes-v2026.10.01-1.md)).
+- [docs/](docs/): Engineering decisions ([docs/decisions.md](docs/decisions.md)), release checklist ([docs/release-checklist.md](docs/release-checklist.md)), review package ([docs/review-2026.10.01-1.md](docs/review-2026.10.01-1.md)), Old Norse preview build instructions ([docs/old-norse-preview.md](docs/old-norse-preview.md)), Old Norse review checklist ([docs/non-review-2026-12-24.md](docs/non-review-2026-12-24.md)), and release notes ([docs/release-notes-v2026.10.01-1.md](docs/release-notes-v2026.10.01-1.md)).
 
 ## Verification
 
