@@ -5,9 +5,9 @@ This file records the release-mode build of the Old English (`ang`) lexicon pack
 ## Release-mode build
 
 - **Command:** the command in [old-english-preview.md](old-english-preview.md) with `--mode release`
-- **Minimum SDK:** `0.10.0`
+- **Minimum SDK:** `0.11.0`
 - **Pack size:** `6,926,322` bytes, limit `7,000,000` for this language
-- **Pack SHA-256 (two builds, identical):** `50b680b184fd3a036132d88786e03d84625d46b30540dc0c8c33fac408d6797d`
+- **Pack SHA-256 (two builds, identical):** `c4eeeab568740994878d805dd70766b56306e7fc668e065b81a5d55aa7cf9979`
 - **Counts:** `34,512` entries, `52,244` senses, `314,987` form rows, `0` blocking errors
 - **Stable IDs:** `ids/ang.tsv` holds all `34,512` IDs. A second build adds none.
 
