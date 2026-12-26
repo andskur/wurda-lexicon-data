@@ -18,7 +18,7 @@ Do not upload these raw source files to a release.
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `old-english` branch of `andskur/wurda-lexicon` (commit `c0b12a9a30e5ae2071c834c9c750ace309098ba3` or later), then run:
+Build `wurda-lexicon-build` from the `old-english` branch of `andskur/wurda-lexicon` (commit `fd0821d198061e5067a1313fe7e8522760478aaf` or later), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
