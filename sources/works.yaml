@@ -15,6 +15,13 @@ works:
     publisher: Wikimedia Foundation / kaikki.org
     kind: dictionary
     url: https://en.wiktionary.org/wiki/Category:Old_Norse_language
+  enwiktionary-ang:
+    author: Wiktionary contributors
+    title: English Wiktionary Old English entries (2026-10-30 Wiktextract extract)
+    year: 2026
+    publisher: Wikimedia Foundation / kaikki.org
+    kind: dictionary
+    url: https://en.wiktionary.org/wiki/Category:Old_English_language
   enwiktionary-ofs:
     author: Wiktionary contributors
     title: English Wiktionary Old Frisian entries (2026-10-30 Wiktextract extract)
@@ -30,10 +37,10 @@ works:
     kind: dictionary
     url: https://archive.org/details/b22007787
   zoega-1910:
-    author: Geir T. Zoega
+    author: Geir T. Zoëga
     title: A Concise Dictionary of Old Icelandic
     year: 1910
-    publisher: Clarendon Press, Oxford (digitized by Germanic Lexicon Project and Northvegr)
+    publisher: Clarendon Press, Oxford (scans by Sean Crist, Germanic Lexicon Project; digital text via Northvegr, Tim Stridmann, and old-icelandic-zoega 1.2.5)
     kind: dictionary
     url: https://germanic-lexicon-project.org/texts/oi_zoega_about.html
   cleasby-vigfusson-1874:
@@ -43,6 +50,13 @@ works:
     publisher: Clarendon Press, Oxford
     kind: dictionary
     url: https://github.com/stscoundrel/cleasby-vigfusson-dictionary
+  clark-hall-1916:
+    author: J. R. Clark Hall
+    title: A Concise Anglo-Saxon Dictionary for the Use of Students (2nd edition, revised and enlarged)
+    year: 1916
+    publisher: Cambridge University Press and Macmillan (text from Project Gutenberg no. 31543)
+    kind: dictionary
+    url: https://www.gutenberg.org/ebooks/31543
   barnes-nion-1:
     author: Michael Barnes
     title: "A New Introduction to Old Norse: Part I: Grammar"
@@ -57,3 +71,24 @@ works:
     publisher: Wurda / GitHub
     kind: software
     url: https://github.com/andskur/ProtoGermanicDictionary/tree/6879580a97fd882f0593ff50e8986458472231ce
+  pipping-1905:
+    author: Hugo Pipping
+    title: Guta lag och Guta saga jämte ordbok
+    year: 1905
+    publisher: Samfund til udgivelse af gammel nordisk litteratur, Copenhagen (1905-1907)
+    kind: dictionary
+    url: https://archive.org/details/gutalagochgutas00pippgoog
+  noreen-1904:
+    author: Adolf Noreen
+    title: Altschwedische Grammatik mit Einschluss des Altgutnischen
+    year: 1904
+    publisher: Max Niemeyer, Halle
+    kind: grammar
+    url: https://archive.org/details/altschwedischegr00noreuoft
+  schlyter-1852:
+    author: Carl Johan Schlyter
+    title: "Codex iuris Gotlandici (Corpus iuris Sueo-Gotorum antiqui, VII), used to compare meanings, not bundled in a pack"
+    year: 1852
+    publisher: Berling, Lund
+    kind: dictionary
+    url: https://archive.org/details/corpusiurissueo11swedgoog

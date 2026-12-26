@@ -15,7 +15,7 @@ The two word lists in `data/ofs/` are part of this repository. [ATTRIBUTION.md](
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `old-frisian` branch of `andskur/wurda-lexicon` (commit `48fa1d5d375bbce9059ee2d6cfe416db13adb302` or later on that branch), then run:
+Build `wurda-lexicon-build` from the `old-frisian` branch of `andskur/wurda-lexicon` (commit `ecdbe55d517e792b970c118b365329727e697589` or later on that branch), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
@@ -23,8 +23,8 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
 ./target/release/wurda-lexicon-build \
   --data-repo /path/to/wurda-lexicon-data \
   --language ofs \
-  --data-version 2026.12.25-1 \
-  --build-date 2026-12-25 \
+  --data-version 2026.12.26-1 \
+  --build-date 2026-12-26 \
   --mode preview \
   --extract "$HOME/.wurda-sources/kaikki.org-dictionary-OldFrisian-2026-10-30.jsonl.gz" \
   --cross-pack "$HOME/.wurda-sources/pgmc-2026.10.01-3/wurda-lexicon-gem-pro-2026.10.01-3.wpk" \
@@ -33,11 +33,20 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
 
 Running the command twice with the same inputs produces byte-identical `.wpk` output:
 
-- Size: `917,753` bytes
-- SHA-256: `0431014ca38b8e38f12af930fbbec8987f1a2f1d18e5911952600f3d6bbdb5da`
-- Counts: `9,034` entries, `10,534` senses, `2,981` stored forms, `202` entries with a table
+- Size: `917,771` bytes
+- SHA-256: `a7f2d5d9e1642c66a1eed5609a7956429a0dda07bfd133efeaabd48e2ee3e15b`
+- Counts: `9,033` entries, `10,533` senses, `2,981` stored forms, `202` entries with a table
 - Word lists: `6,337` entries from Richthofen and `349` rows joined to a Wiktionary entry; `2,078` entries from the family trees and `1,468` rows joined to another entry
 - `97` forms differ between the Wurda tables and Wiktionary, mostly past participles with `e-` and vowel length in a few words. Wiktionary's forms are the ones stored.
+
+## Release build
+
+With `--mode release` the same command stops on every blocking error. There are none: [ofs-review-2026-12-26.md](ofs-review-2026-12-26.md) lists what the build reports. Add these options for the manifest and the permanent IDs:
+
+```sh
+  --download-base-url https://github.com/andskur/wurda-lexicon-data/releases/download/ofs-2026.12.26-1 \
+  --write-id-map
+```
 
 ## What to keep in mind
 
@@ -49,19 +58,20 @@ Running the command twice with the same inputs produces byte-identical `.wpk` ou
 ## Example output (release `wurda` on `old-frisian`)
 
 ```text
-$ wurda --pack wurda-lexicon-ofs-2026.12.25-1.wpk --pack wurda-lexicon-gem-pro-2026.10.01-3.wpk --lang ofs entry kening
+$ wurda --pack wurda-lexicon-ofs-2026.12.26-1.wpk --pack wurda-lexicon-gem-pro-2026.10.01-3.wpk --lang ofs entry kening
 kening (ofs/kening-1)  noun, masculine, a-stem  attested (English Wiktionary, Richthofen (1840))
 Runes: ᚳᛖᚾᛁᛝ (ceniŋ)  reconstructed
-Also spelled: kining, kinig, keneng, koning, kenig, keneg, konig
 1. king
 2. German: könig
+Also spelled: keneg, keneng, kenig, kinig, kining, konig, koning
 Etymology: From Proto-West Germanic *kuning, from Proto-Germanic *kuningaz.
 Links: gmw-pro: *kuning, gem-pro: *kuningaz (gem-pro/kuningaz-1)
 Descendants: frr: köning, frr: kining, frr: Köning, stq: Kening, fy: kening
+Sources: Wiktionary: kening (https://en.wiktionary.org/wiki/kening, dump 2026-10-01); Richthofen (1840), p. 870; Wiktionary: Reconstruction:Proto-West Germanic/kuning (https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/kuning, dump 2026-10-01) (imported)
 ```
 
 ```text
-$ wurda --pack wurda-lexicon-ofs-2026.12.25-1.wpk --pack wurda-lexicon-gem-pro-2026.10.01-3.wpk --lang ofs search sword
+$ wurda --pack wurda-lexicon-ofs-2026.12.26-1.wpk --pack wurda-lexicon-gem-pro-2026.10.01-3.wpk --lang ofs search sword
 swerd   ofs/swerd-1   noun, neuter   Proto-West Germanic *swerd “sword”                                                 attested
 *bile   ofs/bile-1    noun           Proto-Germanic *bilją “a cutting implement; blade; axe; sword; spike; peg; nail”   reconstructed
 word    ofs/word-1    noun, neuter   Proto-West Germanic *word “word”                                                   attested
@@ -70,7 +80,7 @@ swird   ofs/swird-1   noun           German: schwert (vgl. swerd)               
 ```
 
 ```text
-$ wurda --pack wurda-lexicon-ofs-2026.12.25-1.wpk --pack wurda-lexicon-gem-pro-2026.10.01-3.wpk --lang ofs forms ofs/hus-1
+$ wurda --pack wurda-lexicon-ofs-2026.12.26-1.wpk --pack wurda-lexicon-gem-pro-2026.10.01-3.wpk --lang ofs forms ofs/hus-1
 hūs, noun, neuter, a-stem (ofs/hus-1)
 
              Singular   Plural
@@ -81,7 +91,7 @@ Dative       hūse       hūsum, hūsem
 ```
 
 ```text
-$ wurda --pack wurda-lexicon-ofs-2026.12.25-1.wpk --pack wurda-lexicon-gem-pro-2026.10.01-3.wpk --lang ofs write kening
+$ wurda --pack wurda-lexicon-ofs-2026.12.26-1.wpk --pack wurda-lexicon-gem-pro-2026.10.01-3.wpk --lang ofs write kening
 ᚳᛖᚾᛁᛝ   ceniŋ   reconstructed, no inscriptions checked yet
 
 Trace
@@ -92,7 +102,7 @@ Trace
 Alternative
   ᚳᛖᚾᛁᚾᚷ   cening   with ng two (ffu.ng-two)
 
-Basis: Old Frisian in Anglo-Saxon futhorc (a convention): This rendering is a convention of Wurda. Pairing ofs.anglo-frisian-futhorc, profiles 1.0.0.
+Basis: Old Frisian in the Anglo-Saxon futhorc: This rendering is a convention of Wurda. Pairing ofs.anglo-frisian-futhorc, profiles 1.0.0.
 ```
 
 ## Licences

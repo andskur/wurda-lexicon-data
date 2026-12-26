@@ -20,6 +20,7 @@ head_templates = ["non-noun", "non-proper noun", "non-prop"]
 table_reader = "old-norse"
 head_gender = true
 plus_etymology_templates = true
+resolutions_file = "config/non-resolutions.toml"
 
 [language.non.slug_replacements]
 "ð" = "d"
@@ -49,7 +50,7 @@ plus_etymology_templates = true
 "Ę" = "E"
 
 [release]
-min_sdk = "0.1.0"
-# Temporary for Stage 2 preview builds while Wiktionary table differences are tracked
-# and reviewed before an Old Norse release.
+min_sdk = "0.8.0"
+# Remaining Wiktionary table differences are grouped and explained in
+# docs/non-review-2026-12-25.md (following the same convention as gem-pro).
 fail_on_unexplained_form_differences = false

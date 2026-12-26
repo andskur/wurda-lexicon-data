@@ -19,6 +19,8 @@ head_templates = ["ofs-noun", "ofs-proper noun"]
 table_reader = "old-frisian"
 head_gender = true
 plus_etymology_templates = true
+# The headword line has the length marks that page titles leave out.
+headword = "canonical"
 wiktionary_spellings = true
 
 [language.ofs.slug_replacements]
@@ -41,6 +43,6 @@ licence = "Public Domain"
 file = "data/ofs/family-trees.jsonl"
 
 [release]
-min_sdk = "0.1.0"
+min_sdk = "0.11.0"
 # Temporary for preview builds until an Old Frisian release is reviewed.
 fail_on_unexplained_form_differences = false
