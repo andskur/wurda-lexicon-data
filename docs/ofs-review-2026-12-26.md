@@ -5,9 +5,9 @@ This file records the release-mode build of the Old Frisian (`ofs`) lexicon pack
 ## Release-mode build
 
 - **Command:** the command in [old-frisian-preview.md](old-frisian-preview.md) with `--mode release`
-- **Minimum SDK:** `0.11.0`. This is an assumption: Gothic takes `0.9.0` and Old English `0.10.0`. Set the real version before signing.
+- **Minimum SDK:** `0.12.0`, the version of `wurda` that is planned to add Old Frisian. Check it against the real version before signing.
 - **Pack size:** `919,190` bytes, limit `5,000,000`
-- **Pack SHA-256 (two builds, identical):** `2e4516d1c29d70e9fa4b01d493985dc4aa987a835fd530a4490cc27525ced0da`
+- **Pack SHA-256 (two builds, identical):** `aa63acb98e23f48e03b0079790e97d2e78a84a80123d6504c8b20d3757b49bb0`
 - **Counts:** `9,033` entries, `10,536` senses, `2,981` form rows, `0` blocking errors
 - **Stable IDs:** `ids/ofs.tsv` holds `9,034` IDs: one for every entry, and `ofs/entry-1`, which leads to `ofs/kombu-1`.
 

@@ -148,6 +148,7 @@ ang/acelan-1	ācēlan	verb	acelan		active	2026-12-26
 ang/acen-1	ācen	adj	acen		active	2026-12-26
 ang/acennan-1	ācennan	verb	acennan	1	active	2026-12-26
 ang/acennan-2	ācennan	verb	acennan	2	active	2026-12-26
+ang/acennan-3	ācennan	verb	clark-hall:ācennan		active	2026-12-26
 ang/acennedlic-1	ācennedlīċ	adj	acennedlic		active	2026-12-26
 ang/acennednes-1	acennednes	noun	acennednes		active	2026-12-26
 ang/acennend-1	ācennend	noun	acennend		active	2026-12-26
@@ -1806,6 +1807,7 @@ ang/angel-1	Angel	name	Angel		active	2026-12-26
 ang/angel-2	Angel-	prefix	Angel-		active	2026-12-26
 ang/angel-3	angel	noun	angel	1	active	2026-12-26
 ang/angel-4	anġel	noun	angel	2	active	2026-12-26
+ang/angel-5	angel	noun	clark-hall:angel		active	2026-12-26
 ang/angelcirice-1	Angelċiriċe	name	Angelcirice		active	2026-12-26
 ang/angelcyning-1	Angelcyning	name	Angelcyning		active	2026-12-26
 ang/angelcynn-1	Angelcynn	name	Angelcynn		active	2026-12-26
@@ -4468,6 +4470,7 @@ ang/broc-2	brōc	noun	broc	2	active	2026-12-26
 ang/broc-3	brōc	noun	broc	4	active	2026-12-26
 ang/broc-4	broc	noun	clark-hall:broc		active	2026-12-26
 ang/broc-5	broc	x	clark-hall:broc		active	2026-12-26
+ang/broc-6	brōc	noun	clark-hall:brōc		active	2026-12-26
 ang/brocc-1	brocc	noun	brocc		active	2026-12-26
 ang/broccen-1	broccen	adj	clark-hall:broccen		active	2026-12-26
 ang/brocchol-1	brocchol	noun	clark-hall:brocchol		active	2026-12-26
@@ -6335,6 +6338,7 @@ ang/cynricing-1	Cynrīcing	name	Cynricing		active	2026-12-26
 ang/cynryn-1	cynryn	noun	cynryn		active	2026-12-26
 ang/cypa-1	cȳpa	noun	cypa	1	active	2026-12-26
 ang/cypa-2	ċȳpa	noun	cypa	2	active	2026-12-26
+ang/cypa-3	cȳpa	noun	clark-hall:cȳpa		active	2026-12-26
 ang/cypan-1	ċȳpan	verb	cypan		active	2026-12-26
 ang/cype-1	cȳpe	noun	cype		active	2026-12-26
 ang/cypedaeg-1	cȳpedæġ	noun	clark-hall:cȳpedæġ		active	2026-12-26
@@ -8415,6 +8419,7 @@ ang/en-3	-en	suffix	-en	3	active	2026-12-26
 ang/en-4	-en	suffix	-en	4	active	2026-12-26
 ang/en-5	-en	suffix	-en	5	active	2026-12-26
 ang/en-6	-en	suffix	-en	6	active	2026-12-26
+ang/en-7	-en	x	clark-hall:-en		active	2026-12-26
 ang/ena-1	-ena	suffix	-ena	1	active	2026-12-26
 ang/ena-2	-ena	suffix	-ena	2	active	2026-12-26
 ang/end-1	-end	suffix	-end		active	2026-12-26
@@ -15063,6 +15068,7 @@ ang/haele-1	hǣle	adj	hæle	2	active	2026-12-26
 ang/haele-2	hæle	noun	hæle	1	active	2026-12-26
 ang/haelend-1	Hǣlend	name	Hælend		active	2026-12-26
 ang/haelend-2	hǣlend	noun	hælend		active	2026-12-26
+ang/haelend-3	hǣlend	noun	clark-hall:hǣlend		active	2026-12-26
 ang/haelendlic-1	hǣlendlīċ	adj	hælendlic		active	2026-12-26
 ang/haeleth-1	hæleþ	noun	hæleþ	1	active	2026-12-26
 ang/haeletha-bearn-1	hæleþa bearn	noun	hæleþa bearn		active	2026-12-26
@@ -17844,6 +17850,7 @@ ang/hyrst-1	hyrst	noun	hyrst	1	active	2026-12-26
 ang/hyrst-2	hyrst	noun	hyrst	2	active	2026-12-26
 ang/hyrstan-1	hyrstan	verb	hyrstan	1	active	2026-12-26
 ang/hyrstan-2	hyrstan	verb	hyrstan	2	active	2026-12-26
+ang/hyrstan-3	hyrstan	verb	clark-hall:hyrstan		active	2026-12-26
 ang/hyrsum-1	hȳrsum	adj	hyrsum		active	2026-12-26
 ang/hyrtan-1	hyrtan	verb	hyrtan		active	2026-12-26
 ang/hyrth-1	hyrþ	noun	clark-hall:hyrþ		active	2026-12-26
@@ -24225,6 +24232,7 @@ ang/saelth-2	sælþ	noun	clark-hall:sælþ		active	2026-12-26
 ang/saelwang-1	sǣlwang	noun	clark-hall:sǣlwang		active	2026-12-26
 ang/saemann-1	Sǣmann	name	Sæmann		active	2026-12-26
 ang/saemann-2	sǣmann	noun	sæmann		active	2026-12-26
+ang/saemann-3	sǣmann	noun	clark-hall:sǣmann		active	2026-12-26
 ang/saemearh-1	sǣmearh	noun	clark-hall:sǣmearh		active	2026-12-26
 ang/saemest-1	sǣmest	adj	sæmest		active	2026-12-26
 ang/saemethe-1	sǣmēþe	adj	sæmeþe		active	2026-12-26
@@ -25218,6 +25226,7 @@ ang/secan-1	sēċan	verb	secan		active	2026-12-26
 ang/secg-1	seċġ	noun	secg	1	active	2026-12-26
 ang/secg-2	seċġ	noun	secg	2	active	2026-12-26
 ang/secg-3	seċġ	noun	secg	3	active	2026-12-26
+ang/secg-4	seċġ	noun	clark-hall:seċġ		active	2026-12-26
 ang/secga-1	secga	noun	clark-hall:secga		active	2026-12-26
 ang/secgan-1	seċġan	verb	secgan		active	2026-12-26
 ang/secge-1	secge	noun	clark-hall:secge		active	2026-12-26
@@ -26042,6 +26051,7 @@ ang/snaeccan-1	snæċċan	verb	Reconstruction:Old English/snæccan		active	2026-
 ang/snaed-1	snǣd	noun	snæd	1	active	2026-12-26
 ang/snaed-2	snǣd	noun	snæd	2	active	2026-12-26
 ang/snaed-3	snǣd	noun	snæd	3	active	2026-12-26
+ang/snaed-4	snǣd	noun	clark-hall:snǣd		active	2026-12-26
 ang/snaedan-1	snǣdan	verb	snædan		active	2026-12-26
 ang/snaedelthearm-1	snǣdelþearm	noun	clark-hall:snǣdelþearm		active	2026-12-26
 ang/snaeding-1	snǣding	noun	clark-hall:snǣding		active	2026-12-26
@@ -32113,6 +32123,7 @@ ang/weard-3	weard	noun	weard	2	active	2026-12-26
 ang/weard-4	weard	noun	weard	3	active	2026-12-26
 ang/weard-5	weard	adv	clark-hall:weard		active	2026-12-26
 ang/weard-6	weard	x	clark-hall:weard		active	2026-12-26
+ang/weard-7	weard	noun	clark-hall:weard		active	2026-12-26
 ang/weardere-1	weardere	noun	weardere		active	2026-12-26
 ang/weardian-1	weardian	verb	weardian		active	2026-12-26
 ang/weardmann-1	weardmann	noun	weardmann		active	2026-12-26

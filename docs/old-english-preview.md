@@ -18,7 +18,7 @@ Do not upload these raw source files to a release.
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `old-english` branch of `andskur/wurda-lexicon` (commit `61547ca2a62143224f19c0018993c17625d8b491` or later), then run:
+Build `wurda-lexicon-build` from the `old-english` branch of `andskur/wurda-lexicon` (commit `c0b12a9a30e5ae2071c834c9c750ace309098ba3` or later), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
@@ -37,14 +37,14 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
 
 Two runs with the same inputs give the same `.wpk` file, byte for byte:
 
-- Size: `6,926,322` bytes, under the limit of `7,000,000` bytes for Old English
-- SHA-256: `50b680b184fd3a036132d88786e03d84625d46b30540dc0c8c33fac408d6797d`
-- Counts: `34,512` entries, `52,244` senses, `314,987` stored forms
+- Size: `6,926,116` bytes, under the limit of `7,000,000` bytes for Old English
+- SHA-256: `e98392c497e488ca8d27b9da23a3214b66a0af3e851d194973a80c105f1273f6`
+- Counts: `34,523` entries, `52,244` senses, `314,987` stored forms
 
 ## Where the words come from
 
 - Clark Hall has `36,720` articles. `10,934` of them only point to another word, so they become other spellings of that word. `954` of these could not be tied to a word.
-- `26,823` articles are words. `10,583` join an entry that Wiktionary has, and `16,240` are only in Clark Hall. `408` articles could not be read. `clark-hall-report.json` in the output folder lists them.
+- `26,823` articles are words. `10,572` join an entry that Wiktionary has, and `16,251` are only in Clark Hall. `408` articles could not be read. `clark-hall-report.json` in the output folder lists them.
 - About 7,000 Wiktionary pages are only another spelling of a word. They lead to the word and are not entries.
 
 ## Where the tables come from

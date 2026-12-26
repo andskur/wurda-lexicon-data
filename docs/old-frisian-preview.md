@@ -15,7 +15,7 @@ The two word lists in `data/ofs/` are part of this repository. [ATTRIBUTION.md](
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `old-frisian` branch of `andskur/wurda-lexicon` (commit `cc71a46ba0df300f53339bca5ad8c6643886bbdc` or later on that branch), then run:
+Build `wurda-lexicon-build` from the `old-frisian` branch of `andskur/wurda-lexicon` (commit `24d86c1cde7ec92a7d186a5db61fa96cfb7a9dce` or later on that branch), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
@@ -34,7 +34,7 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
 Running the command twice with the same inputs produces byte-identical `.wpk` output:
 
 - Size: `919,190` bytes
-- SHA-256: `2e4516d1c29d70e9fa4b01d493985dc4aa987a835fd530a4490cc27525ced0da`
+- SHA-256: `aa63acb98e23f48e03b0079790e97d2e78a84a80123d6504c8b20d3757b49bb0`
 - Counts: `9,033` entries, `10,536` senses, `2,981` stored forms, `202` entries with a table
 - Word lists: `6,337` entries from Richthofen and `349` rows joined to a Wiktionary entry; `2,078` entries from the family trees and `1,471` rows joined to another entry
 - `97` forms differ between the Wurda tables and Wiktionary, mostly past participles with `e-` and vowel length in a few words. Wiktionary's forms are the ones stored.
