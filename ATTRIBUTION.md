@@ -24,6 +24,10 @@ The Old Gutnish word list in `data/gmq-ogt/` is read from the glossary of this e
 
 Adolf Noreen, *Altschwedische Grammatik* (Halle, 1904; https://archive.org/details/altschwedischegr00noreuoft) is cited for the sound rules, and C. J. Schlyter, *Corpus iuris Sueo-Gotorum antiqui* VII (Lund, 1852; https://archive.org/details/corpusiurissueo11swedgoog) was used to compare meanings. Both are in the public domain. Links that Wiktionary gives as a pair rest on English Wiktionary, credited above.
 
+## Gothic Bible, W. Streitberg (1919), edition of Project Wulfila
+
+A Gothic pack has verse numbers and counts only when it is built with `--text`. They come from the running text of Wilhelm Streitberg, *Die gotische Bibel* (2nd edition, Heidelberg 1919), in the electronic edition of [Project Wulfila](https://www.wulfila.be/), University of Antwerp (data entry and proofreading by Robert Tannert, David Landau and Tom De Herdt; TEI markup by Tom De Herdt). The file header allows non-commercial use with a reference to the project. Until the project agrees to more, the pack is built for previews only and a release with this text is blocked. The text itself and the project's word analysis are not in this repository or in the pack.
+
 ## Scandinavian Runic-text Database (Rundata) / `wurda-inscriptions`
 
 Inscription IDs, token indexes, and normalised `agreed_form` tokens in `data/gem-pro/name-elements.yaml`, as well as the non-released proposal listing in `docs/name-review-2026-12-21.md`, reference or derive from `wurda-inscriptions` release `2026.12.20-1` (commit `e27fea79a6e8fd4e7bea59f1e61aa9958c2eb3a3`), based on the Scandinavian Runic-text Database (Samnordisk runtextdatabas, Uppsala University, `srd2014`), made available under the Open Database License (ODbL 1.0). All lexicon and name-element definitions themselves remain under CC BY-SA 4.0.

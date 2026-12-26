@@ -17,6 +17,9 @@ skip_form_of = true
 dictionary_attested = true
 shared_rune_key_family = "younger-futhark"
 head_templates = ["non-noun", "non-proper noun", "non-prop"]
+table_reader = "old-norse"
+head_gender = true
+plus_etymology_templates = true
 resolutions_file = "config/non-resolutions.toml"
 
 [language.non.slug_replacements]
@@ -24,6 +27,27 @@ resolutions_file = "config/non-resolutions.toml"
 "ø" = "oe"
 "œ" = "oe"
 "ǫ" = "o"
+
+# Scholarly spellings in some Wiktionary entries, written as normalised Old Norse only when the
+# word is spelled in runes: macrons mark vowel length like acute accents, æ is long by itself, and
+# e with ogonek is written with the same rune as e (Barnes, 3rd ed., section 1.2).
+[language.non.spelling_replacements]
+"ā" = "á"
+"ē" = "é"
+"ī" = "í"
+"ō" = "ó"
+"ū" = "ú"
+"ȳ" = "ý"
+"ǣ" = "æ"
+"ę" = "e"
+"Ā" = "Á"
+"Ē" = "É"
+"Ī" = "Í"
+"Ō" = "Ó"
+"Ū" = "Ú"
+"Ȳ" = "Ý"
+"Ǣ" = "Æ"
+"Ę" = "E"
 
 [release]
 min_sdk = "0.8.0"

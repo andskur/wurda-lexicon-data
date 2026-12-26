@@ -8,6 +8,13 @@ works:
     publisher: Wikimedia Foundation / kaikki.org
     kind: dictionary
     url: https://en.wiktionary.org/wiki/Category:Proto-Germanic_language
+  enwiktionary-got:
+    author: Wiktionary contributors
+    title: English Wiktionary Gothic entries (2026-10-30 Wiktextract extract)
+    year: 2026
+    publisher: Wikimedia Foundation / kaikki.org
+    kind: dictionary
+    url: https://en.wiktionary.org/wiki/Category:Gothic_language
   enwiktionary-non:
     author: Wiktionary contributors
     title: English Wiktionary Old Norse entries (2026-10-30 Wiktextract extract)
