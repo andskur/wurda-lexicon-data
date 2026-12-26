@@ -2,7 +2,7 @@
 
 This guide documents the deterministic command to build the Gothic (`got`) pack: a preview pack with Bible verses, and the release pack without them. The review of the release build is in [got-review-2026-12-26.md](got-review-2026-12-26.md).
 
-The preview pack is **not committed to git**, **not signed with the release key**, and **not published**. CI workflows use a small fixture pack.
+The release pack `got-2026.12.26-1` (without Bible verses) is published as a signed release. The preview pack with Bible verses is **not committed to git**, **not signed with the release key**, and **not published**. CI workflows use a small fixture pack.
 
 ## Pinned external sources
 
@@ -18,7 +18,7 @@ Do not upload these raw source files to a release.
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `gothic` branch of `andskur/wurda-lexicon` (commit `0cc292dcebcaf1a39b2ac58eacfb82434e500052` or later on `gothic`), then run:
+Build `wurda-lexicon-build` from `andskur/wurda-lexicon` `v0.5.0`, then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build

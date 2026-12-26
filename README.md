@@ -37,7 +37,7 @@ wurda build lexicon \
 
 ## Status and Licence
 
-Status: Proto-Germanic `2026.10.01-3` (`Latest`), Old Norse `non-2026.12.25-4` (`30,737` entries, `41,796` senses, `90,309` forms, release mode with `0` blocking errors), and Old Gutnish `gmq-ogt-2026.12.25-4` (`1,512` words, `4,880` form lines) are published as signed releases. Gothic (`got`, `3,675` entries, `97,675` forms, release mode with `0` blocking errors) is ready for a first release and not published yet.
+Status: Proto-Germanic `2026.10.01-3` (`Latest`), Old Norse `non-2026.12.25-4` (`30,737` entries, `41,796` senses, `90,309` forms, release mode with `0` blocking errors), Old Gutnish `gmq-ogt-2026.12.25-4` (`1,512` words, `4,880` form lines), and Gothic `got-2026.12.26-1` (`3,675` entries, `97,675` forms, release mode with `0` blocking errors, without Bible verses) are published as signed releases.
 
 All content in `wurda-lexicon-data` is licensed under the Creative Commons Attribution-ShareAlike 4.0 International Licence (`CC BY-SA 4.0`, see [LICENSE](LICENSE)), except inscription-derived review listings (`docs/name-review-2026-12-21.md`) and normalised `agreed_form` tokens citing `wurda-inscriptions` (`2026.12.20-1`, ODbL 1.0). Source attribution for English Wiktionary contributors via Wiktextract (`kaikki.org`, dump `2026-10-01`), `ProtoGermanicDictionary` (`6879580a97fd882f0593ff50e8986458472231ce`, MIT License), and Rundata / `wurda-inscriptions` (`ODbL 1.0`) is in [ATTRIBUTION.md](ATTRIBUTION.md).
 
