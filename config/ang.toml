@@ -55,7 +55,7 @@ resolutions_file = "config/ang-resolutions.toml"
 "ý" = "ȳ"
 
 [release]
-min_sdk = "0.1.0"
+min_sdk = "0.10.0"
 # English Wiktionary and Clark Hall in one pack need more room than the 5 MB of other languages.
 max_pack_bytes = 7000000
 # Wiktionary tables lead, and every stored form is checked against them. The differences between

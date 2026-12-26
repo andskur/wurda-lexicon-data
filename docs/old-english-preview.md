@@ -18,7 +18,7 @@ Do not upload these raw source files to a release.
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `old-english` branch of `andskur/wurda-lexicon` (commit `00791887ce6d76f00d567ca7295cb48d4cb42e8f` or later), then run:
+Build `wurda-lexicon-build` from the `old-english` branch of `andskur/wurda-lexicon` (commit `7bcb8013408b72da8af3a66c239855c365fa517d` or later), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
@@ -26,8 +26,8 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
 ./target/release/wurda-lexicon-build \
   --data-repo /path/to/wurda-lexicon-data \
   --language ang \
-  --data-version 2026.12.25-1 \
-  --build-date 2026-12-25 \
+  --data-version 2026.12.26-1 \
+  --build-date 2026-12-26 \
   --mode preview \
   --extract "$HOME/.wurda-sources/kaikki.org-dictionary-OldEnglish-2026-10-30.jsonl.gz" \
   --clark-hall "$HOME/.wurda-sources/gutenberg-31543/31543-0.txt" \
@@ -37,31 +37,31 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
 
 Two runs with the same inputs give the same `.wpk` file, byte for byte:
 
-- Size: `6,925,125` bytes, under the limit of `7,000,000` bytes for Old English
-- SHA-256: `af635f3b7de2a3fbb3db77367fad039ef4b7365900399950b882318b81718324`
-- Counts: `34,511` entries, `52,240` senses, `314,969` stored forms
+- Size: `6,926,194` bytes, under the limit of `7,000,000` bytes for Old English
+- SHA-256: `11a2c693f8d637079d276211901fc943ace91ecd4c4dc2370a52f5b9b3a43a2e`
+- Counts: `34,512` entries, `52,244` senses, `314,987` stored forms
 
 ## Where the words come from
 
 - Clark Hall has `36,720` articles. `10,934` of them only point to another word, so they become other spellings of that word. `954` of these could not be tied to a word.
-- `26,823` articles are words. `10,582` join an entry that Wiktionary has, and `16,241` are only in Clark Hall. `408` articles could not be read. `clark-hall-report.json` in the output folder lists them.
+- `26,823` articles are words. `10,583` join an entry that Wiktionary has, and `16,240` are only in Clark Hall. `408` articles could not be read. `clark-hall-report.json` in the output folder lists them.
 - About 7,000 Wiktionary pages are only another spelling of a word. They lead to the word and are not entries.
 
 ## Where the tables come from
 
 - A table that Wiktionary shows is stored as it stands.
 - A compound that only Clark Hall has takes the class of its last part (`4,972` words). The rule was checked on `4,229` compounds that Wiktionary has with a table: `4,056` have the same class as their last part, and `74,271` of `75,256` cells (98.7%) agree.
-- About `4,240` more words get a class from their ending. `4,361` words have no safe class, so they have no table, and `entry` says why.
+- About `4,240` more words get a class from their ending. `4,359` words have no safe class, so they have no table, and `entry` says why.
 - These forms are made on demand and are not stored in the pack.
 
-## Before a release
+## Release build
 
-Preview mode reports `73` findings that stop a release build: `56` links to a word with several entries and `17` headwords with a letter or mark that has no rune, such as the abbreviation `aƀƀ`. Each needs a curated change or a reviewed exception.
+With `--mode release` the same command stops on every open finding. There are none: [ang-review-2026-12-26.md](ang-review-2026-12-26.md) lists how each one was settled.
 
 ## Example output
 
 ```text
-$ wurda --pack wurda-lexicon-ang-2026.12.25-1.wpk --lang ang entry burhwita
+$ wurda --pack wurda-lexicon-ang-2026.12.26-1.wpk --lang ang entry burhwita
 burhwita (ang/burhwita-1)  noun, masculine, n-stem  attested (Clark Hall (1916))
 Runes: ᛒᚢᚱᚻᚹᛁᛏᚪ (burhwita)  reconstructed
 1. town councillor
@@ -69,7 +69,7 @@ Sources: clark-hall-1916, 1916 (imported)
 ```
 
 ```text
-$ wurda --pack wurda-lexicon-ang-2026.12.25-1.wpk --lang ang analyse hūshlāfordes
+$ wurda --pack wurda-lexicon-ang-2026.12.26-1.wpk --lang ang analyse hūshlāfordes
 hūshlāford   ang/hushlaford-1   genitive singular (Case=Gen|Number=Sing)   from analyser
 ```
 

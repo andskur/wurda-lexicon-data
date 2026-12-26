@@ -37,7 +37,7 @@ wurda build lexicon \
 
 ## Status and Licence
 
-Status: `2026.10.01-1` release (`224` curated YAML files, `303` operations, all `review.status: reviewed` by `andskur`).
+Status: Proto-Germanic `2026.10.01-3` (`Latest`), Old Norse `non-2026.12.25-4` (`30,737` entries, `41,796` senses, `90,309` forms, release mode with `0` blocking errors), and Old Gutnish `gmq-ogt-2026.12.25-4` (`1,512` words, `4,880` form lines) are published as signed releases. Gothic (`got`, `3,675` entries, `97,675` forms, release mode with `0` blocking errors) is ready for a first release and not published yet.
 
 All content in `wurda-lexicon-data` is licensed under the Creative Commons Attribution-ShareAlike 4.0 International Licence (`CC BY-SA 4.0`, see [LICENSE](LICENSE)), except inscription-derived review listings (`docs/name-review-2026-12-21.md`) and normalised `agreed_form` tokens citing `wurda-inscriptions` (`2026.12.20-1`, ODbL 1.0). Source attribution for English Wiktionary contributors via Wiktextract (`kaikki.org`, dump `2026-10-01`), `ProtoGermanicDictionary` (`6879580a97fd882f0593ff50e8986458472231ce`, MIT License), and Rundata / `wurda-inscriptions` (`ODbL 1.0`) is in [ATTRIBUTION.md](ATTRIBUTION.md).
 
@@ -47,13 +47,14 @@ All content in `wurda-lexicon-data` is licensed under the Creative Commons Attri
 - [ids/gem-pro.tsv](ids/gem-pro.tsv): Stable permanent entry ID map (`5,764` rows plus header).
 - [data/language-names.tsv](data/language-names.tsv): Language-code to English-name lookup table (`405` codes plus header and attribution comment) derived from the pinned `2026-10-01` Wiktextract extract.
 - [data/gem-pro/name-elements.yaml](data/gem-pro/name-elements.yaml): Curated Proto-Germanic name elements (`42` first elements, `25` second elements, `3` attested two-element names, `1` lemma alias, and both rule tables) derived from the pinned `2026-10-01` extract and accepted matches in `wurda-inscriptions` `2026.12.20-1`, validated against [schemas/name-elements.schema.json](schemas/name-elements.schema.json).
+- [data/gmq-ogt/](data/gmq-ogt/): Old Gutnish word list (`1,512` words) read from Pipping's edition of *Guta lag* and *Guta saga*, with its settings; described in [docs/old-gutnish.md](docs/old-gutnish.md) and checked in CI by [scripts/validate_word_lists.py](scripts/validate_word_lists.py).
 - [scripts/extract_language_names.py](scripts/extract_language_names.py): Deterministic Python 3 stdlib script that regenerates and `--check`s [data/language-names.tsv](data/language-names.tsv) from the pinned extract.
 - [scripts/generate_name_elements.py](scripts/generate_name_elements.py): Deterministic Python 3 stdlib script (plus the `zstd` CLI for `.jsonl.zst` inputs) that regenerates [data/gem-pro/name-elements.yaml](data/gem-pro/name-elements.yaml) and [docs/name-review-2026-12-21.md](docs/name-review-2026-12-21.md).
 - [scripts/validate_name_elements.py](scripts/validate_name_elements.py): Schema, ID-map, and licence-separation validator run in CI.
 - [curated/gem-pro/](curated/gem-pro/): Per-entry curated YAML files (`224` files covering `303` reviewed operations across irregular nouns, adjectives, verbs, and pronouns).
 - [sources/works.yaml](sources/works.yaml): Scholarly works catalog (`enwiktionary`, `pgd`) cited by curated entries.
 - [reviewers.yaml](reviewers.yaml): Authorized reviewer registry for `reviewed` and `verified` curated changes.
-- [docs/](docs/): Engineering decisions ([docs/decisions.md](docs/decisions.md)), release checklist ([docs/release-checklist.md](docs/release-checklist.md)), review package ([docs/review-2026.10.01-1.md](docs/review-2026.10.01-1.md)), Old Norse preview build instructions ([docs/old-norse-preview.md](docs/old-norse-preview.md)), Old Norse review checklist ([docs/non-review-2026-12-24.md](docs/non-review-2026-12-24.md)), Old English preview build instructions ([docs/old-english-preview.md](docs/old-english-preview.md)), and release notes ([docs/release-notes-v2026.10.01-1.md](docs/release-notes-v2026.10.01-1.md)).
+- [docs/](docs/): Engineering decisions ([docs/decisions.md](docs/decisions.md)), release checklist ([docs/release-checklist.md](docs/release-checklist.md)), review package ([docs/review-2026.10.01-1.md](docs/review-2026.10.01-1.md)), Old Norse build instructions ([docs/old-norse-preview.md](docs/old-norse-preview.md)), Gothic build instructions and release review ([docs/gothic-preview.md](docs/gothic-preview.md), [docs/got-review-2026-12-26.md](docs/got-review-2026-12-26.md)), Old English build instructions and release review ([docs/old-english-preview.md](docs/old-english-preview.md), [docs/ang-review-2026-12-26.md](docs/ang-review-2026-12-26.md)), Zoëga provenance record ([docs/zoega-provenance.md](docs/zoega-provenance.md)), Old Norse review checklist ([docs/non-review-2026-12-24.md](docs/non-review-2026-12-24.md)), and release notes ([docs/release-notes-v2026.10.01-1.md](docs/release-notes-v2026.10.01-1.md)).
 
 ## Verification
 

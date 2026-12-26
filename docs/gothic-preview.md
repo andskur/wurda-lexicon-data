@@ -1,6 +1,6 @@
-# Gothic Preview Pack Build
+# Gothic Pack Build
 
-This guide documents the deterministic command to build the full Gothic (`got`) preview pack for development and testing across Wurda repositories.
+This guide documents the deterministic command to build the Gothic (`got`) pack: a preview pack with Bible verses, and the release pack without them. The review of the release build is in [got-review-2026-12-26.md](got-review-2026-12-26.md).
 
 The preview pack is **not committed to git**, **not signed with the release key**, and **not published**. CI workflows use a small fixture pack.
 
@@ -18,7 +18,7 @@ Do not upload these raw source files to a release.
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `gothic` branch of `andskur/wurda-lexicon` (commit `99460852807b0259d5a5570907d1736b92e85632` or later on `gothic`), then run:
+Build `wurda-lexicon-build` from the `gothic` branch of `andskur/wurda-lexicon` (commit `fea32b27a53a1b602299f640edbff7d36ee2b325` or later on `gothic`), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
@@ -26,8 +26,8 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
 ./target/release/wurda-lexicon-build \
   --data-repo /path/to/wurda-lexicon-data \
   --language got \
-  --data-version 2026.12.25-1 \
-  --build-date 2026-12-25 \
+  --data-version 2026.12.26-1 \
+  --build-date 2026-12-26 \
   --mode preview \
   --extract "$HOME/.wurda-sources/kaikki.org-dictionary-Gothic-2026-10-30.jsonl.gz" \
   --text "$HOME/.wurda-sources/wulfila-edition-2026-12-25.xml" \
@@ -38,10 +38,16 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
 Running the command twice with the same inputs produces byte-identical `.wpk` output:
 
 - Size: `1,927,714` bytes
-- SHA-256: `abc1c709c085c86c58e7b257d69b673b9188363334f228b4a0c981cd279419b0`
+- SHA-256: `ef1439e3f1a530b38aea7dd36589b1c35bbb47486393774578eb900139ace49d`
 - Counts: `3,675` entries, `4,240` senses, `97,675` form rows
 
-Without `--text`, the same command builds a pack in which no table form is attested.
+### Release pack
+
+Leave out `--text`, and use `--mode release` and `--download-base-url https://github.com/andskur/wurda-lexicon-data/releases/download/got-2026.12.26-1`. This builds a pack in which no table form is attested and all words stay attested:
+
+- Size: `1,875,037` bytes
+- SHA-256: `a3e4ed1aeff59f1fc8d9461a861713cbf9c5eb5a8471e2543c7a619d014c62ef`
+- `0` blocking errors
 
 ## Forms and the Gothic Bible
 
@@ -50,10 +56,10 @@ A table form is attested when its spelling occurs in the text, and the pack stor
 - The text has `65,139` words with `8,845` spellings. `8,404` spellings match a form of an entry.
 - `441` spellings match nothing. Most are names that Wiktionary does not list in that spelling, words with an attached `-uh` (`qaþuh`, `wasuh`) and participle forms (`habandans`).
 
-## What blocks a release
+## What is open
 
-- `text_not_cleared`: the header of the TEI file allows use for non-commercial purposes only. Project Wulfila has to agree first. Then set `cleared_for_release = true` in `config/got.toml`. A release without `--text` is possible at any time.
-- `101` source records are not mapped, all listed in `report.md`: `37` contractions (such as words with an attached `-uh`), `35` phrases, `27` letters of the alphabet and `2` pages without a headword. They need a word class in the pack format or stay out.
+- `text_not_cleared` stops a release build with `--text`: the header of the TEI file allows use for non-commercial purposes only. Project Wulfila has to agree first. Then set `cleared_for_release = true` in `config/got.toml`.
+- `101` source records are not mapped, all listed in the review: `37` contractions (such as words with an attached `-uh`), `35` phrases, `27` letters of the alphabet and `2` pages without a headword. They need a word class in the pack format or stay out.
 - `143` table cells differ between Wiktionary and the Morphology engine. The Wiktionary form is the one that is shown.
 
 ## Licences and restrictions

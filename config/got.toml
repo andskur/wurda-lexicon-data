@@ -77,6 +77,6 @@ max_verses = 1
 cleared_for_release = false
 
 [release]
-min_sdk = "0.1.0"
+min_sdk = "0.9.0"
 # Temporary while differences between the tables and Morphology are reviewed before a release.
 fail_on_unexplained_form_differences = false
