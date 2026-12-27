@@ -1,8 +1,8 @@
-# Old English Preview Pack Build
+# Old English Pack Build
 
-This guide gives the command that builds the full Old English (`ang`) preview pack for development and testing across Wurda repositories.
+This guide gives the command that builds the full Old English (`ang`) lexicon pack `ang-2026.12.26-1`.
 
-The preview pack is **not committed to git**, **not signed with the release key**, and **not published**. CI workflows use small fixture packs.
+The release pack `ang-2026.12.26-1` is published as a signed release (not marked as latest; `2026.10.01-3` stays latest). Raw source files are never committed to git or uploaded to a release. CI workflows use small fixture packs.
 
 ## Pinned external sources
 
@@ -18,7 +18,7 @@ Do not upload these raw source files to a release.
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `old-english` branch of `andskur/wurda-lexicon` (commit `fd0821d198061e5067a1313fe7e8522760478aaf` or later), then run:
+Build `wurda-lexicon-build` from `andskur/wurda-lexicon` `v0.7.0` (`d90f7ef46a7c9c047ffb3755eaa48a6e6f26ba3c`), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
@@ -28,11 +28,12 @@ cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
   --language ang \
   --data-version 2026.12.26-1 \
   --build-date 2026-12-26 \
-  --mode preview \
+  --mode release \
+  --download-base-url https://github.com/andskur/wurda-lexicon-data/releases/download/ang-2026.12.26-1 \
   --extract "$HOME/.wurda-sources/kaikki.org-dictionary-OldEnglish-2026-10-30.jsonl.gz" \
   --clark-hall "$HOME/.wurda-sources/gutenberg-31543/31543-0.txt" \
   --cross-pack "$HOME/.wurda-sources/pgmc-2026.10.01-3/wurda-lexicon-gem-pro-2026.10.01-3.wpk" \
-  --output-dir ./out-ang-preview
+  --output-dir ./out-ang
 ```
 
 Two runs with the same inputs give the same `.wpk` file, byte for byte:
