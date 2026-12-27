@@ -47,5 +47,5 @@ file = "data/ofs/family-trees.jsonl"
 
 [release]
 min_sdk = "0.12.0"
-# Temporary for preview builds until an Old Frisian release is reviewed.
+# The 97 Wiktionary-vs-morphology form differences are reviewed in docs/ofs-review-2026-12-26.md.
 fail_on_unexplained_form_differences = false

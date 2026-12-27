@@ -1,8 +1,8 @@
-# Old Frisian Preview Pack Build
+# Old Frisian Pack Build
 
-This guide documents the deterministic command to build the Old Frisian (`ofs`) preview pack for development and testing across Wurda repositories.
+This guide gives the command that builds the full Old Frisian (`ofs`) lexicon pack `ofs-2026.12.26-1`.
 
-The preview pack is **not committed to git**, **not signed with the release key**, and **not published**.
+The release pack `ofs-2026.12.26-1` is published as a signed release (not marked as latest; `2026.10.01-3` stays latest). Raw source files are never committed to git or uploaded to a release. CI workflows use small fixture packs.
 
 ## Pinned sources
 
@@ -15,7 +15,7 @@ The two word lists in `data/ofs/` are part of this repository. [ATTRIBUTION.md](
 
 ## Build command
 
-Build `wurda-lexicon-build` from the `old-frisian` branch of `andskur/wurda-lexicon` (commit `92090ce0970bfa22c60a91e4536d818e82ee997e` or later on that branch), then run:
+Build `wurda-lexicon-build` from `andskur/wurda-lexicon` `v0.8.0` (`da40ed9d252d31db21d71775e2e29198861f26b4`), then run:
 
 ```sh
 cargo build --release -p wurda-lexicon-builder --bin wurda-lexicon-build
@@ -55,7 +55,7 @@ With `--mode release` the same command stops on every blocking error. There are 
 - A word known only from the family trees shows the meaning of its ancestor, for example `Proto-Germanic *skeldaną “to scold”`.
 - Old Frisian manuscripts are in Latin letters. Runes for these words are a convention of Wurda and are always marked so.
 
-## Example output (release `wurda` on `old-frisian`)
+## Example output (`wurda` `0.12.0`)
 
 ```text
 $ wurda --pack wurda-lexicon-ofs-2026.12.26-1.wpk --pack wurda-lexicon-gem-pro-2026.10.01-3.wpk --lang ofs entry kening
