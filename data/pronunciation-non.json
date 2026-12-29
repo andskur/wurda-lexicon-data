@@ -1,0 +1,4580 @@
+{
+  "format_version": 1,
+  "language": "non",
+  "licence": "CC BY-SA 4.0",
+  "source": {
+    "name": "English Wiktionary via kaikki.org (wiktextract)",
+    "dump_date": "2026-10-01",
+    "extracted": "2026-10-30",
+    "extract": "kaikki.org-dictionary-OldNorse-2026-10-30.jsonl.gz",
+    "extract_sha256": "ac9074feab199424c751c42ad6fa7725fff513d1e6deafa67fb8f91fd0b959ea"
+  },
+  "entries": [
+    {
+      "id": "non/a-9",
+      "lemma": "á",
+      "ipa": "/ɑː/",
+      "variants": [
+        {
+          "ipa": "/ɑː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:á"
+    },
+    {
+      "id": "non/afar-1",
+      "lemma": "afar",
+      "ipa": "/ˈavar/",
+      "variants": [
+        {
+          "ipa": "/ˈavar/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:afar"
+    },
+    {
+      "id": "non/afl-1",
+      "lemma": "afl",
+      "ipa": "/ˈɑvl̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɑvl̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:afl"
+    },
+    {
+      "id": "non/afr-1",
+      "lemma": "afr",
+      "ipa": "/avr̩/",
+      "variants": [
+        {
+          "ipa": "/avr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:afr"
+    },
+    {
+      "id": "non/aka-1",
+      "lemma": "aka",
+      "ipa": "/ˈaka/",
+      "variants": [
+        {
+          "ipa": "/ˈaka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:aka"
+    },
+    {
+      "id": "non/akkeri-1",
+      "lemma": "akkeri",
+      "ipa": "/ˈãkːeri/",
+      "variants": [
+        {
+          "ipa": "/ˈãkːeri/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:akkeri"
+    },
+    {
+      "id": "non/alfadir-1",
+      "lemma": "Alfaðir",
+      "ipa": "/ˈalˌfɑðɪr/",
+      "variants": [
+        {
+          "ipa": "/ˈalˌfɑðɪr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Alfaðir"
+    },
+    {
+      "id": "non/alfodr-1",
+      "lemma": "Alfǫðr",
+      "ipa": "/ˈalˌfɔðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈalˌfɔðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Alfǫðr"
+    },
+    {
+      "id": "non/alfr-3",
+      "lemma": "álfr",
+      "ipa": "/ɑːlvr/",
+      "variants": [
+        {
+          "ipa": "/ɑːlvr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:álfr"
+    },
+    {
+      "id": "non/allr-1",
+      "lemma": "allr",
+      "ipa": "/ˈɑlːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɑlːr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:allr"
+    },
+    {
+      "id": "non/alof-1",
+      "lemma": "Álǫf",
+      "ipa": "/ˈɒ̃ːlɒβ/",
+      "variants": [
+        {
+          "ipa": "/ˈɒ̃ːlɒβ/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈaːløv/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Álǫf"
+    },
+    {
+      "id": "non/althjofr-1",
+      "lemma": "Alþjófr",
+      "ipa": "/ˈalˌθjoːfr̥/",
+      "variants": [
+        {
+          "ipa": "/ˈalˌθjoːfr̥/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Alþjófr"
+    },
+    {
+      "id": "non/andsoelis-1",
+      "lemma": "andsǿlis",
+      "ipa": "/ˈandˌsøːlis/",
+      "variants": [
+        {
+          "ipa": "/ˈandˌsøːlis/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:andsǿlis"
+    },
+    {
+      "id": "non/annt-1",
+      "lemma": "annt",
+      "ipa": "/anːt/",
+      "variants": [
+        {
+          "ipa": "/anːt/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:annt"
+    },
+    {
+      "id": "non/anza-1",
+      "lemma": "anza",
+      "ipa": "/ˈantsa/",
+      "variants": [
+        {
+          "ipa": "/ˈantsa/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:anza"
+    },
+    {
+      "id": "non/apli-1",
+      "lemma": "apli",
+      "ipa": "/ˈapli/",
+      "variants": [
+        {
+          "ipa": "/ˈapli/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:apli"
+    },
+    {
+      "id": "non/aptann-1",
+      "lemma": "aptann",
+      "ipa": "/ˈɑɸtɑ̃nː/",
+      "variants": [
+        {
+          "ipa": "/ˈɑɸtɑ̃nː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:aptann"
+    },
+    {
+      "id": "non/ar-1",
+      "lemma": "-ar",
+      "ipa": "/ar/",
+      "variants": [
+        {
+          "ipa": "/ar/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:-ar"
+    },
+    {
+      "id": "non/ar-2",
+      "lemma": "-ar",
+      "ipa": "/ar/",
+      "variants": [
+        {
+          "ipa": "/ar/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:-ar"
+    },
+    {
+      "id": "non/ar-3",
+      "lemma": "ár",
+      "ipa": "/ˈɑːr/",
+      "variants": [
+        {
+          "ipa": "/ˈɑːr/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈɒːr/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ár"
+    },
+    {
+      "id": "non/ar-4",
+      "lemma": "ár",
+      "ipa": "/ˈɑːr/",
+      "variants": [
+        {
+          "ipa": "/ˈɑːr/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈɒːr/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ár"
+    },
+    {
+      "id": "non/ar-5",
+      "lemma": "ár",
+      "ipa": "/ˈɑːr/",
+      "variants": [
+        {
+          "ipa": "/ˈɑːr/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈɒːr/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ár"
+    },
+    {
+      "id": "non/arfa-1",
+      "lemma": "arfa",
+      "ipa": "/ˈarva/",
+      "variants": [
+        {
+          "ipa": "/ˈarva/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:arfa"
+    },
+    {
+      "id": "non/argr-1",
+      "lemma": "argr",
+      "ipa": "/ˈɑrɣr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɑrɣr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:argr"
+    },
+    {
+      "id": "non/ari-2",
+      "lemma": "Ari",
+      "ipa": "/ˈɑre/",
+      "variants": [
+        {
+          "ipa": "/ˈɑre/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈari/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Ari"
+    },
+    {
+      "id": "non/arni-1",
+      "lemma": "Arni",
+      "ipa": "/ˈarni/",
+      "variants": [
+        {
+          "ipa": "/ˈarni/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Arni"
+    },
+    {
+      "id": "non/ashildr-1",
+      "lemma": "Áshildr",
+      "ipa": "/ˈãːsˌhildr/",
+      "variants": [
+        {
+          "ipa": "/ˈãːsˌhildr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Áshildr"
+    },
+    {
+      "id": "non/asjon-1",
+      "lemma": "ásjón",
+      "ipa": "/ˈãːˌsjoːn/",
+      "variants": [
+        {
+          "ipa": "/ˈãːˌsjoːn/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ásjón"
+    },
+    {
+      "id": "non/asna-1",
+      "lemma": "asna",
+      "ipa": "/ˈasna/",
+      "variants": [
+        {
+          "ipa": "/ˈasna/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:asna"
+    },
+    {
+      "id": "non/atfor-1",
+      "lemma": "atfǫr",
+      "ipa": "/ˈɑtfɒr/",
+      "variants": [
+        {
+          "ipa": "/ˈɑtfɒr/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:atfǫr"
+    },
+    {
+      "id": "non/atgoervi-1",
+      "lemma": "atgørvi",
+      "ipa": "/ˈatˌɡørwi/",
+      "variants": [
+        {
+          "ipa": "/ˈatˌɡørwi/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:atgørvi"
+    },
+    {
+      "id": "non/athugall-1",
+      "lemma": "athugall",
+      "ipa": "/ˈatˌhuɣalː/",
+      "variants": [
+        {
+          "ipa": "/ˈatˌhuɣalː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:athugall"
+    },
+    {
+      "id": "non/audr-1",
+      "lemma": "auðr",
+      "ipa": "/ˈɑuðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɑuðr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:auðr"
+    },
+    {
+      "id": "non/audr-2",
+      "lemma": "auðr",
+      "ipa": "/ˈɑuðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɑuðr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:auðr"
+    },
+    {
+      "id": "non/aurr-1",
+      "lemma": "aurr",
+      "ipa": "/ˈɑurː/",
+      "variants": [
+        {
+          "ipa": "/ˈɑurː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:aurr"
+    },
+    {
+      "id": "non/aurvandill-1",
+      "lemma": "Aurvandill",
+      "ipa": "/ˈɑu̯r.wɑ̃ndilː/",
+      "variants": [
+        {
+          "ipa": "/ˈɑu̯r.wɑ̃ndilː/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈøyr.vandilː/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Aurvandill"
+    },
+    {
+      "id": "non/baka-1",
+      "lemma": "baka",
+      "ipa": "/ˈbaka/",
+      "variants": [
+        {
+          "ipa": "/ˈbaka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:baka"
+    },
+    {
+      "id": "non/bakki-1",
+      "lemma": "bakki",
+      "ipa": "/ˈbãkːi/",
+      "variants": [
+        {
+          "ipa": "/ˈbãkːi/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:bakki"
+    },
+    {
+      "id": "non/baun-1",
+      "lemma": "baun",
+      "ipa": "/ˈbɔun/",
+      "variants": [
+        {
+          "ipa": "/ˈbɔun/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:baun"
+    },
+    {
+      "id": "non/bekkr-1",
+      "lemma": "bekkr",
+      "ipa": "/ˈbɛkːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈbɛkːr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:bekkr"
+    },
+    {
+      "id": "non/bekkr-2",
+      "lemma": "bekkr",
+      "ipa": "/ˈbɛkːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈbɛkːr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:bekkr"
+    },
+    {
+      "id": "non/berg-1",
+      "lemma": "berg",
+      "ipa": "/ˈberɡ/",
+      "variants": [
+        {
+          "ipa": "/ˈberɡ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:berg"
+    },
+    {
+      "id": "non/beyla-1",
+      "lemma": "Beyla",
+      "ipa": "/ˈbøy.la/",
+      "variants": [
+        {
+          "ipa": "/ˈbøy.lɑ/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈbøy.la/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Beyla"
+    },
+    {
+      "id": "non/bidja-1",
+      "lemma": "biðja",
+      "ipa": "/ˈbiðjɑ/",
+      "variants": [
+        {
+          "ipa": "/ˈbiðjɑ/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:biðja"
+    },
+    {
+      "id": "non/biflindi-1",
+      "lemma": "Biflindi",
+      "ipa": "/ˈbivlindi/",
+      "variants": [
+        {
+          "ipa": "/ˈbivlindi/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Biflindi"
+    },
+    {
+      "id": "non/bifrost-1",
+      "lemma": "Bifrǫst",
+      "ipa": "/ˈbiv.rɔst/",
+      "variants": [
+        {
+          "ipa": "/ˈbiv.rɔst/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈbiv.rɔst/",
+          "note": "12th century Old Icelandic"
+        },
+        {
+          "ipa": "/ˈbɪv.rœst/",
+          "note": "13th century Late Old Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Bifrǫst"
+    },
+    {
+      "id": "non/bjolfr-1",
+      "lemma": "Bjólfr",
+      "ipa": "/ˈbjoːlβr/",
+      "variants": [
+        {
+          "ipa": "/ˈbjoːlβr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Bjólfr"
+    },
+    {
+      "id": "non/bjork-1",
+      "lemma": "bjǫrk",
+      "ipa": "/bjɒrk/",
+      "variants": [
+        {
+          "ipa": "/bjɒrk/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:bjǫrk"
+    },
+    {
+      "id": "non/blar-1",
+      "lemma": "blár",
+      "ipa": "/ˈblɑːr/",
+      "variants": [
+        {
+          "ipa": "/ˈblɑːr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:blár"
+    },
+    {
+      "id": "non/blod-1",
+      "lemma": "blóð",
+      "ipa": "/ˈbloːð/",
+      "variants": [
+        {
+          "ipa": "/ˈbloːð/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:blóð"
+    },
+    {
+      "id": "non/blot-1",
+      "lemma": "blót",
+      "ipa": "/ˈbloːt/",
+      "variants": [
+        {
+          "ipa": "/ˈbloːt/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:blót"
+    },
+    {
+      "id": "non/bly-1",
+      "lemma": "blý",
+      "ipa": "/ˈblyː/",
+      "variants": [
+        {
+          "ipa": "/ˈblyː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:blý"
+    },
+    {
+      "id": "non/bodmodr-1",
+      "lemma": "Bǫðmóðr",
+      "ipa": "/ˈbøðmoːðr/",
+      "variants": [
+        {
+          "ipa": "/ˈbɒðmoːðr/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈbøðmoːðr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Bǫðmóðr"
+    },
+    {
+      "id": "non/boer-2",
+      "lemma": "bǿr",
+      "ipa": "/ˈbøːr/",
+      "variants": [
+        {
+          "ipa": "/ˈbøːr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:bǿr"
+    },
+    {
+      "id": "non/bol-2",
+      "lemma": "bǫl",
+      "ipa": "/ˈbɔl/",
+      "variants": [
+        {
+          "ipa": "/ˈbɔl/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:bǫl"
+    },
+    {
+      "id": "non/bolverkr-1",
+      "lemma": "Bǫlverkr",
+      "ipa": "/bɔlwerkʀ/",
+      "variants": [
+        {
+          "ipa": "/bɔlwerkʀ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Bǫlverkr"
+    },
+    {
+      "id": "non/bordi-1",
+      "lemma": "borði",
+      "ipa": "/bɔrð-/",
+      "variants": [
+        {
+          "ipa": "/bɔrð-/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:borði"
+    },
+    {
+      "id": "non/braka-1",
+      "lemma": "braka",
+      "ipa": "/ˈbraka/",
+      "variants": [
+        {
+          "ipa": "/ˈbraka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:braka"
+    },
+    {
+      "id": "non/brestr-1",
+      "lemma": "brestr",
+      "ipa": "/ˈbres.tr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈbres.tr̩/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:brestr"
+    },
+    {
+      "id": "non/brudr-2",
+      "lemma": "brúðr",
+      "ipa": "/ˈbruːðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈbruːðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:brúðr"
+    },
+    {
+      "id": "non/brunn-1",
+      "lemma": "brúnn",
+      "ipa": "/bruːnː/",
+      "variants": [
+        {
+          "ipa": "/bruːnː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:brúnn"
+    },
+    {
+      "id": "non/brunn-2",
+      "lemma": "brúnn",
+      "ipa": "/bruːnː/",
+      "variants": [
+        {
+          "ipa": "/bruːnː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:brúnn"
+    },
+    {
+      "id": "non/bufe-1",
+      "lemma": "búfé",
+      "ipa": "/ˈbuːˌfeː/",
+      "variants": [
+        {
+          "ipa": "/ˈbuːˌfeː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:búfé"
+    },
+    {
+      "id": "non/burdugr-1",
+      "lemma": "burðugr",
+      "ipa": "/ˈburðuɣr/",
+      "variants": [
+        {
+          "ipa": "/ˈburðuɣr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:burðugr"
+    },
+    {
+      "id": "non/by-1",
+      "lemma": "bý",
+      "ipa": "/ˈbyː/",
+      "variants": [
+        {
+          "ipa": "/ˈbyː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:bý"
+    },
+    {
+      "id": "non/byggvir-1",
+      "lemma": "Byggvir",
+      "ipa": "/ˈbyɡɡ.vir/",
+      "variants": [
+        {
+          "ipa": "/ˈbyɡɡ.vir/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Byggvir"
+    },
+    {
+      "id": "non/byr-1",
+      "lemma": "býr",
+      "ipa": "/ˈbyːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈbyːr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:býr"
+    },
+    {
+      "id": "non/bytna-1",
+      "lemma": "bytna",
+      "ipa": "/ˈbytna/",
+      "variants": [
+        {
+          "ipa": "/ˈbytna/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:bytna"
+    },
+    {
+      "id": "non/dagr-1",
+      "lemma": "dagr",
+      "ipa": "/ˈdɑɣr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈdɑɣr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:dagr"
+    },
+    {
+      "id": "non/danmork-1",
+      "lemma": "Danmǫrk",
+      "ipa": "/ˈdanˌmɔrk/",
+      "variants": [
+        {
+          "ipa": "/ˈdanˌmɔrk/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Danmǫrk"
+    },
+    {
+      "id": "non/dimmr-1",
+      "lemma": "dimmr",
+      "ipa": "/ˈdĩmːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈdĩmːr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:dimmr"
+    },
+    {
+      "id": "non/dogg-1",
+      "lemma": "dǫgg",
+      "ipa": "/ˈdɔɡː/",
+      "variants": [
+        {
+          "ipa": "/ˈdɔɡː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:dǫgg"
+    },
+    {
+      "id": "non/domarr-1",
+      "lemma": "Dómarr",
+      "ipa": "/ˈdõːmɑrː/",
+      "variants": [
+        {
+          "ipa": "/ˈdõːmɑrː/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈdoːmarː/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Dómarr"
+    },
+    {
+      "id": "non/draugr-1",
+      "lemma": "draugr",
+      "ipa": "/ˈdrɑuɣr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈdrɑuɣr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:draugr"
+    },
+    {
+      "id": "non/draugr-2",
+      "lemma": "draugr",
+      "ipa": "/ˈdrɑuɣr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈdrɑuɣr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:draugr"
+    },
+    {
+      "id": "non/drottinn-1",
+      "lemma": "dróttinn",
+      "ipa": "/ˈdroːtːɪ̃nː/",
+      "variants": [
+        {
+          "ipa": "/ˈdroːtːɪ̃nː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:dróttinn"
+    },
+    {
+      "id": "non/dus-1",
+      "lemma": "dús",
+      "ipa": "/ˈduːs/",
+      "variants": [
+        {
+          "ipa": "/ˈduːs/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:dús"
+    },
+    {
+      "id": "non/dvergr-1",
+      "lemma": "dvergr",
+      "ipa": "/ˈdwerɣr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈdwerɣr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:dvergr"
+    },
+    {
+      "id": "non/dyr-1",
+      "lemma": "dýr",
+      "ipa": "/ˈdyːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈdyːr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:dýr"
+    },
+    {
+      "id": "non/dyrr-2",
+      "lemma": "dýrr",
+      "ipa": "/ˈdyːrː/",
+      "variants": [
+        {
+          "ipa": "/ˈdyːrː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:dýrr"
+    },
+    {
+      "id": "non/edda-1",
+      "lemma": "edda",
+      "ipa": "/ˈedːa/",
+      "variants": [
+        {
+          "ipa": "/ˈedːa/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:edda"
+    },
+    {
+      "id": "non/efna-1",
+      "lemma": "efna",
+      "ipa": "/ˈevna/",
+      "variants": [
+        {
+          "ipa": "/ˈevna/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:efna"
+    },
+    {
+      "id": "non/efna-2",
+      "lemma": "efna",
+      "ipa": "/ˈevna/",
+      "variants": [
+        {
+          "ipa": "/ˈevna/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:efna"
+    },
+    {
+      "id": "non/eilafr-1",
+      "lemma": "Eiláfr",
+      "ipa": "/ˈɛiːlɒːvr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɛiːlɒːvr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Eiláfr"
+    },
+    {
+      "id": "non/eileifr-1",
+      "lemma": "Eileifr",
+      "ipa": "/ˈɛilɛivr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɛilɛivr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Eileifr"
+    },
+    {
+      "id": "non/eilifr-1",
+      "lemma": "Eilífr",
+      "ipa": "[ˈɛi̯ːliːvr̩]",
+      "variants": [
+        {
+          "ipa": "[ˈæi̯ːliːβɹ̝]",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "[ˈɛi̯ːliːvr̩]",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Eilífr"
+    },
+    {
+      "id": "non/eir-1",
+      "lemma": "eir",
+      "ipa": "/ɛir/",
+      "variants": [
+        {
+          "ipa": "/ɛir/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:eir"
+    },
+    {
+      "id": "non/ek-1",
+      "lemma": "ek",
+      "ipa": "/ek/",
+      "variants": [
+        {
+          "ipa": "/ek/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ek"
+    },
+    {
+      "id": "non/ekki-1",
+      "lemma": "ekki",
+      "ipa": "/ˈɛkkɪ/",
+      "variants": [
+        {
+          "ipa": "/ˈɛkkɪ/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ekki"
+    },
+    {
+      "id": "non/ekki-2",
+      "lemma": "ekki",
+      "ipa": "/ˈɛkkɪ/",
+      "variants": [
+        {
+          "ipa": "/ˈɛkkɪ/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ekki"
+    },
+    {
+      "id": "non/erg-1",
+      "lemma": "erg",
+      "ipa": "/ˈerɡ/",
+      "variants": [
+        {
+          "ipa": "/ˈerɡ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:erg"
+    },
+    {
+      "id": "non/ey-1",
+      "lemma": "ey",
+      "ipa": "/eɥ/",
+      "variants": [
+        {
+          "ipa": "/eɥ/"
+        },
+        {
+          "ipa": "[øɥ]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ey"
+    },
+    {
+      "id": "non/ey-2",
+      "lemma": "ey",
+      "ipa": "/eɥ/",
+      "variants": [
+        {
+          "ipa": "/eɥ/"
+        },
+        {
+          "ipa": "[øɥ]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ey"
+    },
+    {
+      "id": "non/ey-3",
+      "lemma": "ey",
+      "ipa": "/eɥ/",
+      "variants": [
+        {
+          "ipa": "/eɥ/"
+        },
+        {
+          "ipa": "[øɥ]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ey"
+    },
+    {
+      "id": "non/fadir-1",
+      "lemma": "faðir",
+      "ipa": "/ˈfɑðɪr/",
+      "variants": [
+        {
+          "ipa": "/ˈfɑðɪr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:faðir"
+    },
+    {
+      "id": "non/falr-1",
+      "lemma": "falr",
+      "ipa": "/ˈfa.lr/",
+      "variants": [
+        {
+          "ipa": "/ˈfa.lr/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:falr"
+    },
+    {
+      "id": "non/falr-2",
+      "lemma": "falr",
+      "ipa": "/ˈfa.lr/",
+      "variants": [
+        {
+          "ipa": "/ˈfa.lr/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:falr"
+    },
+    {
+      "id": "non/feigr-1",
+      "lemma": "feigr",
+      "ipa": "/ˈfɛiɣr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈfɛiɣr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:feigr"
+    },
+    {
+      "id": "non/fiskr-1",
+      "lemma": "fiskr",
+      "ipa": "/ˈfiskr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈfiskr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fiskr"
+    },
+    {
+      "id": "non/fjall-1",
+      "lemma": "fjall",
+      "ipa": "/fjɑlː/",
+      "variants": [
+        {
+          "ipa": "/fjɑlː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fjall"
+    },
+    {
+      "id": "non/fjol-1",
+      "lemma": "fjǫl",
+      "ipa": "/ˈfjɔl/",
+      "variants": [
+        {
+          "ipa": "/ˈfjɔl/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fjǫl"
+    },
+    {
+      "id": "non/fjordr-1",
+      "lemma": "fjǫrðr",
+      "ipa": "/fjɒrdr̩/",
+      "variants": [
+        {
+          "ipa": "/fjɒrdr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fjǫrðr"
+    },
+    {
+      "id": "non/flekkr-1",
+      "lemma": "flekkr",
+      "ipa": "/flɛkːr̩/",
+      "variants": [
+        {
+          "ipa": "/flɛkːr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:flekkr"
+    },
+    {
+      "id": "non/flod-1",
+      "lemma": "flóð",
+      "ipa": "/ˈfloːð/",
+      "variants": [
+        {
+          "ipa": "/ˈfloːð/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:flóð"
+    },
+    {
+      "id": "non/fodr-2",
+      "lemma": "fóðr",
+      "ipa": "/ˈfoːðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈfoːðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fóðr"
+    },
+    {
+      "id": "non/folr-1",
+      "lemma": "fǫlr",
+      "ipa": "/ˈfɔlr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈfɔlr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fǫlr"
+    },
+    {
+      "id": "non/fraegr-2",
+      "lemma": "frægr",
+      "ipa": "/frɛːɣr/",
+      "variants": [
+        {
+          "ipa": "/frɛːɣr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:frægr"
+    },
+    {
+      "id": "non/frodr-1",
+      "lemma": "fróðr",
+      "ipa": "/ˈfroːðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈfroːðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fróðr"
+    },
+    {
+      "id": "non/galdr-1",
+      "lemma": "galdr",
+      "ipa": "/ˈɡaldr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɡaldr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:galdr"
+    },
+    {
+      "id": "non/galdramadr-1",
+      "lemma": "galdramaðr",
+      "ipa": "/ˈɡaldraˌmãðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɡaldraˌmãðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:galdramaðr"
+    },
+    {
+      "id": "non/gandr-1",
+      "lemma": "gandr",
+      "ipa": "/ˈɡandr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɡandr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:gandr"
+    },
+    {
+      "id": "non/gandr-2",
+      "lemma": "gandr",
+      "ipa": "/ˈɡandr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɡandr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:gandr"
+    },
+    {
+      "id": "non/ganga-1",
+      "lemma": "ganga",
+      "ipa": "/ˈɡɑ̃ŋɡɑ/",
+      "variants": [
+        {
+          "ipa": "/ˈɡɑ̃ŋɡɑ/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ganga"
+    },
+    {
+      "id": "non/gap-1",
+      "lemma": "gap",
+      "ipa": "/ˈɡɑp/",
+      "variants": [
+        {
+          "ipa": "/ˈɡɑp/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:gap"
+    },
+    {
+      "id": "non/gardr-1",
+      "lemma": "garðr",
+      "ipa": "/ˈɡɑrðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɡɑrðr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:garðr"
+    },
+    {
+      "id": "non/gas-1",
+      "lemma": "gás",
+      "ipa": "/ɡɒ̃ːs/",
+      "variants": [
+        {
+          "ipa": "/ɡɒ̃ːs/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:gás"
+    },
+    {
+      "id": "non/gefa-1",
+      "lemma": "gefa",
+      "ipa": "/ˈɡevɑ/",
+      "variants": [
+        {
+          "ipa": "/ˈɡevɑ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:gefa"
+    },
+    {
+      "id": "non/ginnungagap-1",
+      "lemma": "Ginnungagap",
+      "ipa": "/ ˈɡi.nːoŋ.ɡɑ.ˌɡɑp/",
+      "variants": [
+        {
+          "ipa": "/ ˈɡi.nːoŋ.ɡɑ.ˌɡɑp/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Ginnungagap"
+    },
+    {
+      "id": "non/gjof-1",
+      "lemma": "gjǫf",
+      "ipa": "/ˈɡjɔf/",
+      "variants": [
+        {
+          "ipa": "/ˈɡjɔf/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:gjǫf"
+    },
+    {
+      "id": "non/gly-1",
+      "lemma": "glý",
+      "ipa": "/ɡlyː/",
+      "variants": [
+        {
+          "ipa": "/ɡlyː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:glý"
+    },
+    {
+      "id": "non/god-1",
+      "lemma": "goð",
+      "ipa": "/ˈɡoð/",
+      "variants": [
+        {
+          "ipa": "/ˈɡoð/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:goð"
+    },
+    {
+      "id": "non/godr-1",
+      "lemma": "góðr",
+      "ipa": "/ˈɡoːðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɡoːðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:góðr"
+    },
+    {
+      "id": "non/grar-1",
+      "lemma": "grár",
+      "ipa": "/ɡrɑːr/",
+      "variants": [
+        {
+          "ipa": "/ɡrɑːr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:grár"
+    },
+    {
+      "id": "non/gras-1",
+      "lemma": "gras",
+      "ipa": "/ˈɡrɑs/",
+      "variants": [
+        {
+          "ipa": "/ˈɡrɑs/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:gras"
+    },
+    {
+      "id": "non/groa-1",
+      "lemma": "gróa",
+      "ipa": "/ˈɡroːɑ/",
+      "variants": [
+        {
+          "ipa": "/ˈɡroːɑ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:gróa"
+    },
+    {
+      "id": "non/groenland-1",
+      "lemma": "Grǿnland",
+      "ipa": "/ˈɡrø̃ːnˌland/",
+      "variants": [
+        {
+          "ipa": "/ˈɡrø̃ːnˌland/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Grǿnland"
+    },
+    {
+      "id": "non/groenn-2",
+      "lemma": "grǿnn",
+      "ipa": "/ɡrøːnː/",
+      "variants": [
+        {
+          "ipa": "/ɡrøːnː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:grǿnn"
+    },
+    {
+      "id": "non/groftr-1",
+      "lemma": "grǫftr",
+      "ipa": "/ˈɡrɒftr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɡrɒftr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:grǫftr"
+    },
+    {
+      "id": "non/grunnr-1",
+      "lemma": "grunnr",
+      "ipa": "/ˈɡrũn.nr/",
+      "variants": [
+        {
+          "ipa": "/ˈɡrũn.nr/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:grunnr"
+    },
+    {
+      "id": "non/gull-1",
+      "lemma": "gull",
+      "ipa": "/ˈɡulː/",
+      "variants": [
+        {
+          "ipa": "/ˈɡulː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:gull"
+    },
+    {
+      "id": "non/gulr-1",
+      "lemma": "gulr",
+      "ipa": "/ɡulr̩/",
+      "variants": [
+        {
+          "ipa": "/ɡulr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:gulr"
+    },
+    {
+      "id": "non/gydja-1",
+      "lemma": "gyðja",
+      "ipa": "/ˈɡyðja/",
+      "variants": [
+        {
+          "ipa": "/ˈɡyðja/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:gyðja"
+    },
+    {
+      "id": "non/haf-1",
+      "lemma": "haf",
+      "ipa": "/ˈhɑv/",
+      "variants": [
+        {
+          "ipa": "/ˈhɑv/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:haf"
+    },
+    {
+      "id": "non/hafa-1",
+      "lemma": "hafa",
+      "ipa": "/hɑ.vɑ ~ hɑ.βɑ/",
+      "variants": [
+        {
+          "ipa": "/hɑ.vɑ ~ hɑ.βɑ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hafa"
+    },
+    {
+      "id": "non/haka-1",
+      "lemma": "haka",
+      "ipa": "/ˈhaka/",
+      "variants": [
+        {
+          "ipa": "/ˈhaka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:haka"
+    },
+    {
+      "id": "non/hakarl-1",
+      "lemma": "hákarl",
+      "ipa": "/hɑ̃ːˌkarl/",
+      "variants": [
+        {
+          "ipa": "/hɑ̃ːˌkarl/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hákarl"
+    },
+    {
+      "id": "non/haust-1",
+      "lemma": "haust",
+      "ipa": "[hɒust]",
+      "variants": [
+        {
+          "ipa": "[hɒust]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:haust"
+    },
+    {
+      "id": "non/hedinn-1",
+      "lemma": "Héðinn",
+      "ipa": "/ˈheːðẽnː/",
+      "variants": [
+        {
+          "ipa": "/ˈheːðẽnː/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈheːðinː/",
+          "note": "13th century Old Norse"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Héðinn"
+    },
+    {
+      "id": "non/heimdallr-1",
+      "lemma": "Heimdallr",
+      "ipa": "/ˈhɛ̃ĩmˌdɑlːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈhɛ̃ĩmˌdɑlːr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Heimdallr"
+    },
+    {
+      "id": "non/heimr-1",
+      "lemma": "heimr",
+      "ipa": "/ˈhɛ̃ĩmr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈhɛ̃ĩmr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:heimr"
+    },
+    {
+      "id": "non/henda-1",
+      "lemma": "henda",
+      "ipa": "/ˈhenda/",
+      "variants": [
+        {
+          "ipa": "/ˈhenda/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:henda"
+    },
+    {
+      "id": "non/hervardr-1",
+      "lemma": "Hervarðr",
+      "ipa": "/ˈherˌwarðɹ̠̊˔/",
+      "variants": [
+        {
+          "ipa": "/ˈherˌwarðɹ̠̊˔/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈherˌvarðr/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Hervarðr"
+    },
+    {
+      "id": "non/hid-1",
+      "lemma": "híð",
+      "ipa": "/hiːð/",
+      "variants": [
+        {
+          "ipa": "/hiːð/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:híð"
+    },
+    {
+      "id": "non/hildr-1",
+      "lemma": "hildr",
+      "ipa": "[hildər]",
+      "variants": [
+        {
+          "ipa": "[hildər]"
+        },
+        {
+          "ipa": "[hildr̩]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hildr"
+    },
+    {
+      "id": "non/himinn-1",
+      "lemma": "himinn",
+      "ipa": "/ˈhĩmĩnː/",
+      "variants": [
+        {
+          "ipa": "/ˈhĩmĩnː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:himinn"
+    },
+    {
+      "id": "non/hjalt-1",
+      "lemma": "hjalt",
+      "ipa": "/hjɑlt/",
+      "variants": [
+        {
+          "ipa": "/hjɑlt/"
+        },
+        {
+          "ipa": "[çɑlt]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hjalt"
+    },
+    {
+      "id": "non/hjarrandi-1",
+      "lemma": "Hjarrandi",
+      "ipa": "/ˈhjarːandi/",
+      "variants": [
+        {
+          "ipa": "/ˈhjɑrːɑnde/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈhjarːandi/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Hjarrandi"
+    },
+    {
+      "id": "non/hljod-1",
+      "lemma": "hljóð",
+      "ipa": "/ˈl̥joːð/",
+      "variants": [
+        {
+          "ipa": "/ˈl̥joːð/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hljóð"
+    },
+    {
+      "id": "non/hljodr-1",
+      "lemma": "hljóðr",
+      "ipa": "/ˈl̥joːðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈl̥joːðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hljóðr"
+    },
+    {
+      "id": "non/hlyr-2",
+      "lemma": "hlýr",
+      "ipa": "/ˈhlyːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈhlyːr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hlýr"
+    },
+    {
+      "id": "non/hof-1",
+      "lemma": "hof",
+      "ipa": "/ˈhov/",
+      "variants": [
+        {
+          "ipa": "/ˈhov/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hof"
+    },
+    {
+      "id": "non/hogg-1",
+      "lemma": "hǫgg",
+      "ipa": "/ˈhɔɡː/",
+      "variants": [
+        {
+          "ipa": "/ˈhɔɡː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hǫgg"
+    },
+    {
+      "id": "non/holl-1",
+      "lemma": "hóll",
+      "ipa": "/hoːlː/",
+      "variants": [
+        {
+          "ipa": "/hoːlː/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hóll"
+    },
+    {
+      "id": "non/holl-2",
+      "lemma": "hǫll",
+      "ipa": "/ˈhɒlː/",
+      "variants": [
+        {
+          "ipa": "/ˈhɒlː/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hǫll"
+    },
+    {
+      "id": "non/hon-1",
+      "lemma": "hón",
+      "ipa": "/hɒ̃ːn/",
+      "variants": [
+        {
+          "ipa": "/hɒ̃ːn/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hón"
+    },
+    {
+      "id": "non/hond-1",
+      "lemma": "hǫnd",
+      "ipa": "/ˈhɒ̃nd/",
+      "variants": [
+        {
+          "ipa": "/ˈhɒ̃nd/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hǫnd"
+    },
+    {
+      "id": "non/horgr-1",
+      "lemma": "hǫrgr",
+      "ipa": "/ˈhɒrɣr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈhɒrɣr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hǫrgr"
+    },
+    {
+      "id": "non/hottr-1",
+      "lemma": "hǫttr",
+      "ipa": "/ˈhɒtːr̩/",
+      "variants": [
+        {
+          "ipa": "/hɒtːɹ̝/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈhɒtːr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hǫttr"
+    },
+    {
+      "id": "non/hrafn-1",
+      "lemma": "hrafn",
+      "ipa": "/r̥ɑvn/",
+      "variants": [
+        {
+          "ipa": "/r̥ɑvn/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hrafn"
+    },
+    {
+      "id": "non/hrodr-1",
+      "lemma": "hróðr",
+      "ipa": "/ˈr̥oːðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈr̥oːðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hróðr"
+    },
+    {
+      "id": "non/hundrad-1",
+      "lemma": "hundrað",
+      "ipa": "/ˈhũndrɑð/",
+      "variants": [
+        {
+          "ipa": "/ˈhũndrɑð/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hundrað"
+    },
+    {
+      "id": "non/hvitr-1",
+      "lemma": "hvítr",
+      "ipa": "/ʍiːtr̩/",
+      "variants": [
+        {
+          "ipa": "/ʍiːtr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hvítr"
+    },
+    {
+      "id": "non/hy-1",
+      "lemma": "hý",
+      "ipa": "/ˈhyː/",
+      "variants": [
+        {
+          "ipa": "/ˈhyː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hý"
+    },
+    {
+      "id": "non/ikorni-2",
+      "lemma": "íkorni",
+      "ipa": "/ˈiːkornɪ̃/",
+      "variants": [
+        {
+          "ipa": "/ˈiːkornɪ̃/",
+          "note": "9th century West Norse, 12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:íkorni"
+    },
+    {
+      "id": "non/island-1",
+      "lemma": "Ísland",
+      "ipa": "/ˈiːsˌland/",
+      "variants": [
+        {
+          "ipa": "/ˈiːsˌland/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Ísland"
+    },
+    {
+      "id": "non/ividja-1",
+      "lemma": "íviðja",
+      "ipa": "/ˈĩːˌwið.jɑ/",
+      "variants": [
+        {
+          "ipa": "/ˈĩːˌwið.jɑ/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈiːˌvið.jɑ/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:íviðja"
+    },
+    {
+      "id": "non/jadarr-2",
+      "lemma": "jaðarr",
+      "ipa": "/ˈjɑðɑrː/",
+      "variants": [
+        {
+          "ipa": "/ˈjɑðɑrː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:jaðarr"
+    },
+    {
+      "id": "non/jaki-1",
+      "lemma": "jaki",
+      "ipa": "/ˈjaki/",
+      "variants": [
+        {
+          "ipa": "/ˈjaki/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:jaki"
+    },
+    {
+      "id": "non/jalmr-1",
+      "lemma": "jálmr",
+      "ipa": "/jɑːlmr/",
+      "variants": [
+        {
+          "ipa": "/jɑːlmr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:jálmr"
+    },
+    {
+      "id": "non/jord-1",
+      "lemma": "jǫrð",
+      "ipa": "/ˈjɒrð/",
+      "variants": [
+        {
+          "ipa": "/ˈjɒrð/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:jǫrð"
+    },
+    {
+      "id": "non/jotunn-1",
+      "lemma": "jǫtunn",
+      "ipa": "/ˈjɒ.tʊ̃nː/",
+      "variants": [
+        {
+          "ipa": "/ˈjɒ.tʊ̃nː/",
+          "note": "12th Century Icelandic"
+        },
+        {
+          "ipa": "/ˈjɔ.tunː/",
+          "note": "Textbook Old Norse"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:jǫtunn"
+    },
+    {
+      "id": "non/kaerr-1",
+      "lemma": "kærr",
+      "ipa": "/kɛːrː/",
+      "variants": [
+        {
+          "ipa": "/kɛːrː/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kærr"
+    },
+    {
+      "id": "non/kaka-1",
+      "lemma": "kaka",
+      "ipa": "/ˈkaka/",
+      "variants": [
+        {
+          "ipa": "/ˈkaka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kaka"
+    },
+    {
+      "id": "non/kalfi-1",
+      "lemma": "kalfi",
+      "ipa": "/ˈkɑlvɪ/",
+      "variants": [
+        {
+          "ipa": "/ˈkɑlvɪ/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kalfi"
+    },
+    {
+      "id": "non/kari-1",
+      "lemma": "Kári",
+      "ipa": "/ˈkaːri/",
+      "variants": [
+        {
+          "ipa": "/ˈkɒːre/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈkaːri/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Kári"
+    },
+    {
+      "id": "non/kaun-1",
+      "lemma": "kaun",
+      "ipa": "/ˈkɔun/",
+      "variants": [
+        {
+          "ipa": "/ˈkɔun/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kaun"
+    },
+    {
+      "id": "non/kjalki-1",
+      "lemma": "kjalki",
+      "ipa": "/ˈkjalki/",
+      "variants": [
+        {
+          "ipa": "/ˈkjalki/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kjalki"
+    },
+    {
+      "id": "non/kjolr-1",
+      "lemma": "kjǫlr",
+      "ipa": "/ˈkjɔlr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈkjɔlr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kjǫlr"
+    },
+    {
+      "id": "non/konungr-1",
+      "lemma": "konungr",
+      "ipa": "/ˈkonunɡr/",
+      "variants": [
+        {
+          "ipa": "/ˈkonunɡɹ̝/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "[ˈkʰõ.n̺ʊ̃ŋɡ̊ɹ̻̊˔]",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈkonunɡr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:konungr"
+    },
+    {
+      "id": "non/kottr-1",
+      "lemma": "kǫttr",
+      "ipa": "/ˈkɒtːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈkɒtːr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kǫttr"
+    },
+    {
+      "id": "non/kufa-1",
+      "lemma": "kúfa",
+      "ipa": "[ˈkʰuː(v)a]",
+      "variants": [
+        {
+          "ipa": "[ˈkʰuː(v)a]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kúfa"
+    },
+    {
+      "id": "non/kuga-1",
+      "lemma": "kúga",
+      "ipa": "/ˈkuːɣa/",
+      "variants": [
+        {
+          "ipa": "/ˈkuːɣa/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kúga"
+    },
+    {
+      "id": "non/kunnusta-1",
+      "lemma": "kunnusta",
+      "ipa": "/ˈkunːusta/",
+      "variants": [
+        {
+          "ipa": "/ˈkunːusta/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kunnusta"
+    },
+    {
+      "id": "non/kveld-1",
+      "lemma": "kveld",
+      "ipa": "/kwɛld/",
+      "variants": [
+        {
+          "ipa": "/kwɛld/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kveld"
+    },
+    {
+      "id": "non/kvi-1",
+      "lemma": "kví",
+      "ipa": "/ˈkwiː/",
+      "variants": [
+        {
+          "ipa": "/ˈkwiː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kví"
+    },
+    {
+      "id": "non/kvisl-1",
+      "lemma": "kvísl",
+      "ipa": "/ˈkwiːsl̩/",
+      "variants": [
+        {
+          "ipa": "/ˈkwiːsl̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kvísl"
+    },
+    {
+      "id": "non/kvol-1",
+      "lemma": "kvǫl",
+      "ipa": "/ˈkvɔl/",
+      "variants": [
+        {
+          "ipa": "/ˈkvɔl/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kvǫl"
+    },
+    {
+      "id": "non/kyr-1",
+      "lemma": "kýr",
+      "ipa": "/ˈkyːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈkyːr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kýr"
+    },
+    {
+      "id": "non/kyssiligr-1",
+      "lemma": "kyssiligr",
+      "ipa": "/ˈkysːiliɣr/",
+      "variants": [
+        {
+          "ipa": "/ˈkysːiliɣr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kyssiligr"
+    },
+    {
+      "id": "non/kytja-1",
+      "lemma": "kytja",
+      "ipa": "/ˈkytja/",
+      "variants": [
+        {
+          "ipa": "/ˈkytja/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kytja"
+    },
+    {
+      "id": "non/laeknishond-1",
+      "lemma": "læknishǫnd",
+      "ipa": "/ˈlɛːknɪ̃sˌhɒ̃nd/",
+      "variants": [
+        {
+          "ipa": "/ˈlɛːknɪ̃sˌhɒ̃nd/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:læknishǫnd"
+    },
+    {
+      "id": "non/laeviss-1",
+      "lemma": "lævíss",
+      "ipa": "/ˈlɛːˌwiːsː/",
+      "variants": [
+        {
+          "ipa": "/ˈlɛːˌwiːsː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lævíss"
+    },
+    {
+      "id": "non/laki-1",
+      "lemma": "laki",
+      "ipa": "/ˈlaki/",
+      "variants": [
+        {
+          "ipa": "/ˈlaki/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:laki"
+    },
+    {
+      "id": "non/lata-1",
+      "lemma": "láta",
+      "ipa": "/ˈlɑːtɑ/",
+      "variants": [
+        {
+          "ipa": "/ˈlɑːtɑ/",
+          "note": "12th century Icelandic"
+        },
+        {
+          "ipa": "/ˈlɒːta/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:láta"
+    },
+    {
+      "id": "non/laukr-1",
+      "lemma": "laukr",
+      "ipa": "/ˈlɑukr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈlɑukr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:laukr"
+    },
+    {
+      "id": "non/laun-1",
+      "lemma": "laun",
+      "ipa": "/ˈlɔun/",
+      "variants": [
+        {
+          "ipa": "/ˈlɔun/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:laun"
+    },
+    {
+      "id": "non/lid-1",
+      "lemma": "lið",
+      "ipa": "/ˈlið/",
+      "variants": [
+        {
+          "ipa": "/ˈlið/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lið"
+    },
+    {
+      "id": "non/lik-2",
+      "lemma": "lík",
+      "ipa": "/liːk/",
+      "variants": [
+        {
+          "ipa": "/liːk/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lík"
+    },
+    {
+      "id": "non/lik-3",
+      "lemma": "lík",
+      "ipa": "/liːk/",
+      "variants": [
+        {
+          "ipa": "/liːk/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lík"
+    },
+    {
+      "id": "non/lilja-1",
+      "lemma": "lilja",
+      "ipa": "/ˈlilja/",
+      "variants": [
+        {
+          "ipa": "/ˈlilja/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lilja"
+    },
+    {
+      "id": "non/lit-1",
+      "lemma": "lit",
+      "ipa": "/lit/",
+      "variants": [
+        {
+          "ipa": "/lit/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lit"
+    },
+    {
+      "id": "non/ljufr-1",
+      "lemma": "ljúfr",
+      "ipa": "/ˈljuːfr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈljuːfr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ljúfr"
+    },
+    {
+      "id": "non/logg-1",
+      "lemma": "lǫgg",
+      "ipa": "/ˈlɔɡː/",
+      "variants": [
+        {
+          "ipa": "/ˈlɔɡː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lǫgg"
+    },
+    {
+      "id": "non/loki-1",
+      "lemma": "Loki",
+      "ipa": "/ˈlo.kɪ/",
+      "variants": [
+        {
+          "ipa": "/ˈlo.kɪ/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Loki"
+    },
+    {
+      "id": "non/ludr-1",
+      "lemma": "lúðr",
+      "ipa": "/ˈluːðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈluːðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lúðr"
+    },
+    {
+      "id": "non/maka-1",
+      "lemma": "maka",
+      "ipa": "/ˈmaka/",
+      "variants": [
+        {
+          "ipa": "/ˈmaka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:maka"
+    },
+    {
+      "id": "non/maki-1",
+      "lemma": "maki",
+      "ipa": "/ˈmaki/",
+      "variants": [
+        {
+          "ipa": "/ˈmaki/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:maki"
+    },
+    {
+      "id": "non/makki-1",
+      "lemma": "makki",
+      "ipa": "/ˈmãkːi/",
+      "variants": [
+        {
+          "ipa": "/ˈmãkːi/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:makki"
+    },
+    {
+      "id": "non/megin-1",
+      "lemma": "megin",
+      "ipa": "/ˈmɛ̃ɣɪ̃n/",
+      "variants": [
+        {
+          "ipa": "/ˈmɛ̃ɣɪ̃n/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:megin"
+    },
+    {
+      "id": "non/miklagardr-1",
+      "lemma": "Miklagarðr",
+      "ipa": "/ˈmiklaˌɡarðr/",
+      "variants": [
+        {
+          "ipa": "/ˈmiklaˌɡarðr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Miklagarðr"
+    },
+    {
+      "id": "non/mjodr-1",
+      "lemma": "mjǫðr",
+      "ipa": "/mjɒðr/",
+      "variants": [
+        {
+          "ipa": "/mjɒðr/"
+        },
+        {
+          "ipa": "/mjɔðr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:mjǫðr"
+    },
+    {
+      "id": "non/mjol-1",
+      "lemma": "mjǫl",
+      "ipa": "/ˈmjɔl/",
+      "variants": [
+        {
+          "ipa": "/ˈmjɔl/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:mjǫl"
+    },
+    {
+      "id": "non/mjollnir-1",
+      "lemma": "Mjǫllnir",
+      "ipa": "/ˈmj̃ɔ̃lːnɪ̃r/",
+      "variants": [
+        {
+          "ipa": "/ˈmj̃ɔ̃lːnɪ̃r/",
+          "note": "12th century Icelandic"
+        },
+        {
+          "ipa": "/ˈmjɔlːnir/",
+          "note": "Textbook Old Norse"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Mjǫllnir"
+    },
+    {
+      "id": "non/mjot-1",
+      "lemma": "mjǫt",
+      "ipa": "/ˈmj̃ɒ̃t/",
+      "variants": [
+        {
+          "ipa": "/ˈmj̃ɒ̃t/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:mjǫt"
+    },
+    {
+      "id": "non/modr-2",
+      "lemma": "móðr",
+      "ipa": "/ˈmoːðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈmoːðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:móðr"
+    },
+    {
+      "id": "non/mogr-1",
+      "lemma": "mǫgr",
+      "ipa": "/ˈmɒɣr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈmɒɣr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:mǫgr"
+    },
+    {
+      "id": "non/mol-1",
+      "lemma": "mǫl",
+      "ipa": "/ˈmɔl/",
+      "variants": [
+        {
+          "ipa": "/ˈmɔl/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:mǫl"
+    },
+    {
+      "id": "non/mold-1",
+      "lemma": "mold",
+      "ipa": "/mõld/",
+      "variants": [
+        {
+          "ipa": "/mõld/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:mold"
+    },
+    {
+      "id": "non/molr-1",
+      "lemma": "mǫlr",
+      "ipa": "/ˈmɔlr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈmɔlr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:mǫlr"
+    },
+    {
+      "id": "non/mopurr-1",
+      "lemma": "mǫpurr",
+      "ipa": "/ˈmɔpurː/",
+      "variants": [
+        {
+          "ipa": "/ˈmɔpurː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:mǫpurr"
+    },
+    {
+      "id": "non/morginn-1",
+      "lemma": "morginn",
+      "ipa": "/ˈmõrɣɪ̃nː/",
+      "variants": [
+        {
+          "ipa": "/ˈmõrɣɪ̃nː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:morginn"
+    },
+    {
+      "id": "non/myki-1",
+      "lemma": "myki",
+      "ipa": "/ˈmỹkɪ/",
+      "variants": [
+        {
+          "ipa": "/ˈmỹkɪ/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:myki"
+    },
+    {
+      "id": "non/naddoddr-1",
+      "lemma": "Naddoddr",
+      "ipa": "/ˈnɑdː.odːɹ̠̊˔/",
+      "variants": [
+        {
+          "ipa": "/ˈnɑdː.odːɹ̠̊˔/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈnadː.odːr/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Naddoddr"
+    },
+    {
+      "id": "non/natt-1",
+      "lemma": "nátt",
+      "ipa": "/ˈnɑ̃ːtː/",
+      "variants": [
+        {
+          "ipa": "/ˈnɑ̃ːtː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:nátt"
+    },
+    {
+      "id": "non/naust-1",
+      "lemma": "naust",
+      "ipa": "[nɒ̃ũst]",
+      "variants": [
+        {
+          "ipa": "[nɒ̃ũst]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:naust"
+    },
+    {
+      "id": "non/nof-1",
+      "lemma": "nǫf",
+      "ipa": "/ˈnɔf/",
+      "variants": [
+        {
+          "ipa": "/ˈnɔf/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:nǫf"
+    },
+    {
+      "id": "non/nordmadr-1",
+      "lemma": "norðmaðr",
+      "ipa": "/ˈnõrðˌmɑ̃ðr/",
+      "variants": [
+        {
+          "ipa": "/ˈnõrðˌmɑ̃ðr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:norðmaðr"
+    },
+    {
+      "id": "non/nordr-1",
+      "lemma": "norðr",
+      "ipa": "/norðr/",
+      "variants": [
+        {
+          "ipa": "/norðr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:norðr"
+    },
+    {
+      "id": "non/nordr-2",
+      "lemma": "norðr",
+      "ipa": "/norðr/",
+      "variants": [
+        {
+          "ipa": "/norðr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:norðr"
+    },
+    {
+      "id": "non/nott-1",
+      "lemma": "nótt",
+      "ipa": "/ˈnoːtː/",
+      "variants": [
+        {
+          "ipa": "/ˈnoːtː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:nótt"
+    },
+    {
+      "id": "non/nott-2",
+      "lemma": "nǫ́tt",
+      "ipa": "/ˈnɒ̃ːtː/",
+      "variants": [
+        {
+          "ipa": "/ˈnɒ̃ːtː/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:nǫ́tt"
+    },
+    {
+      "id": "non/nyr-2",
+      "lemma": "nýr",
+      "ipa": "/ˈnỹːr/",
+      "variants": [
+        {
+          "ipa": "/ˈnyːr̩/"
+        },
+        {
+          "ipa": "/ˈnỹːr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:nýr"
+    },
+    {
+      "id": "non/odinn-1",
+      "lemma": "Óðinn",
+      "ipa": "/ˈoːðẽnː/",
+      "variants": [
+        {
+          "ipa": "/ˈoːðẽnː/",
+          "note": "9th century West Norse, 12th century Icelandic"
+        },
+        {
+          "ipa": "/ˈoːðinː/",
+          "note": "Textbook Old Norse"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Óðinn"
+    },
+    {
+      "id": "non/odr-1",
+      "lemma": "óðr",
+      "ipa": "/ˈoːðr̩/",
+      "variants": [
+        {
+          "ipa": "/oːðɹ̝/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈoːðr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:óðr"
+    },
+    {
+      "id": "non/odr-2",
+      "lemma": "óðr",
+      "ipa": "/ˈoːðr̩/",
+      "variants": [
+        {
+          "ipa": "/oːðɹ̝/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈoːðr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:óðr"
+    },
+    {
+      "id": "non/oedr-1",
+      "lemma": "œðr",
+      "ipa": "/ˈøːðr̩/",
+      "variants": [
+        {
+          "ipa": "/øːðɹ̝/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈøːðr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:œðr"
+    },
+    {
+      "id": "non/ol-1",
+      "lemma": "ǫl",
+      "ipa": "/ˈɔl/",
+      "variants": [
+        {
+          "ipa": "/ˈɔl/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ǫl"
+    },
+    {
+      "id": "non/olafr-1",
+      "lemma": "Óláfr",
+      "ipa": "/ˈɒ̃ːlæɪβɹ̝/",
+      "variants": [
+        {
+          "ipa": "/ˈɒ̃ːlæɪβɹ̝/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "[ˈɒ̃ː.læɪβ̥ɹ̻̊˔]",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈoːlɒːvr/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Óláfr"
+    },
+    {
+      "id": "non/old-1",
+      "lemma": "ǫld",
+      "ipa": "/ˈɒld/",
+      "variants": [
+        {
+          "ipa": "/ˈɒld/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈɒld/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ǫld"
+    },
+    {
+      "id": "non/olr-2",
+      "lemma": "ǫlr",
+      "ipa": "/ˈɔlr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈɔlr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ǫlr"
+    },
+    {
+      "id": "non/oslo-1",
+      "lemma": "Ósló",
+      "ipa": "[ˈoːs.loː]",
+      "variants": [
+        {
+          "ipa": "[ˈɒ̃ːs.loː]",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "[ˈoːs.loː]",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Ósló"
+    },
+    {
+      "id": "non/radsnjallr-1",
+      "lemma": "ráðsnjallr",
+      "ipa": "/ˈrɑːðˌsnj̃ɑ̃lːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈrɑːðˌsnj̃ɑ̃lːr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ráðsnjallr"
+    },
+    {
+      "id": "non/ragnarok-1",
+      "lemma": "ragnarǫk",
+      "ipa": "/ˈrɑɣ.nɑ̃ˌrɒk/",
+      "variants": [
+        {
+          "ipa": "/ˈrɑɣ.nɑ̃ˌrɒk/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ragnarǫk"
+    },
+    {
+      "id": "non/raka-1",
+      "lemma": "raka",
+      "ipa": "/ˈraka/",
+      "variants": [
+        {
+          "ipa": "/ˈraka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:raka"
+    },
+    {
+      "id": "non/rakki-1",
+      "lemma": "rakki",
+      "ipa": "/ˈrak.kɪ/",
+      "variants": [
+        {
+          "ipa": "/ˈrak.kɪ/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:rakki"
+    },
+    {
+      "id": "non/raudr-1",
+      "lemma": "rauðr",
+      "ipa": "/rɑuðr̩/",
+      "variants": [
+        {
+          "ipa": "/rɑuðr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:rauðr"
+    },
+    {
+      "id": "non/regin-1",
+      "lemma": "regin",
+      "ipa": "/ˈrɛɣɪ̃n/",
+      "variants": [
+        {
+          "ipa": "/ˈrɛɣɪ̃n/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:regin"
+    },
+    {
+      "id": "non/rin-1",
+      "lemma": "Rín",
+      "ipa": "/riːn/",
+      "variants": [
+        {
+          "ipa": "/riːn/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Rín"
+    },
+    {
+      "id": "non/rjodr-1",
+      "lemma": "rjóðr",
+      "ipa": "/ˈrjoːðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈrjoːðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:rjóðr"
+    },
+    {
+      "id": "non/rodr-1",
+      "lemma": "róðr",
+      "ipa": "/ˈroːðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈroːðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:róðr"
+    },
+    {
+      "id": "non/rok-1",
+      "lemma": "rǫk",
+      "ipa": "/ˈrɒk/",
+      "variants": [
+        {
+          "ipa": "/ˈrɒk/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:rǫk"
+    },
+    {
+      "id": "non/rokstoll-1",
+      "lemma": "rǫkstóll",
+      "ipa": "/ˈrɒkˌstoːlː/",
+      "variants": [
+        {
+          "ipa": "/ˈrɒkˌstoːlː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:rǫkstóll"
+    },
+    {
+      "id": "non/saer-1",
+      "lemma": "sær",
+      "ipa": "/ˈsɛːr/",
+      "variants": [
+        {
+          "ipa": "/ˈsɛːr/",
+          "note": "12th century Icelandic"
+        },
+        {
+          "ipa": "/ˈsæɾ/",
+          "note": "Old Norse, Reconstructed Pronunciation"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:sær"
+    },
+    {
+      "id": "non/saett-1",
+      "lemma": "sætt",
+      "ipa": "/ˈsɛːtː/",
+      "variants": [
+        {
+          "ipa": "/ˈsɛːtː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:sætt"
+    },
+    {
+      "id": "non/saka-1",
+      "lemma": "saka",
+      "ipa": "/ˈsaka/",
+      "variants": [
+        {
+          "ipa": "/ˈsaka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:saka"
+    },
+    {
+      "id": "non/salr-1",
+      "lemma": "salr",
+      "ipa": "/ˈsɑlr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈsɑlr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:salr"
+    },
+    {
+      "id": "non/saltr-1",
+      "lemma": "saltr",
+      "ipa": "/ˈsɑltr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈsɑltr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:saltr"
+    },
+    {
+      "id": "non/sandr-1",
+      "lemma": "sandr",
+      "ipa": "/ˈsɑ̃ndr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈsɑ̃ndr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:sandr"
+    },
+    {
+      "id": "non/seidkona-1",
+      "lemma": "seiðkona",
+      "ipa": "/ˈsɛiθˌkõnɑ̃/",
+      "variants": [
+        {
+          "ipa": "/ˈsɛiθˌkõnɑ̃/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:seiðkona"
+    },
+    {
+      "id": "non/seidmadr-1",
+      "lemma": "seiðmaðr",
+      "ipa": "/ˈsɛiðˌmɑ̃ðr/",
+      "variants": [
+        {
+          "ipa": "/ˈsɛiðˌmɑ̃ðr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:seiðmaðr"
+    },
+    {
+      "id": "non/seidr-1",
+      "lemma": "seiðr",
+      "ipa": "/ˈsɛiðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈsɛiðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:seiðr"
+    },
+    {
+      "id": "non/seidr-2",
+      "lemma": "seiðr",
+      "ipa": "/ˈsɛiðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈsɛiðr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:seiðr"
+    },
+    {
+      "id": "non/seimr-1",
+      "lemma": "seimr",
+      "ipa": "/ˈsɛ̃ĩmr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈsɛ̃ĩmr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:seimr"
+    },
+    {
+      "id": "non/sigrun-1",
+      "lemma": "sigrún",
+      "ipa": "/ˈsiɣˌrũːn/",
+      "variants": [
+        {
+          "ipa": "/ˈsiɣˌrũːn/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:sigrún"
+    },
+    {
+      "id": "non/sima-1",
+      "lemma": "síma",
+      "ipa": "/ˈsiːma/",
+      "variants": [
+        {
+          "ipa": "/ˈsiːma/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:síma"
+    },
+    {
+      "id": "non/sinfjotli-1",
+      "lemma": "Sinfjǫtli",
+      "ipa": "/ˈsin.ɸjɒtle/",
+      "variants": [
+        {
+          "ipa": "/ˈsin.ɸjɒtle/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈsin.fjøtli/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Sinfjǫtli"
+    },
+    {
+      "id": "non/skaka-1",
+      "lemma": "skaka",
+      "ipa": "/ˈskaka/",
+      "variants": [
+        {
+          "ipa": "/ˈskaka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:skaka"
+    },
+    {
+      "id": "non/skaney-1",
+      "lemma": "Skáney",
+      "ipa": "/ˈskɒːnøy̯/",
+      "variants": [
+        {
+          "ipa": "/ˈskɒːnøy̯/",
+          "note": "13th century Icelandic"
+        },
+        {
+          "ipa": "/ˈskɒːnɛy̯/",
+          "note": "13th century Icelandic; later"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Skáney"
+    },
+    {
+      "id": "non/skip-1",
+      "lemma": "skip",
+      "ipa": "/skip/",
+      "variants": [
+        {
+          "ipa": "/skip/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:skip"
+    },
+    {
+      "id": "non/skjoldr-1",
+      "lemma": "Skjǫldr",
+      "ipa": "/ˈskjɒldr̩/",
+      "variants": [
+        {
+          "ipa": "/skeɒ̯ldɹ̝/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "[s̠cøɵ̯lˠd̥ɹ̻̊˔]",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈskjɒldr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Skjǫldr"
+    },
+    {
+      "id": "non/skjoldr-2",
+      "lemma": "skjǫldr",
+      "ipa": "/ˈskjɒldr̩/",
+      "variants": [
+        {
+          "ipa": "/skeɒ̯ldɹ̝/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "[s̠cøɵ̯lˠd̥ɹ̻̊˔]",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈskjɒldr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:skjǫldr"
+    },
+    {
+      "id": "non/skjotr-1",
+      "lemma": "skjótr",
+      "ipa": "/ˈskjoːtr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈskjoːtr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:skjótr"
+    },
+    {
+      "id": "non/skraelingi-1",
+      "lemma": "skrælingi",
+      "ipa": "/ˈskrɛːlɪ̃ŋɡɪ/",
+      "variants": [
+        {
+          "ipa": "/ˈskrɛːlɪ̃ŋɡɪ/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:skrælingi"
+    },
+    {
+      "id": "non/skufr-1",
+      "lemma": "skúfr",
+      "ipa": "/ˈskuːfr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈskuːfr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:skúfr"
+    },
+    {
+      "id": "non/sky-1",
+      "lemma": "ský",
+      "ipa": "/ˈskyː/",
+      "variants": [
+        {
+          "ipa": "/ˈskyː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ský"
+    },
+    {
+      "id": "non/skyldr-1",
+      "lemma": "skyldr",
+      "ipa": "/ˈskyldr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈskyldr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:skyldr"
+    },
+    {
+      "id": "non/slita-1",
+      "lemma": "slíta",
+      "ipa": "/stliːta/",
+      "variants": [
+        {
+          "ipa": "/stliːta/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:slíta"
+    },
+    {
+      "id": "non/sloegr-1",
+      "lemma": "slǿgr",
+      "ipa": "/ˈsløːɣr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈsløːɣr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:slǿgr"
+    },
+    {
+      "id": "non/snaer-1",
+      "lemma": "snær",
+      "ipa": "/ˈsnɛ̃ːr/",
+      "variants": [
+        {
+          "ipa": "/ˈsnɛ̃ːr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:snær"
+    },
+    {
+      "id": "non/snjallr-1",
+      "lemma": "snjallr",
+      "ipa": "/ˈsnj̃ɑ̃lːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈsnj̃ɑ̃lːr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:snjallr"
+    },
+    {
+      "id": "non/sol-2",
+      "lemma": "sǫl",
+      "ipa": "/ˈsɔl/",
+      "variants": [
+        {
+          "ipa": "/ˈsɔl/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:sǫl"
+    },
+    {
+      "id": "non/spann-1",
+      "lemma": "spánn",
+      "ipa": "/ˈspɒ̃ːnː/",
+      "variants": [
+        {
+          "ipa": "/ˈspɒ̃ːnː/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:spánn"
+    },
+    {
+      "id": "non/spjall-1",
+      "lemma": "spjall",
+      "ipa": "/ˈspjɑlː/",
+      "variants": [
+        {
+          "ipa": "/ˈspjɑlː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:spjall"
+    },
+    {
+      "id": "non/spolr-1",
+      "lemma": "spǫlr",
+      "ipa": "/ˈspɔlr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈspɔlr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:spǫlr"
+    },
+    {
+      "id": "non/stadr-2",
+      "lemma": "staðr",
+      "ipa": "/ˈstɑðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈstɑðr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:staðr"
+    },
+    {
+      "id": "non/steinn-1",
+      "lemma": "steinn",
+      "ipa": "/ˈstɛ̃ĩnː/",
+      "variants": [
+        {
+          "ipa": "/ˈstɛ̃ĩnː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:steinn"
+    },
+    {
+      "id": "non/stjolr-1",
+      "lemma": "stjǫlr",
+      "ipa": "/ˈstjɔlr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈstjɔlr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:stjǫlr"
+    },
+    {
+      "id": "non/stoera-1",
+      "lemma": "stǿra",
+      "ipa": "/ˈstøːra/",
+      "variants": [
+        {
+          "ipa": "/ˈstøːra/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:stǿra"
+    },
+    {
+      "id": "non/stoll-1",
+      "lemma": "stóll",
+      "ipa": "/ˈstoːlː/",
+      "variants": [
+        {
+          "ipa": "/ˈstoːlː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:stóll"
+    },
+    {
+      "id": "non/stoll-2",
+      "lemma": "stóll",
+      "ipa": "/ˈstoːlː/",
+      "variants": [
+        {
+          "ipa": "/ˈstoːlː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:stóll"
+    },
+    {
+      "id": "non/stoll-3",
+      "lemma": "stóll",
+      "ipa": "/ˈstoːlː/",
+      "variants": [
+        {
+          "ipa": "/ˈstoːlː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:stóll"
+    },
+    {
+      "id": "non/stong-1",
+      "lemma": "stǫng",
+      "ipa": "/ˈstɒŋɡ/",
+      "variants": [
+        {
+          "ipa": "/ˈstɒŋɡ/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:stǫng"
+    },
+    {
+      "id": "non/stufr-1",
+      "lemma": "stúfr",
+      "ipa": "/ˈstuːfr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈstuːfr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:stúfr"
+    },
+    {
+      "id": "non/styrkr-1",
+      "lemma": "styrkr",
+      "ipa": "/ˈstyrkr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈstyrkr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:styrkr"
+    },
+    {
+      "id": "non/surr-1",
+      "lemma": "súrr",
+      "ipa": "/ˈsuːrː/",
+      "variants": [
+        {
+          "ipa": "/ˈsuːrː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:súrr"
+    },
+    {
+      "id": "non/svartr-1",
+      "lemma": "svartr",
+      "ipa": "/swartr̩/",
+      "variants": [
+        {
+          "ipa": "/swartr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:svartr"
+    },
+    {
+      "id": "non/syr-1",
+      "lemma": "sýr",
+      "ipa": "/ˈsyːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈsyːr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:sýr"
+    },
+    {
+      "id": "non/taka-1",
+      "lemma": "taka",
+      "ipa": "/ˈtaka/",
+      "variants": [
+        {
+          "ipa": "/ˈtaka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:taka"
+    },
+    {
+      "id": "non/taka-2",
+      "lemma": "taka",
+      "ipa": "/ˈtaka/",
+      "variants": [
+        {
+          "ipa": "/ˈtaka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:taka"
+    },
+    {
+      "id": "non/tal-1",
+      "lemma": "tal",
+      "ipa": "/ˈtɑl/",
+      "variants": [
+        {
+          "ipa": "/ˈtɑl/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:tal"
+    },
+    {
+      "id": "non/thau-1",
+      "lemma": "þau",
+      "ipa": "/θɑu̯/",
+      "variants": [
+        {
+          "ipa": "/θɑu̯/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:þau"
+    },
+    {
+      "id": "non/their-1",
+      "lemma": "þeir",
+      "ipa": "/θɛir/",
+      "variants": [
+        {
+          "ipa": "/θɛir/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:þeir"
+    },
+    {
+      "id": "non/ther-2",
+      "lemma": "þér",
+      "ipa": "/ˈθeːr/",
+      "variants": [
+        {
+          "ipa": "/ˈθeːr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:þér"
+    },
+    {
+      "id": "non/thidrekr-1",
+      "lemma": "Þiðrekr",
+      "ipa": "/ˈθiðrekr/",
+      "variants": [
+        {
+          "ipa": "/ˈθiðrekr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Þiðrekr"
+    },
+    {
+      "id": "non/thing-1",
+      "lemma": "þing",
+      "ipa": "/ˈθĩŋɡ/",
+      "variants": [
+        {
+          "ipa": "/ˈθĩŋɡ/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:þing"
+    },
+    {
+      "id": "non/thjalfi-1",
+      "lemma": "Þjalfi",
+      "ipa": "/ˈθjalvi/",
+      "variants": [
+        {
+          "ipa": "/ˈθeɑlβe/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈθjalvi/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Þjalfi"
+    },
+    {
+      "id": "non/thjofr-1",
+      "lemma": "þjófr",
+      "ipa": "/θjoːvr̩/",
+      "variants": [
+        {
+          "ipa": "/θe͜oːβɹ̝/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/θjoːvr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:þjófr"
+    },
+    {
+      "id": "non/thoka-1",
+      "lemma": "þoka",
+      "ipa": "/ˈθokɑ/",
+      "variants": [
+        {
+          "ipa": "/ˈθokɑ/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈθokɑ/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:þoka"
+    },
+    {
+      "id": "non/thorbjorg-1",
+      "lemma": "Þorbjǫrg",
+      "ipa": "/ˈθõr.bjɒrɡ/",
+      "variants": [
+        {
+          "ipa": "/ˈθõr.bjɒrɡ/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈθor.bjørɡ/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Þorbjǫrg"
+    },
+    {
+      "id": "non/throndheimr-1",
+      "lemma": "Þróndheimr",
+      "ipa": "/ˈθroːndˌhɛimr/",
+      "variants": [
+        {
+          "ipa": "/ˈθroːndˌhɛimr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Þróndheimr"
+    },
+    {
+      "id": "non/thu-1",
+      "lemma": "þú",
+      "ipa": "/θuː/",
+      "variants": [
+        {
+          "ipa": "/θuː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:þú"
+    },
+    {
+      "id": "non/thurfa-1",
+      "lemma": "þurfa",
+      "ipa": "/ˈθurva/",
+      "variants": [
+        {
+          "ipa": "/ˈθurva/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:þurfa"
+    },
+    {
+      "id": "non/thurs-1",
+      "lemma": "þurs",
+      "ipa": "/ˈθurs/",
+      "variants": [
+        {
+          "ipa": "/ˈθurs/",
+          "note": "9th century West Norse, 12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:þurs"
+    },
+    {
+      "id": "non/thvattr-1",
+      "lemma": "þváttr",
+      "ipa": "/θwɒːtːɹ̝/",
+      "variants": [
+        {
+          "ipa": "/θwɒːtːɹ̝/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈθvɒːtːr̩/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:þváttr"
+    },
+    {
+      "id": "non/thy-1",
+      "lemma": "þý",
+      "ipa": "/ˈθyː/",
+      "variants": [
+        {
+          "ipa": "/ˈθyː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:þý"
+    },
+    {
+      "id": "non/thydverskr-1",
+      "lemma": "þýðverskr",
+      "ipa": "/ˈθyːðwerskr̥/",
+      "variants": [
+        {
+          "ipa": "/ˈθyːðwerskr̥/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:þýðverskr"
+    },
+    {
+      "id": "non/thyzkr-1",
+      "lemma": "þýzkr",
+      "ipa": "/θyːtskr̩/",
+      "variants": [
+        {
+          "ipa": "/θyːtskr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:þýzkr"
+    },
+    {
+      "id": "non/tidr-1",
+      "lemma": "tíðr",
+      "ipa": "/ˈtiːðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈtiːðr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:tíðr"
+    },
+    {
+      "id": "non/tol-1",
+      "lemma": "tól",
+      "ipa": "/ˈtoːl/",
+      "variants": [
+        {
+          "ipa": "/ˈtoːl/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:tól"
+    },
+    {
+      "id": "non/trof-1",
+      "lemma": "trǫf",
+      "ipa": "/ˈtrɔf/",
+      "variants": [
+        {
+          "ipa": "/ˈtrɔf/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:trǫf"
+    },
+    {
+      "id": "non/tun-1",
+      "lemma": "tún",
+      "ipa": "/ˈtũːn/",
+      "variants": [
+        {
+          "ipa": "/ˈtũːn/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:tún"
+    },
+    {
+      "id": "non/tyr-1",
+      "lemma": "Týr",
+      "ipa": "[tyːr]",
+      "variants": [
+        {
+          "ipa": "[tyːr]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Týr"
+    },
+    {
+      "id": "non/tyr-2",
+      "lemma": "týr",
+      "ipa": "/ˈtyːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈtyːr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:týr"
+    },
+    {
+      "id": "non/uladztir-1",
+      "lemma": "Uladztir",
+      "ipa": "/ˈu.lɑdtsˌtɪr̩/",
+      "variants": [
+        {
+          "ipa": "/u.lɑdts.tiɹ̝/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈu.lɑdtsˌtɪr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Uladztir"
+    },
+    {
+      "id": "non/ulaztir-1",
+      "lemma": "Ulaztir",
+      "ipa": "/ˈu.lɑ̃tsˌtɪr/",
+      "variants": [
+        {
+          "ipa": "/ˈu.lɑ̃tsˌtɪr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Ulaztir"
+    },
+    {
+      "id": "non/ulfarr-1",
+      "lemma": "Ulfarr",
+      "ipa": "/ˈulvarː/",
+      "variants": [
+        {
+          "ipa": "/ˈulβɑrː/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈulvarː/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Ulfarr"
+    },
+    {
+      "id": "non/ungr-1",
+      "lemma": "ungr",
+      "ipa": "/ˈũŋɡr/",
+      "variants": [
+        {
+          "ipa": "/ˈũŋɡr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ungr"
+    },
+    {
+      "id": "non/unnr-1",
+      "lemma": "unnr",
+      "ipa": "/ˈũnːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈũnːr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:unnr"
+    },
+    {
+      "id": "non/uppsalir-1",
+      "lemma": "Uppsalir",
+      "ipa": "/ˈupːˌsa.lɪr/",
+      "variants": [
+        {
+          "ipa": "/ˈupːˌsa.lɪr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Uppsalir"
+    },
+    {
+      "id": "non/urr-1",
+      "lemma": "úrr",
+      "ipa": "/ˈuːrː/",
+      "variants": [
+        {
+          "ipa": "/ˈuːrː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:úrr"
+    },
+    {
+      "id": "non/vaengr-1",
+      "lemma": "vængr",
+      "ipa": "/ˈwɛ̃ːŋɡr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈwɛ̃ːŋɡr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vængr"
+    },
+    {
+      "id": "non/vaka-1",
+      "lemma": "vaka",
+      "ipa": "/ˈwaka/",
+      "variants": [
+        {
+          "ipa": "/ˈwaka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vaka"
+    },
+    {
+      "id": "non/vaka-2",
+      "lemma": "vaka",
+      "ipa": "/ˈwaka/",
+      "variants": [
+        {
+          "ipa": "/ˈwaka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vaka"
+    },
+    {
+      "id": "non/vaka-3",
+      "lemma": "vaka",
+      "ipa": "/ˈwaka/",
+      "variants": [
+        {
+          "ipa": "/ˈwaka/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vaka"
+    },
+    {
+      "id": "non/valholl-1",
+      "lemma": "Valhǫll",
+      "ipa": "/ˈwɑlˌhɒlː/",
+      "variants": [
+        {
+          "ipa": "/ˈwɑlˌhɒlː/",
+          "note": "12th century Icelandic"
+        },
+        {
+          "ipa": "/ˈvɑlˌhɒlː/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Valhǫll"
+    },
+    {
+      "id": "non/valkyrja-1",
+      "lemma": "valkyrja",
+      "ipa": "/ˈwɑlˌkyr.jɑ/",
+      "variants": [
+        {
+          "ipa": "/ˈwɑlˌkyr.jɑ/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:valkyrja"
+    },
+    {
+      "id": "non/valr-1",
+      "lemma": "valr",
+      "ipa": "/ˈwɑlr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈwɑlr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:valr"
+    },
+    {
+      "id": "non/valtr-1",
+      "lemma": "valtr",
+      "ipa": "/ˈwɑltr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈwɑltr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:valtr"
+    },
+    {
+      "id": "non/vana-1",
+      "lemma": "vána",
+      "ipa": "/ˈvaːna/",
+      "variants": [
+        {
+          "ipa": "/ˈvaːna/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vána"
+    },
+    {
+      "id": "non/vangr-1",
+      "lemma": "vangr",
+      "ipa": "/ˈwɑ̃ŋɡr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈwɑ̃ŋɡr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vangr"
+    },
+    {
+      "id": "non/vapnatak-1",
+      "lemma": "vápnatak",
+      "ipa": "/ˈwɑːp.nɑ̃ˌtɑk/",
+      "variants": [
+        {
+          "ipa": "/ˈwɑːp.nɑ̃ˌtɑk/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vápnatak"
+    },
+    {
+      "id": "non/vatn-1",
+      "lemma": "vatn",
+      "ipa": "/ˈwatn/",
+      "variants": [
+        {
+          "ipa": "/ˈwatn/",
+          "tags": [
+            "singular"
+          ]
+        },
+        {
+          "ipa": "/ˈwɑtn/",
+          "tags": [
+            "singular"
+          ]
+        },
+        {
+          "ipa": "/ˈwɒtn/",
+          "tags": [
+            "plural"
+          ]
+        },
+        {
+          "ipa": "/ˈwɔtn/",
+          "tags": [
+            "plural"
+          ]
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vatn"
+    },
+    {
+      "id": "non/vegr-1",
+      "lemma": "vegr",
+      "ipa": "/ˈweɣr/",
+      "variants": [
+        {
+          "ipa": "/ˈweɣr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vegr"
+    },
+    {
+      "id": "non/vegr-2",
+      "lemma": "vegr",
+      "ipa": "/ˈweɣr/",
+      "variants": [
+        {
+          "ipa": "/ˈweɣr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vegr"
+    },
+    {
+      "id": "non/ver-3",
+      "lemma": "vér",
+      "ipa": "/veːr/",
+      "variants": [
+        {
+          "ipa": "/veːr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vér"
+    },
+    {
+      "id": "non/vid-1",
+      "lemma": "við",
+      "ipa": "/wið/",
+      "variants": [
+        {
+          "ipa": "/wið/",
+          "note": "12th century Icelandic"
+        },
+        {
+          "ipa": "[wið]",
+          "note": "12th century Icelandic"
+        },
+        {
+          "ipa": "/wɪð/",
+          "note": "13th century Icelandic"
+        },
+        {
+          "ipa": "[wɪð]",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:við"
+    },
+    {
+      "id": "non/vid-2",
+      "lemma": "við",
+      "ipa": "/wið/",
+      "variants": [
+        {
+          "ipa": "/wið/",
+          "note": "12th century Icelandic"
+        },
+        {
+          "ipa": "[wið]",
+          "note": "12th century Icelandic"
+        },
+        {
+          "ipa": "/wɪð/",
+          "note": "13th century Icelandic"
+        },
+        {
+          "ipa": "[wɪð]",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:við"
+    },
+    {
+      "id": "non/vidr-1",
+      "lemma": "viðr",
+      "ipa": "/ˈwiðr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈwiðr̩/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:viðr"
+    },
+    {
+      "id": "non/vikingr-1",
+      "lemma": "víkingr",
+      "ipa": "/ˈwiːkinɡr/",
+      "variants": [
+        {
+          "ipa": "/ˈwiːkinɡɹ̝/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "[ˈwiː.cɪ̃ŋɡ̊ɹ̻̊˔]",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈwiːkinɡr/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:víkingr"
+    },
+    {
+      "id": "non/vild-1",
+      "lemma": "vild",
+      "ipa": "/ˈwild/",
+      "variants": [
+        {
+          "ipa": "/ˈwild/",
+          "note": "12th Century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vild"
+    },
+    {
+      "id": "non/vinland-1",
+      "lemma": "Vinland",
+      "ipa": "/ˈwinˌlɑnd/",
+      "variants": [
+        {
+          "ipa": "/ˈwinˌlɑnd/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Vinland"
+    },
+    {
+      "id": "non/vollr-1",
+      "lemma": "vǫllr",
+      "ipa": "/ˈvɒlːr̩/",
+      "variants": [
+        {
+          "ipa": "/wɒlːɹ̝/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈvɒlːr̩/",
+          "note": "12th century Icelandic"
+        },
+        {
+          "ipa": "/ˈvɔlːr̩/",
+          "note": "Textbook Old Norse"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vǫllr"
+    },
+    {
+      "id": "non/volr-1",
+      "lemma": "vǫlr",
+      "ipa": "/ˈvɔlr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈvɔlr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vǫlr"
+    },
+    {
+      "id": "non/volva-1",
+      "lemma": "vǫlva",
+      "ipa": "/ˈvɒl.va/",
+      "variants": [
+        {
+          "ipa": "/ˈwɒl.wa/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈvɒl.va/",
+          "note": "12th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:vǫlva"
+    },
+    {
+      "id": "non/yngvildr-1",
+      "lemma": "Yngvildr",
+      "ipa": "/ˈỹnɡ.wildr/",
+      "variants": [
+        {
+          "ipa": "/ˈỹnɡ.wildr/",
+          "tags": [
+            "Norse",
+            "West",
+            "obsolete"
+          ]
+        },
+        {
+          "ipa": "/ˈynɡ.vildr/",
+          "note": "13th century Icelandic"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Yngvildr"
+    },
+    {
+      "id": "non/yr-1",
+      "lemma": "ýr",
+      "ipa": "/ˈyːr̩/",
+      "variants": [
+        {
+          "ipa": "/ˈyːr̩/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ýr"
+    }
+  ]
+}

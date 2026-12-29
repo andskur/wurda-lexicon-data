@@ -20,4 +20,4 @@ jobs:
       checkout-siblings: "wurda-lexicon"
       lexicon-ref: "da40ed9d252d31db21d71775e2e29198861f26b4"
       schema-dir: "../wurda-lexicon/schemas"
-      validate-command: "python3 scripts/validate_name_elements.py && python3 scripts/validate_word_lists.py && python3 scripts/validate_old_frisian.py"
+      validate-command: "python3 scripts/validate_name_elements.py && python3 scripts/validate_word_lists.py && python3 scripts/validate_old_frisian.py && python3 scripts/validate_pronunciation.py"

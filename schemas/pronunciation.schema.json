@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Wurda Wiktionary Pronunciation Export",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format_version", "language", "licence", "source", "entries"],
+  "properties": {
+    "format_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "language": {
+      "type": "string",
+      "enum": ["gem-pro", "non", "got", "ang", "ofs"]
+    },
+    "licence": {
+      "type": "string",
+      "const": "CC BY-SA 4.0"
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "dump_date", "extracted", "extract", "extract_sha256"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "dump_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "extracted": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "extract": { "type": "string", "minLength": 1 },
+        "extract_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "lemma", "ipa", "variants", "source"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "lemma": { "type": "string", "minLength": 1 },
+          "ipa": { "type": "string", "minLength": 1 },
+          "variants": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["ipa"],
+              "properties": {
+                "ipa": { "type": "string", "minLength": 1 },
+                "tags": {
+                  "type": "array",
+                  "items": { "type": "string", "minLength": 1 }
+                },
+                "note": { "type": "string", "minLength": 1 }
+              }
+            }
+          },
+          "source": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

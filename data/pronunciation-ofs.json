@@ -1,0 +1,2353 @@
+{
+  "format_version": 1,
+  "language": "ofs",
+  "licence": "CC BY-SA 4.0",
+  "source": {
+    "name": "English Wiktionary via kaikki.org (wiktextract)",
+    "dump_date": "2026-10-01",
+    "extracted": "2026-10-30",
+    "extract": "kaikki.org-dictionary-OldFrisian-2026-10-30.jsonl.gz",
+    "extract_sha256": "19bde04a80458382ceaeb010933e4c33c81456f3521aded353184f0db38ab872"
+  },
+  "entries": [
+    {
+      "id": "ofs/afte-1",
+      "lemma": "āfte",
+      "ipa": "/ˈaːfte/",
+      "variants": [
+        {
+          "ipa": "/ˈaːfte/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:afte"
+    },
+    {
+      "id": "ofs/aga-1",
+      "lemma": "āga",
+      "ipa": "/ˈaːɣa/",
+      "variants": [
+        {
+          "ipa": "/ˈaːɣa/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:aga"
+    },
+    {
+      "id": "ofs/age-1",
+      "lemma": "āge",
+      "ipa": "/ˈaːɣe/",
+      "variants": [
+        {
+          "ipa": "/ˈaːɣe/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:age"
+    },
+    {
+      "id": "ofs/ain-1",
+      "lemma": "āin",
+      "ipa": "/ˈaːi̯n/",
+      "variants": [
+        {
+          "ipa": "/ˈaːi̯n/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ain"
+    },
+    {
+      "id": "ofs/ak-1",
+      "lemma": "āk",
+      "ipa": "/ˈaːk/",
+      "variants": [
+        {
+          "ipa": "/ˈaːk/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ak"
+    },
+    {
+      "id": "ofs/an-1",
+      "lemma": "ān",
+      "ipa": "/ˈaːn/",
+      "variants": [
+        {
+          "ipa": "/ˈaːn/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:an"
+    },
+    {
+      "id": "ofs/ang-1",
+      "lemma": "āng",
+      "ipa": "/ˈaːŋ/",
+      "variants": [
+        {
+          "ipa": "/ˈaːŋ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ang"
+    },
+    {
+      "id": "ofs/anich-1",
+      "lemma": "ānich",
+      "ipa": "/ˈaːniχ/",
+      "variants": [
+        {
+          "ipa": "/ˈaːniχ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:anich"
+    },
+    {
+      "id": "ofs/anne-1",
+      "lemma": "ānne",
+      "ipa": "/ˈaːnːe/",
+      "variants": [
+        {
+          "ipa": "/ˈaːnːe/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:anne"
+    },
+    {
+      "id": "ofs/arist-1",
+      "lemma": "ārist",
+      "ipa": "/ˈaːrist/",
+      "variants": [
+        {
+          "ipa": "/ˈaːrist/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:arist"
+    },
+    {
+      "id": "ofs/arst-1",
+      "lemma": "ārst",
+      "ipa": "/ˈaːrst/",
+      "variants": [
+        {
+          "ipa": "/ˈaːrst/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:arst"
+    },
+    {
+      "id": "ofs/askia-1",
+      "lemma": "āskia",
+      "ipa": "/ˈaːskia/",
+      "variants": [
+        {
+          "ipa": "/ˈaːskia/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:askia"
+    },
+    {
+      "id": "ofs/athem-1",
+      "lemma": "āthem",
+      "ipa": "/ˈaːðem/",
+      "variants": [
+        {
+          "ipa": "/ˈaːðem/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:athem"
+    },
+    {
+      "id": "ofs/athom-1",
+      "lemma": "āthom",
+      "ipa": "/ˈaːðom/",
+      "variants": [
+        {
+          "ipa": "/ˈaːðom/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:athom"
+    },
+    {
+      "id": "ofs/aththa-1",
+      "lemma": "aththa",
+      "ipa": "/ˈaðːa/",
+      "variants": [
+        {
+          "ipa": "/ˈaðːa/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:aththa"
+    },
+    {
+      "id": "ofs/athum-1",
+      "lemma": "āthum",
+      "ipa": "/ˈaːðum/",
+      "variants": [
+        {
+          "ipa": "/ˈaːðum/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:athum"
+    },
+    {
+      "id": "ofs/bam-1",
+      "lemma": "bām",
+      "ipa": "/baːm/",
+      "variants": [
+        {
+          "ipa": "/baːm/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:bam"
+    },
+    {
+      "id": "ofs/bane-1",
+      "lemma": "bāne",
+      "ipa": "/ˈbaːne/",
+      "variants": [
+        {
+          "ipa": "/ˈbaːne/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:bane"
+    },
+    {
+      "id": "ofs/ben-1",
+      "lemma": "bēn",
+      "ipa": "/ˈbeːn/",
+      "variants": [
+        {
+          "ipa": "/ˈbeːn/"
+        },
+        {
+          "ipa": "[ˈbɛːn]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ben"
+    },
+    {
+      "id": "ofs/biada-1",
+      "lemma": "biāda",
+      "ipa": "/ˈbi̯aːda/",
+      "variants": [
+        {
+          "ipa": "/ˈbi̯aːda/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:biada"
+    },
+    {
+      "id": "ofs/biswera-1",
+      "lemma": "biswera",
+      "ipa": "[biˈswera]",
+      "variants": [
+        {
+          "ipa": "[biˈswera]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:biswera"
+    },
+    {
+      "id": "ofs/blod-1",
+      "lemma": "blōd",
+      "ipa": "[bloːd]",
+      "variants": [
+        {
+          "ipa": "[bloːd]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:blod"
+    },
+    {
+      "id": "ofs/boes-doer-1",
+      "lemma": "boes-doer",
+      "ipa": "/ˈboːsdoːr/",
+      "variants": [
+        {
+          "ipa": "/ˈboːsdoːr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:boes-doer"
+    },
+    {
+      "id": "ofs/bos-1",
+      "lemma": "bōs",
+      "ipa": "[boːs]",
+      "variants": [
+        {
+          "ipa": "[boːs]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:bos"
+    },
+    {
+      "id": "ofs/boste-1",
+      "lemma": "bōste",
+      "ipa": "/ˈboːste/",
+      "variants": [
+        {
+          "ipa": "/ˈboːste/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:boste"
+    },
+    {
+      "id": "ofs/brad-1",
+      "lemma": "brād",
+      "ipa": "/ˈbraːd/",
+      "variants": [
+        {
+          "ipa": "/ˈbraːd/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:brad"
+    },
+    {
+      "id": "ofs/bred-1",
+      "lemma": "brēd",
+      "ipa": "/ˈbreːd/",
+      "variants": [
+        {
+          "ipa": "/ˈbreːd/"
+        },
+        {
+          "ipa": "[ˈbrɛːd]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:bred"
+    },
+    {
+      "id": "ofs/brenga-1",
+      "lemma": "brenga",
+      "ipa": "[ˈbreŋɡa]",
+      "variants": [
+        {
+          "ipa": "[ˈbreŋɡa]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:brenga"
+    },
+    {
+      "id": "ofs/ded-1",
+      "lemma": "dēd",
+      "ipa": "/ˈdeːd/",
+      "variants": [
+        {
+          "ipa": "/ˈdeːd/"
+        },
+        {
+          "ipa": "[ˈdɛːd]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ded"
+    },
+    {
+      "id": "ofs/dwa-1",
+      "lemma": "dwā",
+      "ipa": "[dwaː]",
+      "variants": [
+        {
+          "ipa": "[dwaː]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:dwa"
+    },
+    {
+      "id": "ofs/een-1",
+      "lemma": "een",
+      "ipa": "/ˈeːn/",
+      "variants": [
+        {
+          "ipa": "/ˈeːn/"
+        },
+        {
+          "ipa": "[ˈɛːn]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:een"
+    },
+    {
+      "id": "ofs/een-2",
+      "lemma": "een",
+      "ipa": "/ˈeːn/",
+      "variants": [
+        {
+          "ipa": "/ˈeːn/"
+        },
+        {
+          "ipa": "[ˈɛːn]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:een"
+    },
+    {
+      "id": "ofs/efte-1",
+      "lemma": "ēfte",
+      "ipa": "/ˈeːfte/",
+      "variants": [
+        {
+          "ipa": "/ˈeːfte/"
+        },
+        {
+          "ipa": "[ˈɛːfte]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:efte"
+    },
+    {
+      "id": "ofs/ein-1",
+      "lemma": "ēin",
+      "ipa": "/ˈeːi̯n/",
+      "variants": [
+        {
+          "ipa": "/ˈeːi̯n/"
+        },
+        {
+          "ipa": "[ˈɛːɪ̯n]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ein"
+    },
+    {
+      "id": "ofs/en-1",
+      "lemma": "ēn",
+      "ipa": "/ˈeːn/",
+      "variants": [
+        {
+          "ipa": "/ˈeːn/"
+        },
+        {
+          "ipa": "[ˈɛːn]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:en"
+    },
+    {
+      "id": "ofs/en-2",
+      "lemma": "ēn",
+      "ipa": "/ˈeːn/",
+      "variants": [
+        {
+          "ipa": "/ˈeːn/"
+        },
+        {
+          "ipa": "[ˈɛːn]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:en"
+    },
+    {
+      "id": "ofs/eng-1",
+      "lemma": "ēng",
+      "ipa": "/ˈeːŋ/",
+      "variants": [
+        {
+          "ipa": "/ˈeːŋ/"
+        },
+        {
+          "ipa": "[ˈɛːŋ]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:eng"
+    },
+    {
+      "id": "ofs/enich-1",
+      "lemma": "ēnich",
+      "ipa": "/ˈeːniχ/",
+      "variants": [
+        {
+          "ipa": "/ˈeːniχ/"
+        },
+        {
+          "ipa": "[ˈɛːniχ]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:enich"
+    },
+    {
+      "id": "ofs/er-1",
+      "lemma": "ēr",
+      "ipa": "/ˈeːr/",
+      "variants": [
+        {
+          "ipa": "/ˈeːr/"
+        },
+        {
+          "ipa": "[ˈɛːr]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:er"
+    },
+    {
+      "id": "ofs/er-2",
+      "lemma": "ēr",
+      "ipa": "/ˈeːr/",
+      "variants": [
+        {
+          "ipa": "/ˈeːr/"
+        },
+        {
+          "ipa": "[ˈɛːr]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:er"
+    },
+    {
+      "id": "ofs/er-3",
+      "lemma": "ēr",
+      "ipa": "/ˈeːr/",
+      "variants": [
+        {
+          "ipa": "/ˈeːr/"
+        },
+        {
+          "ipa": "[ˈɛːr]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:er"
+    },
+    {
+      "id": "ofs/ere-1",
+      "lemma": "ēre",
+      "ipa": "/ˈeːre/",
+      "variants": [
+        {
+          "ipa": "/ˈeːre/"
+        },
+        {
+          "ipa": "[ˈɛːre]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ere"
+    },
+    {
+      "id": "ofs/erest-1",
+      "lemma": "ērest",
+      "ipa": "/ˈɛːrest/",
+      "variants": [
+        {
+          "ipa": "/ˈɛːrest/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:erest"
+    },
+    {
+      "id": "ofs/erm-1",
+      "lemma": "erm",
+      "ipa": "/ˈerm/",
+      "variants": [
+        {
+          "ipa": "/ˈerm/"
+        },
+        {
+          "ipa": "[ˈærm]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:erm"
+    },
+    {
+      "id": "ofs/erm-2",
+      "lemma": "erm",
+      "ipa": "/ˈerm/",
+      "variants": [
+        {
+          "ipa": "/ˈerm/"
+        },
+        {
+          "ipa": "[ˈærm]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:erm"
+    },
+    {
+      "id": "ofs/erost-1",
+      "lemma": "ērost",
+      "ipa": "/ˈɛːrost/",
+      "variants": [
+        {
+          "ipa": "/ˈɛːrost/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:erost"
+    },
+    {
+      "id": "ofs/erst-1",
+      "lemma": "ērst",
+      "ipa": "/ˈɛːrst/",
+      "variants": [
+        {
+          "ipa": "/ˈɛːrst/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:erst"
+    },
+    {
+      "id": "ofs/evest-1",
+      "lemma": "evēst",
+      "ipa": "/ˈefeːst/",
+      "variants": [
+        {
+          "ipa": "/ˈefeːst/"
+        },
+        {
+          "ipa": "/ˈeweːst/",
+          "tags": [
+            "Late-Old-Frisian"
+          ]
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:evest"
+    },
+    {
+      "id": "ofs/fa-1",
+      "lemma": "fā",
+      "ipa": "/ˈfaː/",
+      "variants": [
+        {
+          "ipa": "/ˈfaː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fa"
+    },
+    {
+      "id": "ofs/fach-1",
+      "lemma": "fāch",
+      "ipa": "/ˈfaːχ/",
+      "variants": [
+        {
+          "ipa": "/ˈfaːχ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fach"
+    },
+    {
+      "id": "ofs/fader-1",
+      "lemma": "fader",
+      "ipa": "/ˈfader/",
+      "variants": [
+        {
+          "ipa": "/ˈfader/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fader"
+    },
+    {
+      "id": "ofs/famne-1",
+      "lemma": "famne",
+      "ipa": "/ˈfamne/",
+      "variants": [
+        {
+          "ipa": "/ˈfamne/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:famne"
+    },
+    {
+      "id": "ofs/fat-1",
+      "lemma": "fat",
+      "ipa": "/ˈfat/",
+      "variants": [
+        {
+          "ipa": "/ˈfat/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fat"
+    },
+    {
+      "id": "ofs/feder-1",
+      "lemma": "feder",
+      "ipa": "/ˈfeder/",
+      "variants": [
+        {
+          "ipa": "/ˈfeder/"
+        },
+        {
+          "ipa": "[ˈfæder]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:feder"
+    },
+    {
+      "id": "ofs/feld-1",
+      "lemma": "feld",
+      "ipa": "/ˈfeld/",
+      "variants": [
+        {
+          "ipa": "/ˈfeld/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:feld"
+    },
+    {
+      "id": "ofs/femne-1",
+      "lemma": "fêmne",
+      "ipa": "/ˈfeːmne/",
+      "variants": [
+        {
+          "ipa": "/ˈfeːmne/"
+        },
+        {
+          "ipa": "[ˈfɛːmne]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:femne"
+    },
+    {
+      "id": "ofs/fif-1",
+      "lemma": "fīf",
+      "ipa": "/ˈfiːf/",
+      "variants": [
+        {
+          "ipa": "/ˈfiːf/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fif"
+    },
+    {
+      "id": "ofs/fiuwer-1",
+      "lemma": "fiūwer",
+      "ipa": "/ˈfi̯uːwer/",
+      "variants": [
+        {
+          "ipa": "/ˈfi̯uːwer/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fiuwer"
+    },
+    {
+      "id": "ofs/flask-1",
+      "lemma": "flāsk",
+      "ipa": "/ˈflaːsk/",
+      "variants": [
+        {
+          "ipa": "/ˈflaːsk/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:flask"
+    },
+    {
+      "id": "ofs/fon-1",
+      "lemma": "fon",
+      "ipa": "/ˈfon/",
+      "variants": [
+        {
+          "ipa": "/ˈfon/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:fon"
+    },
+    {
+      "id": "ofs/frase-1",
+      "lemma": "frāse",
+      "ipa": "/ˈfraːse/",
+      "variants": [
+        {
+          "ipa": "/ˈfraːse/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:frase"
+    },
+    {
+      "id": "ofs/gast-1",
+      "lemma": "gāst",
+      "ipa": "/ˈɡaːst/",
+      "variants": [
+        {
+          "ipa": "/ˈɡaːst/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:gast"
+    },
+    {
+      "id": "ofs/geia-1",
+      "lemma": "gēia",
+      "ipa": "[ˈɡɛː.ja]",
+      "variants": [
+        {
+          "ipa": "[ˈɡɛː.ja]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:geia"
+    },
+    {
+      "id": "ofs/gest-1",
+      "lemma": "gēst",
+      "ipa": "/ˈɡeːst/",
+      "variants": [
+        {
+          "ipa": "/ˈɡeːst/"
+        },
+        {
+          "ipa": "[ˈɡɛːst]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:gest"
+    },
+    {
+      "id": "ofs/god-1",
+      "lemma": "gōd",
+      "ipa": "[ɡoːd]",
+      "variants": [
+        {
+          "ipa": "[ɡoːd]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:god"
+    },
+    {
+      "id": "ofs/god-2",
+      "lemma": "god",
+      "ipa": "[ɡod]",
+      "variants": [
+        {
+          "ipa": "[ɡod]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:god"
+    },
+    {
+      "id": "ofs/ham-1",
+      "lemma": "hām",
+      "ipa": "/ˈhaːm/",
+      "variants": [
+        {
+          "ipa": "/ˈhaːm/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ham"
+    },
+    {
+      "id": "ofs/hand-1",
+      "lemma": "hand",
+      "ipa": "/ˈhand/",
+      "variants": [
+        {
+          "ipa": "/ˈhand/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hand"
+    },
+    {
+      "id": "ofs/har-1",
+      "lemma": "hār",
+      "ipa": "/ˈhaːr/",
+      "variants": [
+        {
+          "ipa": "/ˈhaːr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:har"
+    },
+    {
+      "id": "ofs/hel-1",
+      "lemma": "hēl",
+      "ipa": "/ˈheːl/",
+      "variants": [
+        {
+          "ipa": "/ˈheːl/"
+        },
+        {
+          "ipa": "[ˈhɛːl]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hel"
+    },
+    {
+      "id": "ofs/hela-1",
+      "lemma": "hēla",
+      "ipa": "/ˈheːla/",
+      "variants": [
+        {
+          "ipa": "/ˈheːla/"
+        },
+        {
+          "ipa": "[ˈheːla]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hela"
+    },
+    {
+      "id": "ofs/hela-2",
+      "lemma": "hēla",
+      "ipa": "/ˈheːla/",
+      "variants": [
+        {
+          "ipa": "/ˈheːla/"
+        },
+        {
+          "ipa": "[ˈhɛːla]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hela"
+    },
+    {
+      "id": "ofs/helich-1",
+      "lemma": "hēlich",
+      "ipa": "/ˈheːliχ/",
+      "variants": [
+        {
+          "ipa": "/ˈheːliχ/"
+        },
+        {
+          "ipa": "[ˈhɛːliχ]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:helich"
+    },
+    {
+      "id": "ofs/heligia-1",
+      "lemma": "hēligia",
+      "ipa": "[ˈheːliɣia]",
+      "variants": [
+        {
+          "ipa": "[ˈheːliɣia]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:heligia"
+    },
+    {
+      "id": "ofs/helpwunde-1",
+      "lemma": "helpwunde",
+      "ipa": "[ˈhelpwunde]",
+      "variants": [
+        {
+          "ipa": "[ˈhelpwunde]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:helpwunde"
+    },
+    {
+      "id": "ofs/hem-1",
+      "lemma": "hēm",
+      "ipa": "/ˈheːm/",
+      "variants": [
+        {
+          "ipa": "/ˈheːm/"
+        },
+        {
+          "ipa": "[ˈhɛːm]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hem"
+    },
+    {
+      "id": "ofs/her-1",
+      "lemma": "hēr",
+      "ipa": "/ˈheːr/",
+      "variants": [
+        {
+          "ipa": "/ˈheːr/"
+        },
+        {
+          "ipa": "[ˈhɛːr]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:her"
+    },
+    {
+      "id": "ofs/hera-1",
+      "lemma": "hēra",
+      "ipa": "/ˈherːa/",
+      "variants": [
+        {
+          "ipa": "/ˈherːa/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hera"
+    },
+    {
+      "id": "ofs/hera-2",
+      "lemma": "hēra",
+      "ipa": "/ˈhɛː.ra/",
+      "variants": [
+        {
+          "ipa": "/ˈhɛː.ra/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hera"
+    },
+    {
+      "id": "ofs/hi-1",
+      "lemma": "hī",
+      "ipa": "/ˈhiː/",
+      "variants": [
+        {
+          "ipa": "/ˈhiː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hi"
+    },
+    {
+      "id": "ofs/hof-1",
+      "lemma": "hof",
+      "ipa": "/ˈhof/",
+      "variants": [
+        {
+          "ipa": "/ˈhof/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hof"
+    },
+    {
+      "id": "ofs/hof-2",
+      "lemma": "hōf",
+      "ipa": "/ˈhoːf/",
+      "variants": [
+        {
+          "ipa": "/ˈhoːf/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hof"
+    },
+    {
+      "id": "ofs/hona-1",
+      "lemma": "hona",
+      "ipa": "/ˈhona/",
+      "variants": [
+        {
+          "ipa": "/ˈhona/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hona"
+    },
+    {
+      "id": "ofs/hond-1",
+      "lemma": "hond",
+      "ipa": "/ˈhond/",
+      "variants": [
+        {
+          "ipa": "/ˈhond/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hond"
+    },
+    {
+      "id": "ofs/hrither-1",
+      "lemma": "hrīther",
+      "ipa": "/ˈhriːðer/",
+      "variants": [
+        {
+          "ipa": "/ˈhriːðer/"
+        },
+        {
+          "ipa": "/ˈriːðer/",
+          "tags": [
+            "Late-Old-Frisian"
+          ]
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hrither"
+    },
+    {
+      "id": "ofs/hwa-1",
+      "lemma": "hwā",
+      "ipa": "/ˈhwaː/",
+      "variants": [
+        {
+          "ipa": "/ˈhwaː/"
+        },
+        {
+          "ipa": "/ˈwaː/",
+          "tags": [
+            "Late-Old-Frisian"
+          ]
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hwa"
+    },
+    {
+      "id": "ofs/hwa-2",
+      "lemma": "hwā",
+      "ipa": "/ˈhwaː/",
+      "variants": [
+        {
+          "ipa": "/ˈhwaː/"
+        },
+        {
+          "ipa": "/ˈwaː/",
+          "tags": [
+            "Late-Old-Frisian"
+          ]
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:hwa"
+    },
+    {
+      "id": "ofs/ield-1",
+      "lemma": "ield",
+      "ipa": "/ˈjeld/",
+      "variants": [
+        {
+          "ipa": "/ˈjeld/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ield"
+    },
+    {
+      "id": "ofs/kap-1",
+      "lemma": "kāp",
+      "ipa": "/ˈkaːp/",
+      "variants": [
+        {
+          "ipa": "/ˈkaːp/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kap"
+    },
+    {
+      "id": "ofs/ken-1",
+      "lemma": "ken",
+      "ipa": "/ˈken/",
+      "variants": [
+        {
+          "ipa": "/ˈken/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ken"
+    },
+    {
+      "id": "ofs/ketha-1",
+      "lemma": "kētha",
+      "ipa": "/ˈkeːða/",
+      "variants": [
+        {
+          "ipa": "/ˈkeːða/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ketha"
+    },
+    {
+      "id": "ofs/klath-1",
+      "lemma": "klāth",
+      "ipa": "/ˈklaːθ/",
+      "variants": [
+        {
+          "ipa": "/ˈklaːθ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:klath"
+    },
+    {
+      "id": "ofs/kleth-1",
+      "lemma": "klēth",
+      "ipa": "/ˈkleːθ/",
+      "variants": [
+        {
+          "ipa": "/ˈkleːθ/"
+        },
+        {
+          "ipa": "[ˈklɛːθ]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kleth"
+    },
+    {
+      "id": "ofs/komp-1",
+      "lemma": "komp",
+      "ipa": "/ˈkomp/",
+      "variants": [
+        {
+          "ipa": "/ˈkomp/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:komp"
+    },
+    {
+      "id": "ofs/kuth-1",
+      "lemma": "kūth",
+      "ipa": "/ˈkuːθ/",
+      "variants": [
+        {
+          "ipa": "/ˈkuːθ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:kuth"
+    },
+    {
+      "id": "ofs/laf-1",
+      "lemma": "lāf",
+      "ipa": "/ˈlaːf/",
+      "variants": [
+        {
+          "ipa": "/ˈlaːf/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:laf"
+    },
+    {
+      "id": "ofs/lare-1",
+      "lemma": "lāre",
+      "ipa": "/ˈlaːre/",
+      "variants": [
+        {
+          "ipa": "/ˈlaːre/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lare"
+    },
+    {
+      "id": "ofs/lasta-1",
+      "lemma": "lāsta",
+      "ipa": "/ˈlaːsta/",
+      "variants": [
+        {
+          "ipa": "/ˈlaːsta/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lasta"
+    },
+    {
+      "id": "ofs/leda-1",
+      "lemma": "lēda",
+      "ipa": "/ˈleːda/",
+      "variants": [
+        {
+          "ipa": "/ˈleːda/"
+        },
+        {
+          "ipa": "[ˈlɛːda]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:leda"
+    },
+    {
+      "id": "ofs/lesa-1",
+      "lemma": "lēsa",
+      "ipa": "/ˈleːsa/",
+      "variants": [
+        {
+          "ipa": "/ˈleːsa/"
+        },
+        {
+          "ipa": "[ˈlɛːsa]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lesa"
+    },
+    {
+      "id": "ofs/lesta-1",
+      "lemma": "lēsta",
+      "ipa": "/ˈleːsta/",
+      "variants": [
+        {
+          "ipa": "/ˈleːsta/"
+        },
+        {
+          "ipa": "[ˈlɛːsta]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lesta"
+    },
+    {
+      "id": "ofs/liacht-1",
+      "lemma": "liācht",
+      "ipa": "/ˈli̯aːχt/",
+      "variants": [
+        {
+          "ipa": "/ˈli̯aːχt/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:liacht"
+    },
+    {
+      "id": "ofs/liaf-1",
+      "lemma": "liāf",
+      "ipa": "/ˈli̯aːf/",
+      "variants": [
+        {
+          "ipa": "/ˈli̯aːf/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:liaf"
+    },
+    {
+      "id": "ofs/lief-1",
+      "lemma": "liēf",
+      "ipa": "/ˈli̯ɛːf/",
+      "variants": [
+        {
+          "ipa": "/ˈli̯ɛːf/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lief"
+    },
+    {
+      "id": "ofs/lom-1",
+      "lemma": "lom",
+      "ipa": "/ˈlom/",
+      "variants": [
+        {
+          "ipa": "/ˈlom/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:lom"
+    },
+    {
+      "id": "ofs/long-1",
+      "lemma": "long",
+      "ipa": "/ˈloŋɡ/",
+      "variants": [
+        {
+          "ipa": "/ˈloŋɡ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:long"
+    },
+    {
+      "id": "ofs/mast-1",
+      "lemma": "māst",
+      "ipa": "/ˈmaːst/",
+      "variants": [
+        {
+          "ipa": "/ˈmaːst/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:mast"
+    },
+    {
+      "id": "ofs/master-1",
+      "lemma": "Māster",
+      "ipa": "/ˈmaːster/",
+      "variants": [
+        {
+          "ipa": "/ˈmaːster/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:Master"
+    },
+    {
+      "id": "ofs/master-2",
+      "lemma": "māster",
+      "ipa": "/ˈmaːster/",
+      "variants": [
+        {
+          "ipa": "/ˈmaːster/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:master"
+    },
+    {
+      "id": "ofs/mastere-1",
+      "lemma": "māstere",
+      "ipa": "/ˈmaːstere/",
+      "variants": [
+        {
+          "ipa": "/ˈmaːstere/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:mastere"
+    },
+    {
+      "id": "ofs/mester-1",
+      "lemma": "mēster",
+      "ipa": "/ˈmeːster/",
+      "variants": [
+        {
+          "ipa": "/ˈmeːster/"
+        },
+        {
+          "ipa": "[ˈmɛːster]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:mester"
+    },
+    {
+      "id": "ofs/mona-1",
+      "lemma": "môna",
+      "ipa": "/ˈmɔːna/",
+      "variants": [
+        {
+          "ipa": "/ˈmɔːna/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:mona"
+    },
+    {
+      "id": "ofs/monath-1",
+      "lemma": "mōnath",
+      "ipa": "/ˈmɔːnaθ/",
+      "variants": [
+        {
+          "ipa": "/ˈmɔːnaθ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:monath"
+    },
+    {
+      "id": "ofs/muth-1",
+      "lemma": "mūth",
+      "ipa": "/ˈmuːθ/",
+      "variants": [
+        {
+          "ipa": "/ˈmuːθ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:muth"
+    },
+    {
+      "id": "ofs/na-1",
+      "lemma": "nā",
+      "ipa": "/ˈnaː/",
+      "variants": [
+        {
+          "ipa": "/ˈnaː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:na"
+    },
+    {
+      "id": "ofs/na-2",
+      "lemma": "nā",
+      "ipa": "/ˈnaː/",
+      "variants": [
+        {
+          "ipa": "/ˈnaː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:na"
+    },
+    {
+      "id": "ofs/na-3",
+      "lemma": "nā",
+      "ipa": "/ˈnaː/",
+      "variants": [
+        {
+          "ipa": "/ˈnaː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:na"
+    },
+    {
+      "id": "ofs/nan-1",
+      "lemma": "nān",
+      "ipa": "/ˈnaːn/",
+      "variants": [
+        {
+          "ipa": "/ˈnaːn/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:nan"
+    },
+    {
+      "id": "ofs/nan-2",
+      "lemma": "nān",
+      "ipa": "/ˈnaːn/",
+      "variants": [
+        {
+          "ipa": "/ˈnaːn/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:nan"
+    },
+    {
+      "id": "ofs/ne-1",
+      "lemma": "ne",
+      "ipa": "/ne/",
+      "variants": [
+        {
+          "ipa": "/ne/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ne"
+    },
+    {
+      "id": "ofs/ne-2",
+      "lemma": "ne",
+      "ipa": "/ne/",
+      "variants": [
+        {
+          "ipa": "/ne/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ne"
+    },
+    {
+      "id": "ofs/ne-3",
+      "lemma": "ne",
+      "ipa": "/ne/",
+      "variants": [
+        {
+          "ipa": "/ne/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ne"
+    },
+    {
+      "id": "ofs/nei-1",
+      "lemma": "nēi",
+      "ipa": "/ˈneːi̯/",
+      "variants": [
+        {
+          "ipa": "/ˈneːi̯/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:nei"
+    },
+    {
+      "id": "ofs/nei-2",
+      "lemma": "nēi",
+      "ipa": "/ˈneːi̯/",
+      "variants": [
+        {
+          "ipa": "/ˈneːi̯/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:nei"
+    },
+    {
+      "id": "ofs/nen-1",
+      "lemma": "nēn",
+      "ipa": "/ˈneːn/",
+      "variants": [
+        {
+          "ipa": "/ˈneːn/"
+        },
+        {
+          "ipa": "[ˈnɛːn]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:nen"
+    },
+    {
+      "id": "ofs/nen-2",
+      "lemma": "nēn",
+      "ipa": "/ˈneːn/",
+      "variants": [
+        {
+          "ipa": "/ˈneːn/"
+        },
+        {
+          "ipa": "[ˈnɛːn]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:nen"
+    },
+    {
+      "id": "ofs/nera-1",
+      "lemma": "nera",
+      "ipa": "/ˈnera/",
+      "variants": [
+        {
+          "ipa": "/ˈnera/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:nera"
+    },
+    {
+      "id": "ofs/netha-1",
+      "lemma": "nētha",
+      "ipa": "/ˈneːða/",
+      "variants": [
+        {
+          "ipa": "/ˈneːða/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:netha"
+    },
+    {
+      "id": "ofs/noth-1",
+      "lemma": "nōth",
+      "ipa": "/ˈnoːθ/",
+      "variants": [
+        {
+          "ipa": "/ˈnoːθ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:noth"
+    },
+    {
+      "id": "ofs/on-1",
+      "lemma": "on",
+      "ipa": "/on/",
+      "variants": [
+        {
+          "ipa": "/on/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:on"
+    },
+    {
+      "id": "ofs/one-1",
+      "lemma": "ône",
+      "ipa": "/ˈɔːne/",
+      "variants": [
+        {
+          "ipa": "/ˈɔːne/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:one"
+    },
+    {
+      "id": "ofs/ongost-1",
+      "lemma": "ongost",
+      "ipa": "/ˈoŋɡost/",
+      "variants": [
+        {
+          "ipa": "/ˈoŋɡost/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:ongost"
+    },
+    {
+      "id": "ofs/or-1",
+      "lemma": "ōr",
+      "ipa": "/ˈoːr/",
+      "variants": [
+        {
+          "ipa": "/ˈoːr/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:or"
+    },
+    {
+      "id": "ofs/other-1",
+      "lemma": "ōther",
+      "ipa": "/ˈoːðer/",
+      "variants": [
+        {
+          "ipa": "/ˈoːðer/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:other"
+    },
+    {
+      "id": "ofs/pal-1",
+      "lemma": "pāl",
+      "ipa": "/ˈpaːl/",
+      "variants": [
+        {
+          "ipa": "/ˈpaːl/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:pal"
+    },
+    {
+      "id": "ofs/pel-1",
+      "lemma": "pēl",
+      "ipa": "/ˈpeːl/",
+      "variants": [
+        {
+          "ipa": "/ˈpeːl/"
+        },
+        {
+          "ipa": "[ˈpɛːl]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:pel"
+    },
+    {
+      "id": "ofs/rad-1",
+      "lemma": "rād",
+      "ipa": "/ˈraːd/",
+      "variants": [
+        {
+          "ipa": "/ˈraːd/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:rad"
+    },
+    {
+      "id": "ofs/rap-1",
+      "lemma": "rāp",
+      "ipa": "/ˈraːp/",
+      "variants": [
+        {
+          "ipa": "/ˈraːp/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:rap"
+    },
+    {
+      "id": "ofs/saver-1",
+      "lemma": "sāver",
+      "ipa": "/ˈsaːfer/",
+      "variants": [
+        {
+          "ipa": "/ˈsaːfer/"
+        },
+        {
+          "ipa": "/ˈsaːwer/",
+          "tags": [
+            "Late-Old-Frisian"
+          ]
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:saver"
+    },
+    {
+      "id": "ofs/se-1",
+      "lemma": "sê",
+      "ipa": "/sɛː/",
+      "variants": [
+        {
+          "ipa": "/sɛː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:se"
+    },
+    {
+      "id": "ofs/se-2",
+      "lemma": "se",
+      "ipa": "/se/",
+      "variants": [
+        {
+          "ipa": "/se/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:se"
+    },
+    {
+      "id": "ofs/seft-1",
+      "lemma": "sēft",
+      "ipa": "/ˈseːft/",
+      "variants": [
+        {
+          "ipa": "/ˈseːft/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:seft"
+    },
+    {
+      "id": "ofs/seft-2",
+      "lemma": "sēft",
+      "ipa": "/ˈseːft/",
+      "variants": [
+        {
+          "ipa": "/ˈseːft/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:seft"
+    },
+    {
+      "id": "ofs/sefte-1",
+      "lemma": "sēfte",
+      "ipa": "/ˈseːfte/",
+      "variants": [
+        {
+          "ipa": "/ˈseːfte/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:sefte"
+    },
+    {
+      "id": "ofs/sefte-2",
+      "lemma": "sēfte",
+      "ipa": "/ˈseːfte/",
+      "variants": [
+        {
+          "ipa": "/ˈseːfte/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:sefte"
+    },
+    {
+      "id": "ofs/serk-1",
+      "lemma": "serk",
+      "ipa": "/ˈserk/",
+      "variants": [
+        {
+          "ipa": "/ˈserk/"
+        },
+        {
+          "ipa": "[ˈsærk]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:serk"
+    },
+    {
+      "id": "ofs/setta-1",
+      "lemma": "setta",
+      "ipa": "/ˈsetːa/",
+      "variants": [
+        {
+          "ipa": "/ˈsetːa/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:setta"
+    },
+    {
+      "id": "ofs/sever-1",
+      "lemma": "sēver",
+      "ipa": "/ˈseːfer/",
+      "variants": [
+        {
+          "ipa": "/ˈseːfer/"
+        },
+        {
+          "ipa": "[ˈsɛːfer]"
+        },
+        {
+          "ipa": "/ˈseːwer/",
+          "tags": [
+            "Late-Old-Frisian"
+          ]
+        },
+        {
+          "ipa": "[ˈsɛːwer]",
+          "tags": [
+            "Late-Old-Frisian"
+          ]
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:sever"
+    },
+    {
+      "id": "ofs/siatha-1",
+      "lemma": "siātha",
+      "ipa": "[sjaːða]",
+      "variants": [
+        {
+          "ipa": "[sjaːða]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:siatha"
+    },
+    {
+      "id": "ofs/sith-1",
+      "lemma": "sīth",
+      "ipa": "/ˈsiːθ/",
+      "variants": [
+        {
+          "ipa": "/ˈsiːθ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:sith"
+    },
+    {
+      "id": "ofs/skeld-1",
+      "lemma": "skeld",
+      "ipa": "/ˈskeld/",
+      "variants": [
+        {
+          "ipa": "/ˈskeld/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:skeld"
+    },
+    {
+      "id": "ofs/skeld-2",
+      "lemma": "skeld",
+      "ipa": "/ˈskeld/",
+      "variants": [
+        {
+          "ipa": "/ˈskeld/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:skeld"
+    },
+    {
+      "id": "ofs/skelta-1",
+      "lemma": "skelta",
+      "ipa": "/ˈskelta/",
+      "variants": [
+        {
+          "ipa": "/ˈskelta/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:skelta"
+    },
+    {
+      "id": "ofs/skeltata-1",
+      "lemma": "skeltata",
+      "ipa": "/ˈskeltata/",
+      "variants": [
+        {
+          "ipa": "/ˈskeltata/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:skeltata"
+    },
+    {
+      "id": "ofs/skep-1",
+      "lemma": "skēp",
+      "ipa": "/ˈskeːp/",
+      "variants": [
+        {
+          "ipa": "/ˈskeːp/"
+        },
+        {
+          "ipa": "[ˈskɛːp]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:skep"
+    },
+    {
+      "id": "ofs/skild-1",
+      "lemma": "skild",
+      "ipa": "/ˈskild/",
+      "variants": [
+        {
+          "ipa": "/ˈskild/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:skild"
+    },
+    {
+      "id": "ofs/smel-1",
+      "lemma": "smel",
+      "ipa": "/ˈsmel/",
+      "variants": [
+        {
+          "ipa": "/ˈsmel/"
+        },
+        {
+          "ipa": "[ˈsmæl]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:smel"
+    },
+    {
+      "id": "ofs/son-1",
+      "lemma": "sōn",
+      "ipa": "/ˈsɔːn/",
+      "variants": [
+        {
+          "ipa": "/ˈsɔːn/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:son"
+    },
+    {
+      "id": "ofs/soth-1",
+      "lemma": "sōth",
+      "ipa": "/ˈsoːθ/",
+      "variants": [
+        {
+          "ipa": "/ˈsoːθ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:soth"
+    },
+    {
+      "id": "ofs/stef-1",
+      "lemma": "stef",
+      "ipa": "/ˈstef/",
+      "variants": [
+        {
+          "ipa": "/ˈstef/"
+        },
+        {
+          "ipa": "[ˈstæf]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:stef"
+    },
+    {
+      "id": "ofs/sten-1",
+      "lemma": "stēn",
+      "ipa": "/stɛːn/",
+      "variants": [
+        {
+          "ipa": "/stɛːn/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:sten"
+    },
+    {
+      "id": "ofs/sterk-1",
+      "lemma": "sterk",
+      "ipa": "/ˈsterk/",
+      "variants": [
+        {
+          "ipa": "/ˈsterk/"
+        },
+        {
+          "ipa": "[ˈstærk]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:sterk"
+    },
+    {
+      "id": "ofs/stith-1",
+      "lemma": "stīth",
+      "ipa": "/ˈstiːθ/",
+      "variants": [
+        {
+          "ipa": "/ˈstiːθ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:stith"
+    },
+    {
+      "id": "ofs/strete-1",
+      "lemma": "strēte",
+      "ipa": "/ˈstreːte/",
+      "variants": [
+        {
+          "ipa": "/ˈstreːte/"
+        },
+        {
+          "ipa": "[ˈstrɛːte]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:strete"
+    },
+    {
+      "id": "ofs/suth-1",
+      "lemma": "sūth",
+      "ipa": "/ˈsuːθ/",
+      "variants": [
+        {
+          "ipa": "/ˈsuːθ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:suth"
+    },
+    {
+      "id": "ofs/swera-1",
+      "lemma": "swera",
+      "ipa": "/ˈswera/",
+      "variants": [
+        {
+          "ipa": "/ˈswera/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:swera"
+    },
+    {
+      "id": "ofs/swithe-1",
+      "lemma": "swīthe",
+      "ipa": "/ˈswiːðe/",
+      "variants": [
+        {
+          "ipa": "/ˈswiːðe/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:swithe"
+    },
+    {
+      "id": "ofs/taker-1",
+      "lemma": "tāker",
+      "ipa": "/ˈtaːker/",
+      "variants": [
+        {
+          "ipa": "/ˈtaːker/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:taker"
+    },
+    {
+      "id": "ofs/tane-1",
+      "lemma": "tāne",
+      "ipa": "/ˈtaːne/",
+      "variants": [
+        {
+          "ipa": "/ˈtaːne/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:tane"
+    },
+    {
+      "id": "ofs/thek-1",
+      "lemma": "thek",
+      "ipa": "/ˈθek/",
+      "variants": [
+        {
+          "ipa": "/ˈθek/"
+        },
+        {
+          "ipa": "[ˈθæk]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:thek"
+    },
+    {
+      "id": "ofs/therm-1",
+      "lemma": "therm",
+      "ipa": "/θerm/",
+      "variants": [
+        {
+          "ipa": "/θerm/"
+        },
+        {
+          "ipa": "[ðerm]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:therm"
+    },
+    {
+      "id": "ofs/thiaf-1",
+      "lemma": "thiāf",
+      "ipa": "/ˈθi̯aːf/",
+      "variants": [
+        {
+          "ipa": "/ˈθi̯aːf/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:thiaf"
+    },
+    {
+      "id": "ofs/thiania-1",
+      "lemma": "thiānia",
+      "ipa": "[ˈθjaːnia]",
+      "variants": [
+        {
+          "ipa": "[ˈθjaːnia]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:thiania"
+    },
+    {
+      "id": "ofs/thochte-1",
+      "lemma": "thōchte",
+      "ipa": "/ˈθoːχte/",
+      "variants": [
+        {
+          "ipa": "/ˈθoːχte/"
+        },
+        {
+          "ipa": "/ˈθoχte/",
+          "tags": [
+            "Late-Old-Frisian"
+          ]
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:thochte"
+    },
+    {
+      "id": "ofs/thre-1",
+      "lemma": "thrē",
+      "ipa": "/ˈθreː/",
+      "variants": [
+        {
+          "ipa": "/ˈθreː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:thre"
+    },
+    {
+      "id": "ofs/thu-1",
+      "lemma": "thū",
+      "ipa": "/ˈθuː/",
+      "variants": [
+        {
+          "ipa": "/ˈθuː/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:thu"
+    },
+    {
+      "id": "ofs/thwong-1",
+      "lemma": "thwong",
+      "ipa": "/ˈθwoŋɡ/",
+      "variants": [
+        {
+          "ipa": "/ˈθwoŋɡ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:thwong"
+    },
+    {
+      "id": "ofs/tief-1",
+      "lemma": "tiēf",
+      "ipa": "/ˈti̯ɛːf/",
+      "variants": [
+        {
+          "ipa": "/ˈti̯ɛːf/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:tief"
+    },
+    {
+      "id": "ofs/toth-1",
+      "lemma": "tōth",
+      "ipa": "/ˈtoːθ/",
+      "variants": [
+        {
+          "ipa": "/ˈtoːθ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:toth"
+    },
+    {
+      "id": "ofs/trast-1",
+      "lemma": "trāst",
+      "ipa": "/ˈtraːst/",
+      "variants": [
+        {
+          "ipa": "/ˈtraːst/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:trast"
+    },
+    {
+      "id": "ofs/twen-1",
+      "lemma": "twēn",
+      "ipa": "/ˈtweːn/",
+      "variants": [
+        {
+          "ipa": "/ˈtweːn/"
+        },
+        {
+          "ipa": "[ˈtwɛːn]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:twen"
+    },
+    {
+      "id": "ofs/twene-1",
+      "lemma": "twēne",
+      "ipa": "/ˈtweːne/",
+      "variants": [
+        {
+          "ipa": "/ˈtweːne/"
+        },
+        {
+          "ipa": "[ˈtwɛːne]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:twene"
+    },
+    {
+      "id": "ofs/twer-1",
+      "lemma": "twēr",
+      "ipa": "/ˈtweːr/",
+      "variants": [
+        {
+          "ipa": "/ˈtweːr/"
+        },
+        {
+          "ipa": "[ˈtwɛːr]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:twer"
+    },
+    {
+      "id": "ofs/wach-1",
+      "lemma": "wach",
+      "ipa": "/ˈwaχ/",
+      "variants": [
+        {
+          "ipa": "/ˈwaχ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:wach"
+    },
+    {
+      "id": "ofs/wach-2",
+      "lemma": "wāch",
+      "ipa": "/ˈwaːχ/",
+      "variants": [
+        {
+          "ipa": "/ˈwaːχ/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:wach"
+    },
+    {
+      "id": "ofs/warld-1",
+      "lemma": "warld",
+      "ipa": "[warld]",
+      "variants": [
+        {
+          "ipa": "[warld]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:warld"
+    },
+    {
+      "id": "ofs/wasande-1",
+      "lemma": "wāsande",
+      "ipa": "/ˈwaːsande/",
+      "variants": [
+        {
+          "ipa": "/ˈwaːsande/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:wasande"
+    },
+    {
+      "id": "ofs/wein-1",
+      "lemma": "wein",
+      "ipa": "[ˈwei̯n]",
+      "variants": [
+        {
+          "ipa": "[ˈwei̯n]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:wein"
+    },
+    {
+      "id": "ofs/wena-1",
+      "lemma": "wena",
+      "ipa": "/ˈweːna/",
+      "variants": [
+        {
+          "ipa": "/ˈweːna/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:wena"
+    },
+    {
+      "id": "ofs/wesa-1",
+      "lemma": "wēsa",
+      "ipa": "/ˈweːsa/",
+      "variants": [
+        {
+          "ipa": "/ˈweːsa/"
+        },
+        {
+          "ipa": "[ˈwɛːsa]"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:wesa"
+    },
+    {
+      "id": "ofs/wesa-2",
+      "lemma": "wesa",
+      "ipa": "[weza]",
+      "variants": [
+        {
+          "ipa": "[weza]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:wesa"
+    },
+    {
+      "id": "ofs/wif-1",
+      "lemma": "wīf",
+      "ipa": "/wiːf/",
+      "variants": [
+        {
+          "ipa": "/wiːf/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:wif"
+    },
+    {
+      "id": "ofs/wrak-1",
+      "lemma": "wrāk",
+      "ipa": "/ˈwraːk/",
+      "variants": [
+        {
+          "ipa": "/ˈwraːk/"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:wrak"
+    },
+    {
+      "id": "ofs/wrald-1",
+      "lemma": "wrald",
+      "ipa": "[wrald]",
+      "variants": [
+        {
+          "ipa": "[wrald]",
+          "note": "13ᵗʰ CE"
+        }
+      ],
+      "source": "enwiktionary:2026-10-01:wrald"
+    }
+  ]
+}
