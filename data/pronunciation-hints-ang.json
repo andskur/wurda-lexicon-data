@@ -3,7 +3,7 @@
   "language": "ang",
   "stats": {
     "total_active": 34523,
-    "with_split": 12834,
+    "with_split": 12847,
     "with_dotted": 4224,
     "undotted_unresolved": 3121,
     "with_twin_macroned": 0,
@@ -15307,7 +15307,8 @@
     {
       "id": "ang/beaeftan-1",
       "lemma": "beæftan",
-      "pos": "adv"
+      "pos": "adv",
+      "split": "be+æftan"
     },
     {
       "id": "ang/beaeftan-2",
@@ -17053,8 +17054,8 @@
       "id": "ang/begangol-1",
       "lemma": "beġangol",
       "pos": "noun",
-      "split": "beġ+angol",
-      "dotted": "beġ+angol",
+      "split": "be+ġangol",
+      "dotted": "be+ġangol",
       "dot_source": "lemma"
     },
     {
@@ -17177,7 +17178,7 @@
       "id": "ang/beginnan-1",
       "lemma": "beġinnan",
       "pos": "verb",
-      "split": "beġ+innan"
+      "split": "be+ġinnan"
     },
     {
       "id": "ang/begleddian-1",
@@ -67047,12 +67048,14 @@
     {
       "id": "ang/geagen-1",
       "lemma": "ġeāgen",
-      "pos": "adj"
+      "pos": "adj",
+      "split": "ġe+āgen"
     },
     {
       "id": "ang/geagenung-1",
       "lemma": "ġeāgenung",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ġe+āgenung"
     },
     {
       "id": "ang/geagl-1",
@@ -67094,13 +67097,14 @@
     {
       "id": "ang/geagniend-1",
       "lemma": "ġeāgniend",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ġe+āgniend"
     },
     {
       "id": "ang/geagniendlic-1",
       "lemma": "ġeāgniendlīċ",
       "pos": "adj",
-      "split": "ġeāgniend+līċ"
+      "split": "ġe+āgniendlīċ"
     },
     {
       "id": "ang/geagnigendlic-1",
@@ -67320,12 +67324,14 @@
     {
       "id": "ang/geandbidung-1",
       "lemma": "ġeandbidung",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ġe+andbidung"
     },
     {
       "id": "ang/geandetnes-1",
       "lemma": "ġeandetnes",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ġe+andetnes"
     },
     {
       "id": "ang/geandettan-1",
@@ -67342,7 +67348,8 @@
     {
       "id": "ang/geandfenge-1",
       "lemma": "ġeandfenġe",
-      "pos": "adj"
+      "pos": "adj",
+      "split": "ġe+andfenġe"
     },
     {
       "id": "ang/geandspurnan-1",
@@ -67359,7 +67366,8 @@
     {
       "id": "ang/geandweard-1",
       "lemma": "ġeandweard",
-      "pos": "adj"
+      "pos": "adj",
+      "split": "ġe+andweard"
     },
     {
       "id": "ang/geandweardian-1",
@@ -67605,7 +67613,8 @@
     {
       "id": "ang/geardagas-1",
       "lemma": "ġeārdagas",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ġe+ārdagas"
     },
     {
       "id": "ang/geardagum-1",
@@ -67901,7 +67910,8 @@
     {
       "id": "ang/geatolic-1",
       "lemma": "ġeatolīċ",
-      "pos": "adj"
+      "pos": "adj",
+      "split": "ġe+atolīċ"
     },
     {
       "id": "ang/geattorr-1",
@@ -70217,7 +70227,8 @@
     {
       "id": "ang/geearnung-1",
       "lemma": "ġeearnung",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ġe+earnung"
     },
     {
       "id": "ang/geeastrian-1",
@@ -70404,7 +70415,8 @@
     {
       "id": "ang/geendung-1",
       "lemma": "ġeendung",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ġe+endung"
     },
     {
       "id": "ang/geenged-1",
@@ -75877,17 +75889,17 @@
       "id": "ang/geonlicung-1",
       "lemma": "geonlīcung",
       "pos": "noun",
-      "split": "geon+līcung",
-      "dotted": "ġeon+līcung",
-      "dot_source": "wiktionary",
+      "split": "ge+on+līcung",
+      "dotted": "ġe+on+līcung",
+      "dot_source": "hand-list",
       "undotted": true
     },
     {
       "id": "ang/geonofer-1",
       "lemma": "ġeonofer",
       "pos": "adv",
-      "split": "ġeon+ofer",
-      "dotted": "ġeon+ofer",
+      "split": "ġe+on+ofer",
+      "dotted": "ġe+on+ofer",
       "dot_source": "lemma"
     },
     {
@@ -76068,7 +76080,7 @@
       "id": "ang/geowine-1",
       "lemma": "ġeōwine",
       "pos": "noun",
-      "split": "ġeō+wine"
+      "split": "ġe+ōwine"
     },
     {
       "id": "ang/gepalmtwigian-1",
@@ -79962,7 +79974,8 @@
       "id": "ang/geunmiht-1",
       "lemma": "ġeunmiht",
       "pos": "adj",
-      "dotted": "ġeunmiht",
+      "split": "ġe+un+miht",
+      "dotted": "ġe+un+miht",
       "dot_source": "lemma"
     },
     {
@@ -140140,8 +140153,8 @@
       "id": "ang/sceadwig-1",
       "lemma": "sceadwiġ",
       "pos": "adj",
-      "split": "scead+wiġ",
-      "dotted": "sċead+wiġ",
+      "split": "sceadw+iġ",
+      "dotted": "sċeadw+iġ",
       "dot_source": "mixed"
     },
     {

@@ -79,12 +79,38 @@ def main() -> int:
     for lem in ("fallinn", "enginn", "dróttinn", "umbreyta", "úfr", "óflunarmaðr", "úffúinn", "tiltala", "úróast"):
         assert_no_split(non, "non", lem, errors)
     assert_no_split(got, "got", "abiaþar", errors)
+    assert_split(got, "got", "þiudareiks", "þiuda+reiks", errors)
+    assert_split(ang, "ang", "beġinnan", "be+ġinnan", errors)
+    assert_split(ang, "ang", "beġangol", "be+ġangol", errors)
+    assert_split(ang, "ang", "beġbēam", "beġ+bēam", errors)
+    assert_split(ang, "ang", "geonlīcung", "ge+on+līcung", errors)
+    assert_split(ang, "ang", "sceadwiġ", "sceadw+iġ", errors)
+    assert_split(ang, "ang", "ġeendung", "ġe+endung", errors)
+    assert_split(ang, "ang", "ġeearnung", "ġe+earnung", errors)
+    assert_split(ang, "ang", "ġeandweard", "ġe+andweard", errors)
+    assert_split(ang, "ang", "ġeāgen", "ġe+āgen", errors)
+    assert_split(ang, "ang", "beæftan", "be+æftan", errors)
     for lem in (
         "kostia", "fergia", "gaten", "keiser", "schatting",
         "fadere", "festere", "haldere", "lageria", "bedelia", "wernia", "wissia",
         "krawel", "wigila", "wether", "mother",
+        "beteria", "gadursia", "slatere", "herened", "palmere",
     ):
         assert_no_split(ofs, "ofs", lem, errors)
+    assert_split(ofs, "ofs", "faderlik", "fader+lik", errors)
+    assert_split(ofs, "ofs", "hinderlik", "hinder+lik", errors)
+    assert_split(ofs, "ofs", "keiserlik", "keiser+lik", errors)
+    assert_split(ofs, "ofs", "kranklik", "krank+lik", errors)
+    assert_split(ofs, "ofs", "frowlik", "frow+lik", errors)
+    assert_split(ofs, "ofs", "langsum", "lang+sum", errors)
+    assert_split(ofs, "ofs", "husraf", "hus+raf", errors)
+    assert_split(ofs, "ofs", "noseben", "nose+ben", errors)
+    assert_split(ofs, "ofs", "skulderben", "skulder+ben", errors)
+    assert_split(ofs, "ofs", "wisdom", "wis+dom", errors)
+    assert_split(ofs, "ofs", "aindom", "ain+dom", errors)
+    assert_split(ofs, "ofs", "mūsfalle", "mūs+falle", errors)
+    assert_split(ofs, "ofs", "bernwedene", "bern+wedene", errors)
+    assert_split(ofs, "ofs", "ervemeithe", "erve+meithe", errors)
     assert_uncertain(non, "non", "fornyrðislag", errors)
 
     # Required clean splits

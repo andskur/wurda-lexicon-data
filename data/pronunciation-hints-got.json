@@ -3,7 +3,7 @@
   "language": "got",
   "stats": {
     "total_active": 3675,
-    "with_split": 600,
+    "with_split": 601,
     "with_dotted": 0,
     "undotted_unresolved": 0,
     "with_twin_macroned": 0,
@@ -15415,7 +15415,8 @@
     {
       "id": "got/thiudareiks-1",
       "lemma": "þiudareiks",
-      "pos": "name"
+      "pos": "name",
+      "split": "þiuda+reiks"
     },
     {
       "id": "got/thiudinassus-1",

@@ -71,14 +71,22 @@ SUFFIX_EXCLUDE_RIGHT = {
     "ofs": {
         "en", "er", "ia", "gia", "tia", "ing", "ting", "ser", "fa", "os", "is", "as", "an", "on",
         "ere", "ria", "lia", "nia", "sia", "ila", "wel", "her", "der", "ter", "ner", "ler",
+        "erlik", "serlik", "eria", "ursia", "tere", "ened", "mere",
     },
     "ang": {"en", "er", "ig", "iġ", "nes", "ness", "ing", "ung", "ed", "od", "an", "on", "um"},
     "gem-pro": {"þiz", "ingaz", "ungō", "janą", "ōną", "ēną", "aną"},
     "got": {"ins", "eis", "sa", "af", "in", "us", "du", "bi"},
 }
 
-OFS_ALLOWED_SHORT_RIGHT = {"hus", "hūs", "fot", "fōt", "bok", "bōk", "dag", "man", "mon", "rad", "rēd", "red", "lan", "land", "sē", "dōm", "hof", "hōf", "sperne"}
+OFS_ALLOWED_SHORT_RIGHT = {
+    "hus", "hūs", "fot", "fōt", "bok", "bōk", "dag", "man", "mon", "rad", "rēd", "red",
+    "lan", "land", "sē", "dōm", "dom", "hof", "hōf", "sperne",
+    "lik", "līk", "las", "lās", "los", "lōs", "sum", "ben", "bēn", "raf", "rāf",
+    "falle", "wedene", "meithe",
+}
 ANG_ALL_VOWELS = set("aeiouyæāēīōūȳǣ")
+# Short-diphthong lookalikes where be-/ġe- + vowel splits a root diphthong (ea/eo).
+ANG_DIPHTHONG_NEXT_VOWELS = set("ao")
 
 SHORT_STEMS = {
     "ang": {"sǣ", "ēa", "īe", "ā", "fē", "gē", "sē", "dō", "gā", "ōs", "īs", "ūr"},
@@ -95,7 +103,7 @@ ANG_NON_PREFIX_GE_ROOTS = {
     "gefan", "gerela", "gelagu",
 }
 
-# Verified non-affricate Old English /gg/ stems (Campbell 1959, sec. 427; Hogg 1992, sec. 7.16).
+# Verified non-affricate Old English /gg/ stems (Campbell 1959, sec. 439; Hogg 1992, sec. 7.17-7.18).
 # Never given palatal dots.
 ANG_VELAR_GG_WORDS = {
     "docga",
@@ -123,6 +131,11 @@ ANG_NO_DOT_WORDS = {"beġānnes"}
 # Keep split strictly to the lemma's own letters (no added dots inside split).
 ANG_EXPLICIT_SPLITS = {
     "beġānnes": ("be+ġān+nes", None),
+    "beġinnan": ("be+ġinnan", None),
+    "beġangol": ("be+ġangol", None),
+    "beġbēam": ("beġ+bēam", None),
+    "geonlīcung": ("ge+on+līcung", "ġe+on+līcung"),
+    "sceadwiġ": ("sceadw+iġ", None),
     "blæcgymm": ("blæc+gymm", "blæc+ġymm"),
     "folcgetrum": ("folc+getrum", "folc+ġetrum"),
     "hrǣcgebræc": ("hrǣc+gebræc", "hrǣc+ġebræc"),
@@ -264,8 +277,22 @@ def _match_prefix_chain(
         rest = clean[len(pref):]
         if len(rest) < 3:
             continue
-        # Refuse OE nominal be-/ġe-/ge- before a vowel to avoid splitting ea/eo root diphthongs.
-        if lang == "ang" and not is_verb_mode and pref in ("be", "ġe", "ge") and rest[0] in ANG_ALL_VOWELS:
+        # Refuse OE nominal be-/ġe-/ge- before short a/o in short words (splits ea/eo root diphthongs).
+        if (
+            lang == "ang"
+            and not is_verb_mode
+            and pref in ("be", "ġe", "ge")
+            and rest[0] in ANG_DIPHTHONG_NEXT_VOWELS
+            and len(clean) <= 7
+        ):
+            continue
+        if (
+            lang == "ang"
+            and not is_verb_mode
+            and pref in ("be", "ġe", "ge")
+            and rest[0] in ANG_ALL_VOWELS
+            and len(rest) < 4
+        ):
             continue
         nested_matches: list[str] = []
         if allow_double:
@@ -426,6 +453,8 @@ def export_language(lang: str) -> dict:
     left_stems: set[str] = set()
     right_stems: set[str] = set()
 
+    got_name_left: set[str] = set()
+    got_name_right: set[str] = set()
     for r in rows:
         lem = nfc_lower(r["lemma"].lstrip("*"))
         p = norm_pos(r["pos"])
@@ -433,9 +462,13 @@ def export_language(lang: str) -> dict:
             if " " not in lem and "-" not in lem and "+" not in lem and len(lem) >= 3:
                 all_stems.add(lem)
         if is_usable_stem(lang, r["lemma"], r["pos"], for_right=False):
-            left_stems.add(lem)
+            if not (lang == "ang" and lem == "beġ"):
+                left_stems.add(lem)
         if is_usable_stem(lang, r["lemma"], r["pos"], for_right=True):
             right_stems.add(lem)
+        if lang == "got" and p in ("noun", "adj", "verb") and len(lem) >= 4 and " " not in lem and "-" not in lem:
+            got_name_left.add(lem)
+            got_name_right.add(lem)
 
     # For Old Frisian compounds, also index macron-stripped stems so unmacroned compounds
     # like stenhus / breidhus split cleanly and refuse instead of guessing short vowels.
@@ -457,7 +490,7 @@ def export_language(lang: str) -> dict:
     if lang == "ang":
         ang_dotted_map = build_undotted_to_dotted(rows)
         ang_undotted_all = {strip_dots(s) for s in all_stems}
-        ang_undotted_left = {strip_dots(s) for s in left_stems}
+        ang_undotted_left = {strip_dots(s) for s in left_stems if s != "beġ"}
         ang_undotted_right = {strip_dots(s) for s in right_stems}
 
     # Build POS-aware plain -> macroned twin index for Old Frisian.
@@ -532,8 +565,10 @@ def export_language(lang: str) -> dict:
                 elif uncertain:
                     uncertain_reason = "ambiguous nominal prefix split"
 
-        if split is None and not uncertain and not (lang == "got" and pos == "name") and clean not in PREFIX_EXCLUDE_WORDS.get(lang, set()):
-            if lang == "ang" and is_clark_hall:
+        if split is None and not uncertain and clean not in PREFIX_EXCLUDE_WORDS.get(lang, set()):
+            if lang == "got" and pos == "name":
+                split, uncertain = find_compound_split(lang, clean, got_name_left, got_name_right)
+            elif lang == "ang" and is_clark_hall:
                 raw_split, uncertain = find_compound_split(
                     lang, strip_dots(clean), ang_undotted_left, ang_undotted_right
                 )
