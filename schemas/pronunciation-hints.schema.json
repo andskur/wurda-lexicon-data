@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Wurda Pronunciation Word Hints",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format_version", "language", "stats", "entries"],
+  "properties": {
+    "format_version": { "type": "integer", "const": 1 },
+    "language": { "type": "string", "enum": ["gem-pro", "non", "got", "ang", "ofs"] },
+    "stats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "total_active",
+        "with_split",
+        "with_dotted",
+        "undotted_unresolved",
+        "with_twin_macroned",
+        "uncertain"
+      ],
+      "properties": {
+        "total_active": { "type": "integer", "minimum": 0 },
+        "with_split": { "type": "integer", "minimum": 0 },
+        "with_dotted": { "type": "integer", "minimum": 0 },
+        "undotted_unresolved": { "type": "integer", "minimum": 0 },
+        "with_twin_macroned": { "type": "integer", "minimum": 0 },
+        "uncertain": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "lemma", "pos"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "lemma": { "type": "string", "minLength": 1 },
+          "pos": { "type": "string", "enum": ["verb", "noun", "adj", "adv", "other"] },
+          "split": { "type": "string", "minLength": 1 },
+          "dotted": { "type": "string", "minLength": 1 },
+          "undotted": { "type": "boolean" },
+          "twin_macroned": { "type": "string", "minLength": 1 },
+          "uncertain": { "type": "boolean" },
+          "uncertain_reason": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}
