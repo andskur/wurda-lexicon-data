@@ -64,6 +64,20 @@ works:
     publisher: Cambridge University Press and Macmillan (text from Project Gutenberg no. 31543)
     kind: dictionary
     url: https://www.gutenberg.org/ebooks/31543
+  campbell-1959:
+    author: Alistair Campbell
+    title: Old English Grammar
+    year: 1959
+    publisher: Clarendon Press, Oxford
+    kind: grammar
+    url: https://global.oup.com/academic/product/old-english-grammar-9780198119432
+  hogg-1992:
+    author: Richard M. Hogg
+    title: "A Grammar of Old English, Volume 1: Phonology"
+    year: 1992
+    publisher: Blackwell, Oxford
+    kind: grammar
+    url: https://www.wiley.com/en-us/A+Grammar+of+Old+English%2C+Volume+1%3A+Phonology-p-9780631136798
   barnes-nion-1:
     author: Michael Barnes
     title: "A New Introduction to Old Norse: Part I: Grammar"

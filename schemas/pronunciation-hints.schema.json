@@ -36,13 +36,49 @@
         "properties": {
           "id": { "type": "string", "minLength": 1 },
           "lemma": { "type": "string", "minLength": 1 },
-          "pos": { "type": "string", "enum": ["verb", "noun", "adj", "adv", "other"] },
+          "pos": {
+            "type": "string",
+            "enum": [
+              "adj",
+              "adp",
+              "adv",
+              "article",
+              "cconj",
+              "conj",
+              "det",
+              "intj",
+              "name",
+              "noun",
+              "num",
+              "part",
+              "particle",
+              "prefix",
+              "prep",
+              "pron",
+              "suffix",
+              "verb",
+              "x"
+            ]
+          },
           "split": { "type": "string", "minLength": 1 },
           "dotted": { "type": "string", "minLength": 1 },
+          "dot_source": {
+            "type": "string",
+            "enum": ["wiktionary", "sc-rule", "hand-list", "mixed"]
+          },
           "undotted": { "type": "boolean" },
           "twin_macroned": { "type": "string", "minLength": 1 },
           "uncertain": { "type": "boolean" },
           "uncertain_reason": { "type": "string", "minLength": 1 }
+        },
+        "dependentRequired": {
+          "dotted": ["dot_source"],
+          "dot_source": ["dotted"]
+        },
+        "if": { "required": ["uncertain_reason"] },
+        "then": {
+          "required": ["uncertain"],
+          "properties": { "uncertain": { "const": true } }
         }
       }
     }

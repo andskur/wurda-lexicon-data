@@ -3,7 +3,7 @@
   "language": "got",
   "stats": {
     "total_active": 3675,
-    "with_split": 796,
+    "with_split": 602,
     "with_dotted": 0,
     "undotted_unresolved": 0,
     "with_twin_macroned": 0,
@@ -13,12 +13,12 @@
     {
       "id": "got/a-1",
       "lemma": "-a",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/a-2",
       "lemma": "-a",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/aba-1",
@@ -33,17 +33,17 @@
     {
       "id": "got/abeileni-1",
       "lemma": "abeilēni",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/abia-1",
       "lemma": "abia",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/abiathar-1",
       "lemma": "abiaþar",
-      "pos": "noun",
+      "pos": "name",
       "split": "abia+þar"
     },
     {
@@ -54,7 +54,7 @@
     {
       "id": "got/abraham-1",
       "lemma": "abraham",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/abrs-1",
@@ -64,17 +64,17 @@
     {
       "id": "got/adam-1",
       "lemma": "adam",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/addei-1",
       "lemma": "addei",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/adoneikam-1",
       "lemma": "adōneikam",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/af-1",
@@ -84,12 +84,12 @@
     {
       "id": "got/af-2",
       "lemma": "af",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/af-3",
       "lemma": "af-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/afagjan-1",
@@ -100,8 +100,7 @@
     {
       "id": "got/afaikan-1",
       "lemma": "afaikan",
-      "pos": "verb",
-      "split": "af+aikan"
+      "pos": "verb"
     },
     {
       "id": "got/afairzjan-1",
@@ -112,7 +111,7 @@
     {
       "id": "got/afar-1",
       "lemma": "afar",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/afara-1",
@@ -123,20 +122,17 @@
     {
       "id": "got/afardags-1",
       "lemma": "afardags",
-      "pos": "noun",
-      "split": "afar+dags"
+      "pos": "noun"
     },
     {
       "id": "got/afargaggan-1",
       "lemma": "afargaggan",
-      "pos": "verb",
-      "split": "af+argaggan"
+      "pos": "verb"
     },
     {
       "id": "got/afarlaistjan-1",
       "lemma": "afarlaistjan",
-      "pos": "verb",
-      "split": "af+arlaistjan"
+      "pos": "verb"
     },
     {
       "id": "got/afarsabbate-1",
@@ -146,8 +142,7 @@
     {
       "id": "got/afblindnan-1",
       "lemma": "afblindnan",
-      "pos": "verb",
-      "split": "af+blindnan"
+      "pos": "verb"
     },
     {
       "id": "got/afdailjan-1",
@@ -158,8 +153,7 @@
     {
       "id": "got/afdaubnan-1",
       "lemma": "afdaubnan",
-      "pos": "verb",
-      "split": "af+daubnan"
+      "pos": "verb"
     },
     {
       "id": "got/afdauthjan-1",
@@ -170,14 +164,12 @@
     {
       "id": "got/afdobnan-1",
       "lemma": "afdōbnan",
-      "pos": "verb",
-      "split": "af+dōbnan"
+      "pos": "verb"
     },
     {
       "id": "got/afdojan-1",
       "lemma": "afdōjan",
-      "pos": "verb",
-      "split": "af+dōjan"
+      "pos": "verb"
     },
     {
       "id": "got/afdomeins-1",
@@ -193,8 +185,7 @@
     {
       "id": "got/afdrausjan-1",
       "lemma": "afdrausjan",
-      "pos": "verb",
-      "split": "af+drausjan"
+      "pos": "verb"
     },
     {
       "id": "got/afdrugkja-1",
@@ -204,8 +195,7 @@
     {
       "id": "got/afdumbnan-1",
       "lemma": "afdumbnan",
-      "pos": "verb",
-      "split": "af+dumbnan"
+      "pos": "verb"
     },
     {
       "id": "got/afetja-1",
@@ -284,8 +274,7 @@
     {
       "id": "got/afhrisjan-1",
       "lemma": "afhrisjan",
-      "pos": "verb",
-      "split": "af+hrisjan"
+      "pos": "verb"
     },
     {
       "id": "got/afhugjan-1",
@@ -296,14 +285,12 @@
     {
       "id": "got/afhwapjan-1",
       "lemma": "afƕapjan",
-      "pos": "verb",
-      "split": "af+ƕapjan"
+      "pos": "verb"
     },
     {
       "id": "got/afhwapnan-1",
       "lemma": "afƕapnan",
-      "pos": "verb",
-      "split": "af+ƕapnan"
+      "pos": "verb"
     },
     {
       "id": "got/aflageins-1",
@@ -342,8 +329,7 @@
     {
       "id": "got/aflinnan-1",
       "lemma": "aflinnan",
-      "pos": "verb",
-      "split": "af+linnan"
+      "pos": "verb"
     },
     {
       "id": "got/afmaitan-1",
@@ -366,8 +352,7 @@
     {
       "id": "got/afmojan-1",
       "lemma": "afmōjan",
-      "pos": "verb",
-      "split": "af+mōjan"
+      "pos": "verb"
     },
     {
       "id": "got/afniman-1",
@@ -401,8 +386,7 @@
     {
       "id": "got/afskiuban-1",
       "lemma": "afskiuban",
-      "pos": "verb",
-      "split": "af+skiuban"
+      "pos": "verb"
     },
     {
       "id": "got/afslahan-1",
@@ -413,20 +397,17 @@
     {
       "id": "got/afslaupjan-1",
       "lemma": "afslaupjan",
-      "pos": "verb",
-      "split": "af+slaupjan"
+      "pos": "verb"
     },
     {
       "id": "got/afslauthjan-1",
       "lemma": "afslauþjan",
-      "pos": "verb",
-      "split": "af+slauþjan"
+      "pos": "verb"
     },
     {
       "id": "got/afslauthnan-1",
       "lemma": "afslauþnan",
-      "pos": "verb",
-      "split": "af+slauþnan"
+      "pos": "verb"
     },
     {
       "id": "got/afstandan-1",
@@ -449,8 +430,7 @@
     {
       "id": "got/afswaggwjan-1",
       "lemma": "afswaggwjan",
-      "pos": "verb",
-      "split": "af+swaggwjan"
+      "pos": "verb"
     },
     {
       "id": "got/afswairban-1",
@@ -476,8 +456,7 @@
     {
       "id": "got/aftaurnan-1",
       "lemma": "aftaurnan",
-      "pos": "verb",
-      "split": "af+taurnan"
+      "pos": "verb"
     },
     {
       "id": "got/afthaursjan-1",
@@ -636,12 +615,12 @@
     {
       "id": "got/ags-1",
       "lemma": "-ags",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/agustus-1",
       "lemma": "agustus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/aha-1",
@@ -661,7 +640,7 @@
     {
       "id": "got/aharon-1",
       "lemma": "aharōn",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/ahjan-1",
@@ -686,7 +665,7 @@
     {
       "id": "got/ahs-1",
       "lemma": "-ahs",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/ahs-2",
@@ -696,7 +675,7 @@
     {
       "id": "got/ahtau-1",
       "lemma": "ahtau",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/ahtaudogs-1",
@@ -711,7 +690,7 @@
     {
       "id": "got/ahtautehund-jah-fidwor-1",
       "lemma": "ahtautēhund jah fidwōr",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/ahtuda-1",
@@ -776,12 +755,12 @@
     {
       "id": "got/aileisabaith-1",
       "lemma": "aileisabaiþ",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/ailoe-1",
       "lemma": "ailōē",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "got/ainabaur-1",
@@ -826,32 +805,32 @@
     {
       "id": "got/ainhwarjizuh-1",
       "lemma": "ainƕarjizuh",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/ainhwatharuh-1",
       "lemma": "ainƕaþaruh",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/ainlif-1",
       "lemma": "ainlif",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/ains-1",
       "lemma": "-ains",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/ains-2",
       "lemma": "ains",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/ainshun-1",
       "lemma": "ainshun",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/aipiskaupei-1",
@@ -881,7 +860,7 @@
     {
       "id": "got/airastus-1",
       "lemma": "airastus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/airinon-1",
@@ -926,14 +905,12 @@
     {
       "id": "got/airtheins-1",
       "lemma": "airþeins",
-      "pos": "adj",
-      "split": "air+þeins"
+      "pos": "adj"
     },
     {
       "id": "got/airus-1",
       "lemma": "airus",
-      "pos": "noun",
-      "split": "air+us"
+      "pos": "noun"
     },
     {
       "id": "got/airzei-1",
@@ -973,7 +950,7 @@
     {
       "id": "got/aiththau-1",
       "lemma": "aiþþau",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/aiw-1",
@@ -1003,7 +980,7 @@
     {
       "id": "got/aiwareiks-1",
       "lemma": "aiwareiks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/aiweins-1",
@@ -1053,7 +1030,7 @@
     {
       "id": "got/aizor-1",
       "lemma": "aizōr",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/ajukduths-1",
@@ -1068,12 +1045,12 @@
     {
       "id": "got/ak-1",
       "lemma": "ak",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/akei-1",
       "lemma": "akei",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/akeit-1",
@@ -1113,7 +1090,7 @@
     {
       "id": "got/alaiksandrus-1",
       "lemma": "alaiksandrus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/alakjo-1",
@@ -1133,7 +1110,7 @@
     {
       "id": "got/alareiks-1",
       "lemma": "alareiks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/alatharba-1",
@@ -1178,12 +1155,12 @@
     {
       "id": "got/alja-1",
       "lemma": "alja",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/alja-2",
       "lemma": "alja",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/aljakuns-1",
@@ -1238,7 +1215,7 @@
     {
       "id": "got/aljis-1",
       "lemma": "aljis",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/allandjo-1",
@@ -1263,7 +1240,7 @@
     {
       "id": "got/alls-1",
       "lemma": "alls",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/allwaldands-1",
@@ -1283,7 +1260,7 @@
     {
       "id": "got/ameinadab-1",
       "lemma": "ameinadab",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/amen-1",
@@ -1298,17 +1275,17 @@
     {
       "id": "got/an-1",
       "lemma": "an",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "got/ana-1",
       "lemma": "ana",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/ana-2",
       "lemma": "ana-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/anaaukan-1",
@@ -1394,7 +1371,7 @@
       "id": "got/anainsakan-1",
       "lemma": "anainsakan",
       "pos": "verb",
-      "split": "ana+insakan"
+      "split": "ana+in+sakan"
     },
     {
       "id": "got/anakaurjan-1",
@@ -1467,8 +1444,7 @@
     {
       "id": "got/anamahts-1",
       "lemma": "anamahts",
-      "pos": "noun",
-      "split": "ana+mahts"
+      "pos": "noun"
     },
     {
       "id": "got/anameljan-1",
@@ -1506,8 +1482,7 @@
     {
       "id": "got/ananiujitha-1",
       "lemma": "ananiujiþa",
-      "pos": "noun",
-      "split": "ana+niujiþa"
+      "pos": "noun"
     },
     {
       "id": "got/anapraggan-1",
@@ -1603,8 +1578,7 @@
     {
       "id": "got/anawairths-1",
       "lemma": "anawairþs",
-      "pos": "adj",
-      "split": "ana+wairþs"
+      "pos": "adj"
     },
     {
       "id": "got/anawammjan-1",
@@ -1619,12 +1593,12 @@
     {
       "id": "got/and-1",
       "lemma": "and",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/and-2",
       "lemma": "and-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/andabauhts-1",
@@ -1832,7 +1806,7 @@
     {
       "id": "got/andizuh-1",
       "lemma": "andizuh",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/andletnan-1",
@@ -1854,7 +1828,7 @@
     {
       "id": "got/andraias-1",
       "lemma": "andraias",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/andrinnan-1",
@@ -1865,7 +1839,7 @@
     {
       "id": "got/ands-1",
       "lemma": "-ands",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/andsaihwan-1",
@@ -1942,13 +1916,12 @@
     {
       "id": "got/andwairthis-1",
       "lemma": "andwairþis",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/andwairths-1",
       "lemma": "andwairþs",
-      "pos": "adj",
-      "split": "and+wairþs"
+      "pos": "adj"
     },
     {
       "id": "got/andwasjan-1",
@@ -1964,7 +1937,7 @@
     {
       "id": "got/anna-1",
       "lemma": "anna",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/anno-1",
@@ -1989,13 +1962,12 @@
     {
       "id": "got/ansus-1",
       "lemma": "ansus",
-      "pos": "noun",
-      "split": "ans+us"
+      "pos": "noun"
     },
     {
       "id": "got/anthar-1",
       "lemma": "anþar",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/antharleikei-1",
@@ -2015,7 +1987,7 @@
     {
       "id": "got/antiaukia-1",
       "lemma": "antiaukia",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/apaustaulei-1",
@@ -2045,12 +2017,12 @@
     {
       "id": "got/arabia-1",
       "lemma": "arabia",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/aram-1",
       "lemma": "aram",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/arbaidjan-1",
@@ -2085,12 +2057,12 @@
     {
       "id": "got/areis-1",
       "lemma": "-āreis",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/arfaksad-1",
       "lemma": "arfaksad",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/arhwazna-1",
@@ -2165,7 +2137,7 @@
     {
       "id": "got/artaksairksus-1",
       "lemma": "artaksairksus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/arwjo-1",
@@ -2180,7 +2152,7 @@
     {
       "id": "got/asia-1",
       "lemma": "asia",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/asiluqairnus-1",
@@ -2195,7 +2167,7 @@
     {
       "id": "got/asna-1",
       "lemma": "-asna",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/asneis-1",
@@ -2210,7 +2182,7 @@
     {
       "id": "got/assus-1",
       "lemma": "-assus",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/astath-1",
@@ -2230,12 +2202,12 @@
     {
       "id": "got/at-1",
       "lemma": "at",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/at-2",
       "lemma": "at-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/atathni-1",
@@ -2293,7 +2265,7 @@
     {
       "id": "got/atha-1",
       "lemma": "aþa",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "got/athaban-1",
@@ -2322,7 +2294,7 @@
     {
       "id": "got/athalafuns-1",
       "lemma": "aþalafuns",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/athnam-1",
@@ -2332,7 +2304,7 @@
     {
       "id": "got/aththan-1",
       "lemma": "aþþan",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/atisk-1",
@@ -2560,7 +2532,7 @@
     {
       "id": "got/auk-2",
       "lemma": "auk",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/aukan-1",
@@ -2615,7 +2587,7 @@
     {
       "id": "got/auzandil-1",
       "lemma": "auzandil",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/awethi-1",
@@ -2675,7 +2647,7 @@
     {
       "id": "got/ba-1",
       "lemma": "-ba",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/badi-1",
@@ -2695,7 +2667,7 @@
     {
       "id": "got/bai-1",
       "lemma": "bai",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/baidjan-1",
@@ -2720,7 +2692,7 @@
     {
       "id": "got/bairauja-1",
       "lemma": "bairauja",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/bairgahei-1",
@@ -2770,7 +2742,7 @@
     {
       "id": "got/bajoths-1",
       "lemma": "bajōþs",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/balgs-1",
@@ -2880,7 +2852,7 @@
     {
       "id": "got/barnabas-1",
       "lemma": "barnabas",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/barnilo-1",
@@ -2905,7 +2877,7 @@
     {
       "id": "got/barthulomaius-1",
       "lemma": "barþulōmaius",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/barusnjan-1",
@@ -2925,7 +2897,7 @@
     {
       "id": "got/batwins-1",
       "lemma": "batwins",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/bauains-1",
@@ -2940,7 +2912,7 @@
     {
       "id": "got/bauanairgais-1",
       "lemma": "bauanairgais",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/baur-1",
@@ -3001,23 +2973,22 @@
     {
       "id": "got/bethlaihaim-1",
       "lemma": "bēþlaihaim",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/bi-1",
       "lemma": "bi",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/bi-2",
       "lemma": "bi-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/biabrjan-1",
       "lemma": "biabrjan",
-      "pos": "verb",
-      "split": "bi+abrjan"
+      "pos": "verb"
     },
     {
       "id": "got/biarbaidjan-1",
@@ -3061,8 +3032,7 @@
     {
       "id": "got/bidjan-1",
       "lemma": "bidjan",
-      "pos": "verb",
-      "split": "bi+djan"
+      "pos": "verb"
     },
     {
       "id": "got/bidjandansuth-1",
@@ -3093,8 +3063,7 @@
     {
       "id": "got/bifaihon-2",
       "lemma": "bifaihōn",
-      "pos": "verb",
-      "split": "bi+faihōn"
+      "pos": "verb"
     },
     {
       "id": "got/bifaihons-1",
@@ -3104,14 +3073,12 @@
     {
       "id": "got/bigairdan-1",
       "lemma": "bigairdan",
-      "pos": "verb",
-      "split": "bi+gairdan"
+      "pos": "verb"
     },
     {
       "id": "got/bigitan-1",
       "lemma": "bigitan",
-      "pos": "verb",
-      "split": "bi+gitan"
+      "pos": "verb"
     },
     {
       "id": "got/bigitats-1",
@@ -3160,8 +3127,7 @@
     {
       "id": "got/bikunthjan-1",
       "lemma": "bikunþjan",
-      "pos": "verb",
-      "split": "bi+kunþjan"
+      "pos": "verb"
     },
     {
       "id": "got/bilaibjan-1",
@@ -3177,8 +3143,7 @@
     {
       "id": "got/bilaigon-1",
       "lemma": "bilaigōn",
-      "pos": "verb",
-      "split": "bi+laigōn"
+      "pos": "verb"
     },
     {
       "id": "got/bilaikan-1",
@@ -3189,8 +3154,7 @@
     {
       "id": "got/bileiban-1",
       "lemma": "bileiban",
-      "pos": "verb",
-      "split": "bi+leiban"
+      "pos": "verb"
     },
     {
       "id": "got/bileithan-1",
@@ -3212,20 +3176,17 @@
     {
       "id": "got/bimampjan-1",
       "lemma": "bimampjan",
-      "pos": "verb",
-      "split": "bi+mampjan"
+      "pos": "verb"
     },
     {
       "id": "got/binauhan-1",
       "lemma": "binauhan",
-      "pos": "verb",
-      "split": "bi+nauhan"
+      "pos": "verb"
     },
     {
       "id": "got/bindan-1",
       "lemma": "bindan",
-      "pos": "verb",
-      "split": "bi+ndan"
+      "pos": "verb"
     },
     {
       "id": "got/biniman-1",
@@ -3236,8 +3197,7 @@
     {
       "id": "got/biniuhsjan-1",
       "lemma": "biniuhsjan",
-      "pos": "verb",
-      "split": "bi+niuhsjan"
+      "pos": "verb"
     },
     {
       "id": "got/biqiman-1",
@@ -3248,8 +3208,7 @@
     {
       "id": "got/biraubon-1",
       "lemma": "biraubōn",
-      "pos": "verb",
-      "split": "bi+raubōn"
+      "pos": "verb"
     },
     {
       "id": "got/bireikei-1",
@@ -3259,7 +3218,8 @@
     {
       "id": "got/bireikeis-1",
       "lemma": "bireikeis",
-      "pos": "adj"
+      "pos": "adj",
+      "split": "bi+reikeis"
     },
     {
       "id": "got/birekeis-1",
@@ -3313,14 +3273,12 @@
     {
       "id": "got/bisauljan-1",
       "lemma": "bisauljan",
-      "pos": "verb",
-      "split": "bi+sauljan"
+      "pos": "verb"
     },
     {
       "id": "got/bisaulnan-1",
       "lemma": "bisaulnan",
-      "pos": "verb",
-      "split": "bi+saulnan"
+      "pos": "verb"
     },
     {
       "id": "got/bisitan-1",
@@ -3411,7 +3369,7 @@
     {
       "id": "got/bithe-2",
       "lemma": "biþē",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/bitheh-1",
@@ -3421,7 +3379,7 @@
     {
       "id": "got/bitheh-2",
       "lemma": "biþēh",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/bithragjan-1",
@@ -3444,8 +3402,7 @@
     {
       "id": "got/biugan-1",
       "lemma": "biugan",
-      "pos": "verb",
-      "split": "bi+ugan"
+      "pos": "verb"
     },
     {
       "id": "got/biuhti-1",
@@ -3764,17 +3721,17 @@
     {
       "id": "got/dalmatia-1",
       "lemma": "dalmatia",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/damjanus-1",
       "lemma": "damjanus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/daniel-1",
       "lemma": "daniēl",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/daubei-1",
@@ -3884,7 +3841,7 @@
     {
       "id": "got/daweid-1",
       "lemma": "daweid",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/deths-1",
@@ -3929,7 +3886,7 @@
     {
       "id": "got/dis-1",
       "lemma": "dis-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/disdailjan-1",
@@ -3952,14 +3909,12 @@
     {
       "id": "got/dishniupan-1",
       "lemma": "dishniupan",
-      "pos": "verb",
-      "split": "dis+hniupan"
+      "pos": "verb"
     },
     {
       "id": "got/dishnupnan-1",
       "lemma": "dishnupnan",
-      "pos": "verb",
-      "split": "dis+hnupnan"
+      "pos": "verb"
     },
     {
       "id": "got/dishuljan-1",
@@ -3994,14 +3949,12 @@
     {
       "id": "got/disskreitan-1",
       "lemma": "disskreitan",
-      "pos": "verb",
-      "split": "dis+skreitan"
+      "pos": "verb"
     },
     {
       "id": "got/disskritnan-1",
       "lemma": "disskritnan",
-      "pos": "verb",
-      "split": "dis+skritnan"
+      "pos": "verb"
     },
     {
       "id": "got/distahein-1",
@@ -4028,8 +3981,7 @@
     {
       "id": "got/distaurnan-1",
       "lemma": "distaurnan",
-      "pos": "verb",
-      "split": "dis+taurnan"
+      "pos": "verb"
     },
     {
       "id": "got/diswilwan-1",
@@ -4040,8 +3992,7 @@
     {
       "id": "got/diswinthjan-1",
       "lemma": "diswinþjan",
-      "pos": "verb",
-      "split": "dis+winþjan"
+      "pos": "verb"
     },
     {
       "id": "got/diswiss-1",
@@ -4076,7 +4027,7 @@
     {
       "id": "got/dogs-1",
       "lemma": "-dōgs",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/domjan-1",
@@ -4211,24 +4162,24 @@
     {
       "id": "got/du-1",
       "lemma": "du",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/du-2",
       "lemma": "du-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/duatgaggan-1",
       "lemma": "duatgaggan",
       "pos": "verb",
-      "split": "du+atgaggan"
+      "split": "du+at+gaggan"
     },
     {
       "id": "got/duatrinnan-1",
       "lemma": "duatrinnan",
       "pos": "verb",
-      "split": "du+atrinnan"
+      "split": "du+at+rinnan"
     },
     {
       "id": "got/duatsnewun-1",
@@ -4238,7 +4189,8 @@
     {
       "id": "got/duatsniwan-1",
       "lemma": "duatsniwan",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "du+at+sniwan"
     },
     {
       "id": "got/duatsniwun-1",
@@ -4258,7 +4210,8 @@
     {
       "id": "got/dugawindan-1",
       "lemma": "dugawindan",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "du+ga+windan"
     },
     {
       "id": "got/duginnan-1",
@@ -4314,7 +4267,7 @@
     {
       "id": "got/duths-1",
       "lemma": "-dūþs",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/duththe-1",
@@ -4350,47 +4303,47 @@
     {
       "id": "got/ei-1",
       "lemma": "-ei",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/ei-2",
       "lemma": "ei",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "got/eigs-1",
       "lemma": "-eigs",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/eikaunio-1",
       "lemma": "eikauniō",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/ein-1",
       "lemma": "-ein",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/eins-1",
       "lemma": "-eins",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/eins-2",
       "lemma": "-eins",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/eis-1",
       "lemma": "-eis",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/eis-2",
       "lemma": "eis",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/eisarn-1",
@@ -4410,7 +4363,7 @@
     {
       "id": "got/eithan-1",
       "lemma": "eiþan",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/etja-1",
@@ -4523,7 +4476,7 @@
     {
       "id": "got/fair-1",
       "lemma": "fair-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/fairaihan-1",
@@ -4593,7 +4546,7 @@
     {
       "id": "got/fairra-1",
       "lemma": "fairra",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/fairrathro-1",
@@ -4628,7 +4581,7 @@
     {
       "id": "got/falaig-1",
       "lemma": "falaig",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/falthan-1",
@@ -4638,7 +4591,7 @@
     {
       "id": "got/falths-1",
       "lemma": "-falþs",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/fan-1",
@@ -4658,7 +4611,7 @@
     {
       "id": "got/farais-1",
       "lemma": "farais",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/faran-1",
@@ -4668,12 +4621,12 @@
     {
       "id": "got/farao-1",
       "lemma": "faraō",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/fardinanths-1",
       "lemma": "fardinanþs",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/fareisaius-1",
@@ -4723,12 +4676,12 @@
     {
       "id": "got/faur-1",
       "lemma": "faur",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/faur-2",
       "lemma": "faur-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/faura-1",
@@ -4738,12 +4691,12 @@
     {
       "id": "got/faura-2",
       "lemma": "faura",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/faura-3",
       "lemma": "faura-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/fauradauri-1",
@@ -4780,55 +4733,55 @@
       "id": "got/fauragahaitan-1",
       "lemma": "fauragahaitan",
       "pos": "verb",
-      "split": "faura+gahaitan"
+      "split": "faura+ga+haitan"
     },
     {
       "id": "got/fauragahugjan-1",
       "lemma": "fauragahugjan",
       "pos": "verb",
-      "split": "faura+gahugjan"
+      "split": "faura+ga+hugjan"
     },
     {
       "id": "got/fauragaleikan-1",
       "lemma": "fauragaleikān",
       "pos": "verb",
-      "split": "faura+galeikān"
+      "split": "faura+ga+leikān"
     },
     {
       "id": "got/fauragamanwjan-1",
       "lemma": "fauragamanwjan",
       "pos": "verb",
-      "split": "faura+gamanwjan"
+      "split": "faura+ga+manwjan"
     },
     {
       "id": "got/fauragameljan-1",
       "lemma": "fauragamēljan",
       "pos": "verb",
-      "split": "faura+gamēljan"
+      "split": "faura+ga+mēljan"
     },
     {
       "id": "got/fauragaredan-1",
       "lemma": "fauragarēdan",
       "pos": "verb",
-      "split": "faura+garēdan"
+      "split": "faura+ga+rēdan"
     },
     {
       "id": "got/fauragasandjan-1",
       "lemma": "fauragasandjan",
       "pos": "verb",
-      "split": "faura+gasandjan"
+      "split": "faura+ga+sandjan"
     },
     {
       "id": "got/fauragasatjan-1",
       "lemma": "fauragasatjan",
       "pos": "verb",
-      "split": "faura+gasatjan"
+      "split": "faura+ga+satjan"
     },
     {
       "id": "got/fauragateihan-1",
       "lemma": "fauragateihan",
       "pos": "verb",
-      "split": "faura+gateihan"
+      "split": "faura+ga+teihan"
     },
     {
       "id": "got/faurahah-1",
@@ -4913,25 +4866,23 @@
       "id": "got/faurbigaggan-1",
       "lemma": "faurbigaggan",
       "pos": "verb",
-      "split": "faur+bigaggan"
+      "split": "faur+bi+gaggan"
     },
     {
       "id": "got/faurbisniwan-1",
       "lemma": "faurbisniwan",
       "pos": "verb",
-      "split": "faur+bisniwan"
+      "split": "faur+bi+sniwan"
     },
     {
       "id": "got/faurbiudan-1",
       "lemma": "faurbiudan",
-      "pos": "verb",
-      "split": "faur+biudan"
+      "pos": "verb"
     },
     {
       "id": "got/faurdammjan-1",
       "lemma": "faurdammjan",
-      "pos": "verb",
-      "split": "faur+dammjan"
+      "pos": "verb"
     },
     {
       "id": "got/faurdomeins-1",
@@ -4957,8 +4908,7 @@
     {
       "id": "got/faurhtjan-1",
       "lemma": "faurhtjan",
-      "pos": "verb",
-      "split": "faur+htjan"
+      "pos": "verb"
     },
     {
       "id": "got/faurhts-1",
@@ -4979,8 +4929,7 @@
     {
       "id": "got/faurmuljan-1",
       "lemma": "faurmūljan",
-      "pos": "verb",
-      "split": "faur+mūljan"
+      "pos": "verb"
     },
     {
       "id": "got/faurqithan-1",
@@ -5019,13 +4968,12 @@
     {
       "id": "got/faurthizei-1",
       "lemma": "faurþizei",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/faurwaipjan-1",
       "lemma": "faurwaipjan",
-      "pos": "verb",
-      "split": "faur+waipjan"
+      "pos": "verb"
     },
     {
       "id": "got/faurwalwjan-1",
@@ -5036,8 +4984,7 @@
     {
       "id": "got/faurweis-1",
       "lemma": "faurweis",
-      "pos": "adj",
-      "split": "faur+weis"
+      "pos": "adj"
     },
     {
       "id": "got/faus-1",
@@ -5072,7 +5019,7 @@
     {
       "id": "got/fidur-1",
       "lemma": "fidur-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/fidurdogs-1",
@@ -5092,7 +5039,7 @@
     {
       "id": "got/fidwor-1",
       "lemma": "fidwōr",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/fidwor-thusundjos-1",
@@ -5107,7 +5054,7 @@
     {
       "id": "got/fidwortaihun-1",
       "lemma": "fidwōrtaihun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/figgragulth-1",
@@ -5157,12 +5104,12 @@
     {
       "id": "got/filippu-1",
       "lemma": "filippu",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/filippus-1",
       "lemma": "filippus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/filleins-1",
@@ -5177,7 +5124,7 @@
     {
       "id": "got/filu-2",
       "lemma": "filu",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/filudeisei-1",
@@ -5212,7 +5159,7 @@
     {
       "id": "got/fimf-1",
       "lemma": "fimf",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/fimf-hunda-1",
@@ -5237,7 +5184,7 @@
     {
       "id": "got/fimftaihun-1",
       "lemma": "fimftaihun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/fimftataihunda-1",
@@ -5348,13 +5295,12 @@
     {
       "id": "got/fra-1",
       "lemma": "fra-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/fraatjan-1",
       "lemma": "fraatjan",
-      "pos": "verb",
-      "split": "fra+atjan"
+      "pos": "verb"
     },
     {
       "id": "got/frabairan-1",
@@ -5399,20 +5345,17 @@
     {
       "id": "got/frahinthan-1",
       "lemma": "frahinþan",
-      "pos": "verb",
-      "split": "fra+hinþan"
+      "pos": "verb"
     },
     {
       "id": "got/fraihnan-1",
       "lemma": "fraihnan",
-      "pos": "verb",
-      "split": "fra+ihnan"
+      "pos": "verb"
     },
     {
       "id": "got/fraisan-1",
       "lemma": "fraisan",
-      "pos": "verb",
-      "split": "fra+isan"
+      "pos": "verb"
     },
     {
       "id": "got/fraistubni-1",
@@ -5439,8 +5382,7 @@
     {
       "id": "got/fraleitan-1",
       "lemma": "fraleitan",
-      "pos": "verb",
-      "split": "fra+leitan"
+      "pos": "verb"
     },
     {
       "id": "got/fralet-1",
@@ -5467,14 +5409,12 @@
     {
       "id": "got/fraliusan-1",
       "lemma": "fraliusan",
-      "pos": "verb",
-      "split": "fra+liusan"
+      "pos": "verb"
     },
     {
       "id": "got/fralusnan-1",
       "lemma": "fralusnan",
-      "pos": "verb",
-      "split": "fra+lusnan"
+      "pos": "verb"
     },
     {
       "id": "got/fralust-1",
@@ -5494,7 +5434,7 @@
     {
       "id": "got/fram-2",
       "lemma": "fram",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/framaldroza-1",
@@ -5514,8 +5454,7 @@
     {
       "id": "got/framathjan-1",
       "lemma": "framaþjan",
-      "pos": "verb",
-      "split": "fra+maþjan"
+      "pos": "verb"
     },
     {
       "id": "got/framgahts-1",
@@ -5558,8 +5497,7 @@
     {
       "id": "got/fraqistnan-1",
       "lemma": "fraqistnan",
-      "pos": "verb",
-      "split": "fra+qistnan"
+      "pos": "verb"
     },
     {
       "id": "got/fraqithan-1",
@@ -5576,8 +5514,7 @@
     {
       "id": "got/fraslindan-1",
       "lemma": "fraslindan",
-      "pos": "verb",
-      "split": "fra+slindan"
+      "pos": "verb"
     },
     {
       "id": "got/frastisibja-1",
@@ -5602,8 +5539,7 @@
     {
       "id": "got/frathjan-1",
       "lemma": "fraþjan",
-      "pos": "verb",
-      "split": "fra+þjan"
+      "pos": "verb"
     },
     {
       "id": "got/fratrudan-1",
@@ -5624,8 +5560,7 @@
     {
       "id": "got/fraujinon-1",
       "lemma": "fraujinōn",
-      "pos": "verb",
-      "split": "fra+ujinōn"
+      "pos": "verb"
     },
     {
       "id": "got/fraujinonds-1",
@@ -5657,8 +5592,7 @@
     {
       "id": "got/frawardjan-1",
       "lemma": "frawardjan",
-      "pos": "verb",
-      "split": "fra+wardjan"
+      "pos": "verb"
     },
     {
       "id": "got/frawaurhts-1",
@@ -5779,12 +5713,12 @@
     {
       "id": "got/frithareikeis-1",
       "lemma": "friþareikeis",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/frithugairns-1",
       "lemma": "friþugairns",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/frithus-1",
@@ -5940,7 +5874,7 @@
     {
       "id": "got/ga-1",
       "lemma": "ga-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/gaaggwei-1",
@@ -5955,14 +5889,12 @@
     {
       "id": "got/gaaggwjan-1",
       "lemma": "gaaggwjan",
-      "pos": "verb",
-      "split": "ga+aggwjan"
+      "pos": "verb"
     },
     {
       "id": "got/gaaiginon-1",
       "lemma": "gaaiginōn",
-      "pos": "verb",
-      "split": "ga+aiginōn"
+      "pos": "verb"
     },
     {
       "id": "got/gaainan-1",
@@ -5989,7 +5921,8 @@
     {
       "id": "got/gaarbja-1",
       "lemma": "gaarbja",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+arbja"
     },
     {
       "id": "got/gaarman-1",
@@ -6041,8 +5974,7 @@
     {
       "id": "got/gabatnan-1",
       "lemma": "gabatnan",
-      "pos": "verb",
-      "split": "ga+batnan"
+      "pos": "verb"
     },
     {
       "id": "got/gabauan-1",
@@ -6053,17 +5985,20 @@
     {
       "id": "got/gabaur-1",
       "lemma": "gabaur",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+baur"
     },
     {
       "id": "got/gabaur-2",
       "lemma": "gabaur",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+baur"
     },
     {
       "id": "got/gabaurgja-1",
       "lemma": "gabaurgja",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+baurgja"
     },
     {
       "id": "got/gabaurjaba-1",
@@ -6104,8 +6039,7 @@
     {
       "id": "got/gabeistjan-1",
       "lemma": "gabeistjan",
-      "pos": "verb",
-      "split": "ga+beistjan"
+      "pos": "verb"
     },
     {
       "id": "got/gabidjan-1",
@@ -6121,14 +6055,12 @@
     {
       "id": "got/gabigjan-1",
       "lemma": "gabigjan",
-      "pos": "verb",
-      "split": "ga+bigjan"
+      "pos": "verb"
     },
     {
       "id": "got/gabignan-1",
       "lemma": "gabignan",
-      "pos": "verb",
-      "split": "ga+bignan"
+      "pos": "verb"
     },
     {
       "id": "got/gabigs-1",
@@ -6177,8 +6109,7 @@
     {
       "id": "got/gablindjan-1",
       "lemma": "gablindjan",
-      "pos": "verb",
-      "split": "ga+blindjan"
+      "pos": "verb"
     },
     {
       "id": "got/gabotjan-1",
@@ -6195,7 +6126,7 @@
     {
       "id": "got/gabriel-1",
       "lemma": "gabriēl",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/gabrikan-1",
@@ -6216,13 +6147,13 @@
     {
       "id": "got/gadaban-1",
       "lemma": "gadaban",
-      "pos": "verb",
-      "split": "ga+daban"
+      "pos": "verb"
     },
     {
       "id": "got/gadaila-1",
       "lemma": "gadaila",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+daila"
     },
     {
       "id": "got/gadailjan-1",
@@ -6233,8 +6164,7 @@
     {
       "id": "got/gadaubjan-1",
       "lemma": "gadaubjan",
-      "pos": "verb",
-      "split": "ga+daubjan"
+      "pos": "verb"
     },
     {
       "id": "got/gadaukans-1",
@@ -6244,8 +6174,7 @@
     {
       "id": "got/gadaursan-1",
       "lemma": "gadaursan",
-      "pos": "verb",
-      "split": "ga+daursan"
+      "pos": "verb"
     },
     {
       "id": "got/gadauthjan-1",
@@ -6262,7 +6191,8 @@
     {
       "id": "got/gadeths-1",
       "lemma": "gadēþs",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+dēþs"
     },
     {
       "id": "got/gadigan-1",
@@ -6283,8 +6213,7 @@
     {
       "id": "got/gadiupjan-1",
       "lemma": "gadiupjan",
-      "pos": "verb",
-      "split": "ga+diupjan"
+      "pos": "verb"
     },
     {
       "id": "got/gadofs-1",
@@ -6300,8 +6229,7 @@
     {
       "id": "got/gadraban-1",
       "lemma": "gadraban",
-      "pos": "verb",
-      "split": "ga+draban"
+      "pos": "verb"
     },
     {
       "id": "got/gadragan-1",
@@ -6323,8 +6251,7 @@
     {
       "id": "got/gadrausjan-1",
       "lemma": "gadrausjan",
-      "pos": "verb",
-      "split": "ga+drausjan"
+      "pos": "verb"
     },
     {
       "id": "got/gadrigkan-1",
@@ -6358,14 +6285,12 @@
     {
       "id": "got/gafahrjan-1",
       "lemma": "gafahrjan",
-      "pos": "verb",
-      "split": "ga+fahrjan"
+      "pos": "verb"
     },
     {
       "id": "got/gafaihon-1",
       "lemma": "gafaihōn",
-      "pos": "verb",
-      "split": "ga+faihōn"
+      "pos": "verb"
     },
     {
       "id": "got/gafastan-1",
@@ -6424,25 +6349,23 @@
     {
       "id": "got/gafrijons-1",
       "lemma": "gafrijōns",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+frijōns"
     },
     {
       "id": "got/gafrisahtjan-1",
       "lemma": "gafrisahtjan",
-      "pos": "verb",
-      "split": "ga+frisahtjan"
+      "pos": "verb"
     },
     {
       "id": "got/gafrisahtnan-1",
       "lemma": "gafrisahtnan",
-      "pos": "verb",
-      "split": "ga+frisahtnan"
+      "pos": "verb"
     },
     {
       "id": "got/gafrithon-1",
       "lemma": "gafriþōn",
-      "pos": "verb",
-      "split": "ga+friþōn"
+      "pos": "verb"
     },
     {
       "id": "got/gafrithons-1",
@@ -6452,7 +6375,8 @@
     {
       "id": "got/gafulgins-1",
       "lemma": "gafulgins",
-      "pos": "adj"
+      "pos": "adj",
+      "split": "ga+fulgins"
     },
     {
       "id": "got/gafullaweisjan-1",
@@ -6482,7 +6406,7 @@
       "id": "got/gagahaftjan-1",
       "lemma": "gagahaftjan",
       "pos": "verb",
-      "split": "ga+gahaftjan"
+      "split": "ga+ga+haftjan"
     },
     {
       "id": "got/gagaleikon-1",
@@ -6505,32 +6429,27 @@
     {
       "id": "got/gagawairthjan-1",
       "lemma": "gagawairþjan",
-      "pos": "verb",
-      "split": "ga+gawairþjan"
+      "pos": "verb"
     },
     {
       "id": "got/gagawairthnan-1",
       "lemma": "gagawairþnan",
-      "pos": "verb",
-      "split": "ga+gawairþnan"
+      "pos": "verb"
     },
     {
       "id": "got/gageigan-1",
       "lemma": "gageigan",
-      "pos": "verb",
-      "split": "ga+geigan"
+      "pos": "verb"
     },
     {
       "id": "got/gaggan-1",
       "lemma": "gaggan",
-      "pos": "verb",
-      "split": "ga+ggan"
+      "pos": "verb"
     },
     {
       "id": "got/gaggjan-1",
       "lemma": "gaggjan",
-      "pos": "verb",
-      "split": "ga+ggjan"
+      "pos": "verb"
     },
     {
       "id": "got/gagrefts-1",
@@ -6567,8 +6486,7 @@
     {
       "id": "got/gahaftnan-1",
       "lemma": "gahaftnan",
-      "pos": "verb",
-      "split": "ga+haftnan"
+      "pos": "verb"
     },
     {
       "id": "got/gahahjo-1",
@@ -6584,13 +6502,13 @@
     {
       "id": "got/gahailnan-1",
       "lemma": "gahailnan",
-      "pos": "verb",
-      "split": "ga+hailnan"
+      "pos": "verb"
     },
     {
       "id": "got/gahails-1",
       "lemma": "gahails",
-      "pos": "adj"
+      "pos": "adj",
+      "split": "ga+hails"
     },
     {
       "id": "got/gahait-1",
@@ -6612,8 +6530,7 @@
     {
       "id": "got/gahardjan-1",
       "lemma": "gahardjan",
-      "pos": "verb",
-      "split": "ga+hardjan"
+      "pos": "verb"
     },
     {
       "id": "got/gahaunjan-1",
@@ -6624,7 +6541,8 @@
     {
       "id": "got/gahauseins-1",
       "lemma": "gahauseins",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+hauseins"
     },
     {
       "id": "got/gahausjan-1",
@@ -6652,8 +6570,7 @@
     {
       "id": "got/gahnipnan-1",
       "lemma": "gahnipnan",
-      "pos": "verb",
-      "split": "ga+hnipnan"
+      "pos": "verb"
     },
     {
       "id": "got/gahobains-1",
@@ -6669,7 +6586,8 @@
     {
       "id": "got/gahraineins-1",
       "lemma": "gahraineins",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+hraineins"
     },
     {
       "id": "got/gahrainids-1",
@@ -6712,8 +6630,7 @@
     {
       "id": "got/gahweitjan-1",
       "lemma": "gaƕeitjan",
-      "pos": "verb",
-      "split": "ga+ƕeitjan"
+      "pos": "verb"
     },
     {
       "id": "got/gahwotjan-1",
@@ -6729,8 +6646,7 @@
     {
       "id": "got/gaibnjan-1",
       "lemma": "gaibnjan",
-      "pos": "verb",
-      "split": "ga+ibnjan"
+      "pos": "verb"
     },
     {
       "id": "got/gaidreigon-1",
@@ -6746,8 +6662,7 @@
     {
       "id": "got/gailjan-1",
       "lemma": "gailjan",
-      "pos": "verb",
-      "split": "ga+iljan"
+      "pos": "verb"
     },
     {
       "id": "got/gairda-1",
@@ -6762,8 +6677,7 @@
     {
       "id": "got/gairnjan-1",
       "lemma": "gairnjan",
-      "pos": "verb",
-      "split": "ga+irnjan"
+      "pos": "verb"
     },
     {
       "id": "got/gairns-1",
@@ -6783,7 +6697,7 @@
     {
       "id": "got/gaisalaiks-1",
       "lemma": "gaisalaiks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/gaitein-1",
@@ -6804,7 +6718,8 @@
     {
       "id": "got/gajuk-1",
       "lemma": "gajuk",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+juk"
     },
     {
       "id": "got/gajuka-1",
@@ -6843,8 +6758,7 @@
     {
       "id": "got/gakroton-1",
       "lemma": "gakrōtōn",
-      "pos": "verb",
-      "split": "ga+krōtōn"
+      "pos": "verb"
     },
     {
       "id": "got/gakunds-1",
@@ -6904,7 +6818,7 @@
     {
       "id": "got/galatia-1",
       "lemma": "galatia",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/galatjan-1",
@@ -6915,7 +6829,8 @@
     {
       "id": "got/galats-1",
       "lemma": "galats",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+lats"
     },
     {
       "id": "got/galaubeins-1",
@@ -6930,13 +6845,13 @@
     {
       "id": "got/galaubjan-1",
       "lemma": "galaubjan",
-      "pos": "verb",
-      "split": "ga+laubjan"
+      "pos": "verb"
     },
     {
       "id": "got/galaufs-1",
       "lemma": "galaufs",
-      "pos": "adj"
+      "pos": "adj",
+      "split": "ga+laufs"
     },
     {
       "id": "got/galaugnjan-1",
@@ -6959,13 +6874,13 @@
     {
       "id": "got/galeiki-1",
       "lemma": "galeiki",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+leiki"
     },
     {
       "id": "got/galeikon-1",
       "lemma": "galeikōn",
-      "pos": "verb",
-      "split": "ga+leikōn"
+      "pos": "verb"
     },
     {
       "id": "got/galeiks-1",
@@ -7062,8 +6977,7 @@
     {
       "id": "got/galuknan-1",
       "lemma": "galuknan",
-      "pos": "verb",
-      "split": "ga+luknan"
+      "pos": "verb"
     },
     {
       "id": "got/gamagan-1",
@@ -7089,8 +7003,7 @@
     {
       "id": "got/gamainjan-1",
       "lemma": "gamainjan",
-      "pos": "verb",
-      "split": "ga+mainjan"
+      "pos": "verb"
     },
     {
       "id": "got/gamains-1",
@@ -7126,8 +7039,7 @@
     {
       "id": "got/gamalwjan-1",
       "lemma": "gamalwjan",
-      "pos": "verb",
-      "split": "ga+malwjan"
+      "pos": "verb"
     },
     {
       "id": "got/gaman-1",
@@ -7143,13 +7055,13 @@
     {
       "id": "got/gamarkon-1",
       "lemma": "gamarkōn",
-      "pos": "verb",
-      "split": "ga+markōn"
+      "pos": "verb"
     },
     {
       "id": "got/gamarzeins-1",
       "lemma": "gamarzeins",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+marzeins"
     },
     {
       "id": "got/gamarzjan-1",
@@ -7177,8 +7089,7 @@
     {
       "id": "got/gamaurgjan-1",
       "lemma": "gamaurgjan",
-      "pos": "verb",
-      "split": "ga+maurgjan"
+      "pos": "verb"
     },
     {
       "id": "got/gameleins-1",
@@ -7212,24 +7123,23 @@
       "id": "got/gamithsandjan-1",
       "lemma": "gamiþsandjan",
       "pos": "verb",
-      "split": "ga+miþsandjan"
+      "split": "ga+miþ+sandjan"
     },
     {
       "id": "got/gamitons-1",
       "lemma": "gamitōns",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+mitōns"
     },
     {
       "id": "got/gamotan-1",
       "lemma": "gamōtan",
-      "pos": "verb",
-      "split": "ga+mōtan"
+      "pos": "verb"
     },
     {
       "id": "got/gamotjan-1",
       "lemma": "gamōtjan",
-      "pos": "verb",
-      "split": "ga+mōtjan"
+      "pos": "verb"
     },
     {
       "id": "got/gamunan-1",
@@ -7245,14 +7155,12 @@
     {
       "id": "got/ganagljan-1",
       "lemma": "ganagljan",
-      "pos": "verb",
-      "split": "ga+nagljan"
+      "pos": "verb"
     },
     {
       "id": "got/ganaitjan-1",
       "lemma": "ganaitjan",
-      "pos": "verb",
-      "split": "ga+naitjan"
+      "pos": "verb"
     },
     {
       "id": "got/ganamnjan-1",
@@ -7263,8 +7171,7 @@
     {
       "id": "got/gananthjan-1",
       "lemma": "gananþjan",
-      "pos": "verb",
-      "split": "ga+nanþjan"
+      "pos": "verb"
     },
     {
       "id": "got/ganasjan-1",
@@ -7286,14 +7193,12 @@
     {
       "id": "got/ganauhan-1",
       "lemma": "ganauhan",
-      "pos": "verb",
-      "split": "ga+nauhan"
+      "pos": "verb"
     },
     {
       "id": "got/ganawistron-1",
       "lemma": "ganawistrōn",
-      "pos": "verb",
-      "split": "ga+nawistrōn"
+      "pos": "verb"
     },
     {
       "id": "got/ganiman-1",
@@ -7304,13 +7209,13 @@
     {
       "id": "got/ganisan-1",
       "lemma": "ganisan",
-      "pos": "verb",
-      "split": "ga+nisan"
+      "pos": "verb"
     },
     {
       "id": "got/ganist-1",
       "lemma": "ganist",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+nist"
     },
     {
       "id": "got/ganists-1",
@@ -7320,7 +7225,8 @@
     {
       "id": "got/ganithjis-1",
       "lemma": "ganiþjis",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+niþjis"
     },
     {
       "id": "got/ganiutan-1",
@@ -7331,14 +7237,12 @@
     {
       "id": "got/ganohjan-1",
       "lemma": "ganōhjan",
-      "pos": "verb",
-      "split": "ga+nōhjan"
+      "pos": "verb"
     },
     {
       "id": "got/ganohnan-1",
       "lemma": "ganōhnan",
-      "pos": "verb",
-      "split": "ga+nōhnan"
+      "pos": "verb"
     },
     {
       "id": "got/ganohs-1",
@@ -7353,14 +7257,12 @@
     {
       "id": "got/gansjan-1",
       "lemma": "gansjan",
-      "pos": "verb",
-      "split": "ga+nsjan"
+      "pos": "verb"
     },
     {
       "id": "got/gapaidon-1",
       "lemma": "gapaidōn",
-      "pos": "verb",
-      "split": "ga+paidōn"
+      "pos": "verb"
     },
     {
       "id": "got/gaqiman-1",
@@ -7371,12 +7273,14 @@
     {
       "id": "got/gaqiss-1",
       "lemma": "gaqiss",
-      "pos": "adj"
+      "pos": "adj",
+      "split": "ga+qiss"
     },
     {
       "id": "got/gaqiss-2",
       "lemma": "gaqiss",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+qiss"
     },
     {
       "id": "got/gaqithan-1",
@@ -7387,14 +7291,12 @@
     {
       "id": "got/gaqiujan-1",
       "lemma": "gaqiujan",
-      "pos": "verb",
-      "split": "ga+qiujan"
+      "pos": "verb"
     },
     {
       "id": "got/gaqiunan-1",
       "lemma": "gaqiunan",
-      "pos": "verb",
-      "split": "ga+qiunan"
+      "pos": "verb"
     },
     {
       "id": "got/gaqumths-1",
@@ -7427,7 +7329,8 @@
     {
       "id": "got/garaihtaba-1",
       "lemma": "garaihtaba",
-      "pos": "adv"
+      "pos": "adv",
+      "split": "ga+raihtaba"
     },
     {
       "id": "got/garaihtei-1",
@@ -7447,13 +7350,13 @@
     {
       "id": "got/garaihtjan-1",
       "lemma": "garaihtjan",
-      "pos": "verb",
-      "split": "ga+raihtjan"
+      "pos": "verb"
     },
     {
       "id": "got/garaihts-1",
       "lemma": "garaihts",
-      "pos": "adj"
+      "pos": "adj",
+      "split": "ga+raihts"
     },
     {
       "id": "got/garaiths-1",
@@ -7463,8 +7366,7 @@
     {
       "id": "got/garathjan-1",
       "lemma": "garaþjan",
-      "pos": "verb",
-      "split": "ga+raþjan"
+      "pos": "verb"
     },
     {
       "id": "got/garazna-1",
@@ -7552,7 +7454,8 @@
     {
       "id": "got/garuns-1",
       "lemma": "garuns",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+runs"
     },
     {
       "id": "got/gasaht-1",
@@ -7613,14 +7516,12 @@
     {
       "id": "got/gasibjon-1",
       "lemma": "gasibjōn",
-      "pos": "verb",
-      "split": "ga+sibjōn"
+      "pos": "verb"
     },
     {
       "id": "got/gasiggqan-1",
       "lemma": "gasiggqan",
-      "pos": "verb",
-      "split": "ga+siggqan"
+      "pos": "verb"
     },
     {
       "id": "got/gasigljan-1",
@@ -7668,8 +7569,7 @@
     {
       "id": "got/gaskaidnan-1",
       "lemma": "gaskaidnan",
-      "pos": "verb",
-      "split": "ga+skaidnan"
+      "pos": "verb"
     },
     {
       "id": "got/gaskalki-1",
@@ -7685,8 +7585,7 @@
     {
       "id": "got/gaskapjan-1",
       "lemma": "gaskapjan",
-      "pos": "verb",
-      "split": "ga+skapjan"
+      "pos": "verb"
     },
     {
       "id": "got/gaskathjan-1",
@@ -7697,8 +7596,7 @@
     {
       "id": "got/gaskeirjan-1",
       "lemma": "gaskeirjan",
-      "pos": "verb",
-      "split": "ga+skeirjan"
+      "pos": "verb"
     },
     {
       "id": "got/gaskohi-1",
@@ -7708,7 +7606,8 @@
     {
       "id": "got/gaskohs-1",
       "lemma": "gaskōhs",
-      "pos": "adj"
+      "pos": "adj",
+      "split": "ga+skōhs"
     },
     {
       "id": "got/gaslawan-1",
@@ -7719,8 +7618,7 @@
     {
       "id": "got/gasleithjan-1",
       "lemma": "gasleiþjan",
-      "pos": "verb",
-      "split": "ga+sleiþjan"
+      "pos": "verb"
     },
     {
       "id": "got/gaslepan-1",
@@ -7737,8 +7635,7 @@
     {
       "id": "got/gasmithon-1",
       "lemma": "gasmiþōn",
-      "pos": "verb",
-      "split": "ga+smiþōn"
+      "pos": "verb"
     },
     {
       "id": "got/gasniumjan-1",
@@ -7761,8 +7658,7 @@
     {
       "id": "got/gasothjan-1",
       "lemma": "gasōþjan",
-      "pos": "verb",
-      "split": "ga+sōþjan"
+      "pos": "verb"
     },
     {
       "id": "got/gaspeiwan-1",
@@ -7779,14 +7675,12 @@
     {
       "id": "got/gastagqjan-1",
       "lemma": "gastagqjan",
-      "pos": "verb",
-      "split": "ga+stagqjan"
+      "pos": "verb"
     },
     {
       "id": "got/gastaldan-1",
       "lemma": "gastaldan",
-      "pos": "verb",
-      "split": "ga+staldan"
+      "pos": "verb"
     },
     {
       "id": "got/gastandan-1",
@@ -7797,8 +7691,7 @@
     {
       "id": "got/gastaurknan-1",
       "lemma": "gastaurknan",
-      "pos": "verb",
-      "split": "ga+staurknan"
+      "pos": "verb"
     },
     {
       "id": "got/gasteigan-1",
@@ -7852,8 +7745,7 @@
     {
       "id": "got/gasuljan-1",
       "lemma": "gasuljan",
-      "pos": "verb",
-      "split": "ga+suljan"
+      "pos": "verb"
     },
     {
       "id": "got/gasunjon-1",
@@ -7876,8 +7768,7 @@
     {
       "id": "got/gaswikunthjan-1",
       "lemma": "gaswikunþjan",
-      "pos": "verb",
-      "split": "ga+swikunþjan"
+      "pos": "verb"
     },
     {
       "id": "got/gaswiltan-1",
@@ -7888,8 +7779,7 @@
     {
       "id": "got/gaswinthjan-1",
       "lemma": "gaswinþjan",
-      "pos": "verb",
-      "split": "ga+swinþjan"
+      "pos": "verb"
     },
     {
       "id": "got/gaswinthnan-1",
@@ -7900,8 +7790,7 @@
     {
       "id": "got/gaswogjan-1",
       "lemma": "gaswōgjan",
-      "pos": "verb",
-      "split": "ga+swōgjan"
+      "pos": "verb"
     },
     {
       "id": "got/gataiknjan-1",
@@ -7924,8 +7813,7 @@
     {
       "id": "got/gatamjan-1",
       "lemma": "gatamjan",
-      "pos": "verb",
-      "split": "ga+tamjan"
+      "pos": "verb"
     },
     {
       "id": "got/gatandjan-1",
@@ -7936,14 +7824,12 @@
     {
       "id": "got/gatarhjan-1",
       "lemma": "gatarhjan",
-      "pos": "verb",
-      "split": "ga+tarhjan"
+      "pos": "verb"
     },
     {
       "id": "got/gatarnjan-1",
       "lemma": "gatarnjan",
-      "pos": "verb",
-      "split": "ga+tarnjan"
+      "pos": "verb"
     },
     {
       "id": "got/gataujan-1",
@@ -7959,8 +7845,7 @@
     {
       "id": "got/gataurnan-1",
       "lemma": "gataurnan",
-      "pos": "verb",
-      "split": "ga+taurnan"
+      "pos": "verb"
     },
     {
       "id": "got/gataurths-1",
@@ -7986,8 +7871,7 @@
     {
       "id": "got/gatewjan-1",
       "lemma": "gatēwjan",
-      "pos": "verb",
-      "split": "ga+tēwjan"
+      "pos": "verb"
     },
     {
       "id": "got/gathagki-1",
@@ -7997,14 +7881,12 @@
     {
       "id": "got/gathahan-1",
       "lemma": "gaþahan",
-      "pos": "verb",
-      "split": "ga+þahan"
+      "pos": "verb"
     },
     {
       "id": "got/gathairsan-1",
       "lemma": "gaþairsan",
-      "pos": "verb",
-      "split": "ga+þairsan"
+      "pos": "verb"
     },
     {
       "id": "got/gatharban-1",
@@ -8019,8 +7901,7 @@
     {
       "id": "got/gathaursnan-1",
       "lemma": "gaþaursnan",
-      "pos": "verb",
-      "split": "ga+þaursnan"
+      "pos": "verb"
     },
     {
       "id": "got/gatheihan-1",
@@ -8037,20 +7918,17 @@
     {
       "id": "got/gathiwan-1",
       "lemma": "gaþiwan",
-      "pos": "verb",
-      "split": "ga+þiwan"
+      "pos": "verb"
     },
     {
       "id": "got/gathlahsnan-1",
       "lemma": "gaþlahsnan",
-      "pos": "verb",
-      "split": "ga+þlahsnan"
+      "pos": "verb"
     },
     {
       "id": "got/gathlaihan-1",
       "lemma": "gaþlaihan",
-      "pos": "verb",
-      "split": "ga+þlaihan"
+      "pos": "verb"
     },
     {
       "id": "got/gathlaihts-1",
@@ -8066,7 +7944,8 @@
     {
       "id": "got/gathrafsteins-1",
       "lemma": "gaþrafsteins",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+þrafsteins"
     },
     {
       "id": "got/gathrafstjan-1",
@@ -8094,8 +7973,7 @@
     {
       "id": "got/gathwastjan-1",
       "lemma": "gaþwastjan",
-      "pos": "verb",
-      "split": "ga+þwastjan"
+      "pos": "verb"
     },
     {
       "id": "got/gatilaba-1",
@@ -8105,8 +7983,7 @@
     {
       "id": "got/gatilon-1",
       "lemma": "gatilōn",
-      "pos": "verb",
-      "split": "ga+tilōn"
+      "pos": "verb"
     },
     {
       "id": "got/gatils-1",
@@ -8116,13 +7993,13 @@
     {
       "id": "got/gatiman-1",
       "lemma": "gatiman",
-      "pos": "verb",
-      "split": "ga+timan"
+      "pos": "verb"
     },
     {
       "id": "got/gatimreins-1",
       "lemma": "gatimreins",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+timreins"
     },
     {
       "id": "got/gatimrjan-1",
@@ -8172,20 +8049,17 @@
     {
       "id": "got/gaumjan-1",
       "lemma": "gaumjan",
-      "pos": "verb",
-      "split": "ga+umjan"
+      "pos": "verb"
     },
     {
       "id": "got/gaunledjan-1",
       "lemma": "gaunlēdjan",
-      "pos": "verb",
-      "split": "ga+unlēdjan"
+      "pos": "verb"
     },
     {
       "id": "got/gaunon-1",
       "lemma": "gaunōn",
-      "pos": "verb",
-      "split": "ga+unōn"
+      "pos": "verb"
     },
     {
       "id": "got/gaunothus-1",
@@ -8205,8 +8079,7 @@
     {
       "id": "got/gaurjan-1",
       "lemma": "gaurjan",
-      "pos": "verb",
-      "split": "ga+urjan"
+      "pos": "verb"
     },
     {
       "id": "got/gaurs-1",
@@ -8216,8 +8089,7 @@
     {
       "id": "got/gawadjon-1",
       "lemma": "gawadjōn",
-      "pos": "verb",
-      "split": "ga+wadjōn"
+      "pos": "verb"
     },
     {
       "id": "got/gawagjan-1",
@@ -8244,8 +8116,7 @@
     {
       "id": "got/gawaknan-1",
       "lemma": "gawaknan",
-      "pos": "verb",
-      "split": "ga+waknan"
+      "pos": "verb"
     },
     {
       "id": "got/gawaldan-1",
@@ -8288,8 +8159,7 @@
     {
       "id": "got/gawargjan-1",
       "lemma": "gawargjan",
-      "pos": "verb",
-      "split": "ga+wargjan"
+      "pos": "verb"
     },
     {
       "id": "got/gawaseins-1",
@@ -8321,12 +8191,14 @@
     {
       "id": "got/gawaurstwa-1",
       "lemma": "gawaurstwa",
-      "pos": "noun"
+      "pos": "noun",
+      "split": "ga+waurstwa"
     },
     {
       "id": "got/gawaurts-1",
       "lemma": "gawaurts",
-      "pos": "adj"
+      "pos": "adj",
+      "split": "ga+waurts"
     },
     {
       "id": "got/gaweihan-1",
@@ -8337,8 +8209,7 @@
     {
       "id": "got/gaweison-1",
       "lemma": "gaweisōn",
-      "pos": "verb",
-      "split": "ga+weisōn"
+      "pos": "verb"
     },
     {
       "id": "got/gawenjan-1",
@@ -8354,8 +8225,7 @@
     {
       "id": "got/gawidan-1",
       "lemma": "gawidan",
-      "pos": "verb",
-      "split": "ga+widan"
+      "pos": "verb"
     },
     {
       "id": "got/gawigan-1",
@@ -8405,14 +8275,12 @@
     {
       "id": "got/gawrisqan-1",
       "lemma": "gawrisqan",
-      "pos": "verb",
-      "split": "ga+wrisqan"
+      "pos": "verb"
     },
     {
       "id": "got/gawundon-1",
       "lemma": "gawundōn",
-      "pos": "verb",
-      "split": "ga+wundōn"
+      "pos": "verb"
     },
     {
       "id": "got/gazaufwlakio-1",
@@ -8607,7 +8475,7 @@
     {
       "id": "got/gs-1",
       "lemma": "-gs",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/gth-1",
@@ -8632,7 +8500,7 @@
     {
       "id": "got/gudafrithus-1",
       "lemma": "gudafriþus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/gudalaus-1",
@@ -8657,7 +8525,7 @@
     {
       "id": "got/gudilub-1",
       "lemma": "gudilub",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/gudisks-1",
@@ -8722,7 +8590,7 @@
     {
       "id": "got/gutthiuda-1",
       "lemma": "gutþiuda",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/haban-1",
@@ -8802,7 +8670,7 @@
     {
       "id": "got/hails-2",
       "lemma": "hails",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "got/haimothli-1",
@@ -9182,7 +9050,7 @@
     {
       "id": "got/helei-1",
       "lemma": "hēlei",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "got/her-1",
@@ -9192,7 +9060,7 @@
     {
       "id": "got/herodes-1",
       "lemma": "hērōdēs",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/hethjo-1",
@@ -9227,18 +9095,17 @@
     {
       "id": "got/hindana-1",
       "lemma": "hindana",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/hindar-1",
       "lemma": "hindar",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/hindarleithan-1",
       "lemma": "hindarleiþan",
-      "pos": "verb",
-      "split": "hindar+leiþan"
+      "pos": "verb"
     },
     {
       "id": "got/hindarweis-1",
@@ -9258,12 +9125,12 @@
     {
       "id": "got/hiri-1",
       "lemma": "hiri",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "got/his-1",
       "lemma": "his",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/hiufan-1",
@@ -9358,7 +9225,7 @@
     {
       "id": "got/hlethrastakeins-1",
       "lemma": "hlēþrastakeins",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/hlifan-1",
@@ -9513,7 +9380,7 @@
     {
       "id": "got/hrothireiks-1",
       "lemma": "hrōþireiks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/hroths-1",
@@ -9598,7 +9465,7 @@
     {
       "id": "got/hun-2",
       "lemma": "-hun",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/hund-1",
@@ -9699,12 +9566,12 @@
     {
       "id": "got/hwarjis-1",
       "lemma": "ƕarjis",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/hwarjizuh-1",
       "lemma": "ƕarjizuh",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/hwaruh-1",
@@ -9714,12 +9581,12 @@
     {
       "id": "got/hwas-1",
       "lemma": "ƕas",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/hwashun-1",
       "lemma": "ƕashun",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/hwass-1",
@@ -9745,12 +9612,12 @@
     {
       "id": "got/hwathar-1",
       "lemma": "ƕaþar",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/hwatharuh-1",
       "lemma": "ƕaþaruh",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/hwathjan-1",
@@ -9770,7 +9637,7 @@
     {
       "id": "got/hwazuh-1",
       "lemma": "ƕazuh",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/hwe-1",
@@ -9815,7 +9682,7 @@
     {
       "id": "got/hwileiks-1",
       "lemma": "ƕileiks",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/hwilftrjom-1",
@@ -9850,42 +9717,42 @@
     {
       "id": "got/i-1",
       "lemma": "-i",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/iaeirus-1",
       "lemma": "iaeirus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/iaireiko-1",
       "lemma": "iaireikō",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/iairusalem-1",
       "lemma": "iairusalēm",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/iairusaulwma-1",
       "lemma": "iairusaulwma",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/iakobus-1",
       "lemma": "iakōbus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/ibai-1",
       "lemma": "ibai",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/ibai-2",
       "lemma": "ibai",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "got/ibdaljin-1",
@@ -9920,7 +9787,7 @@
     {
       "id": "got/id-1",
       "lemma": "id-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/ida-1",
@@ -9950,7 +9817,7 @@
     {
       "id": "got/iesus-1",
       "lemma": "iēsūs",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/iftuma-1",
@@ -9960,52 +9827,52 @@
     {
       "id": "got/igqar-1",
       "lemma": "igqar",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/igs-1",
       "lemma": "-igs",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/ija-1",
       "lemma": "ija",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/ijos-1",
       "lemma": "ijōs",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/ik-1",
       "lemma": "ik",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/ikei-1",
       "lemma": "ikei",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/iku-1",
       "lemma": "iku",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/ila-1",
       "lemma": "-ila",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/in-1",
       "lemma": "in",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/in-2",
       "lemma": "in-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/in-frumistjam-1",
@@ -10037,7 +9904,7 @@
     {
       "id": "got/inassus-1",
       "lemma": "-inassus",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/inbrannjan-1",
@@ -10086,7 +9953,7 @@
     {
       "id": "got/ini-1",
       "lemma": "-ini",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/inilo-1",
@@ -10123,7 +9990,7 @@
     {
       "id": "got/inmanuel-1",
       "lemma": "inmanuēl",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/inn-1",
@@ -10143,8 +10010,7 @@
     {
       "id": "got/innana-1",
       "lemma": "innana",
-      "pos": "adv",
-      "split": "inn+ana"
+      "pos": "adv"
     },
     {
       "id": "got/innatbairan-1",
@@ -10217,7 +10083,7 @@
     {
       "id": "got/inon-1",
       "lemma": "-inōn",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/inrauhtjan-1",
@@ -10239,7 +10105,7 @@
     {
       "id": "got/ins-1",
       "lemma": "-ins",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/insaht-1",
@@ -10311,7 +10177,7 @@
     {
       "id": "got/inu-1",
       "lemma": "inu",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/inwagjan-1",
@@ -10344,8 +10210,7 @@
     {
       "id": "got/inwinds-1",
       "lemma": "inwinds",
-      "pos": "adj",
-      "split": "in+winds"
+      "pos": "adj"
     },
     {
       "id": "got/inwisands-1",
@@ -10360,47 +10225,47 @@
     {
       "id": "got/ioh-1",
       "lemma": "iōh",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/iohannes-1",
       "lemma": "iōhannēs",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/iosef-1",
       "lemma": "iōsēf",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/ioses-1",
       "lemma": "iōsēs",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/is-1",
       "lemma": "is",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/is-2",
       "lemma": "is",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/isak-1",
       "lemma": "isak",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/isks-1",
       "lemma": "-isks",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/israel-1",
       "lemma": "israēl",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/israeleites-1",
@@ -10410,12 +10275,12 @@
     {
       "id": "got/ists-1",
       "lemma": "-ists",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/ita-1",
       "lemma": "ita",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/itan-1",
@@ -10425,22 +10290,22 @@
     {
       "id": "got/ith-1",
       "lemma": "iþ",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/itha-1",
       "lemma": "-iþa",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/iu-1",
       "lemma": "iu",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/iua-1",
       "lemma": "iua",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/iudaia-1",
@@ -10476,7 +10341,7 @@
     {
       "id": "got/iuis-1",
       "lemma": "iuis",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/iumjo-1",
@@ -10496,8 +10361,7 @@
     {
       "id": "got/iupana-1",
       "lemma": "iupana",
-      "pos": "adv",
-      "split": "iup+ana"
+      "pos": "adv"
     },
     {
       "id": "got/iupathro-1",
@@ -10507,7 +10371,7 @@
     {
       "id": "got/ius-1",
       "lemma": "ius",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/iusila-1",
@@ -10522,42 +10386,42 @@
     {
       "id": "got/iza-1",
       "lemma": "-iza",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/ize-1",
       "lemma": "izē",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/izwar-1",
       "lemma": "izwar",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/ja-1",
       "lemma": "-ja",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/ja-2",
       "lemma": "ja",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "got/jabai-1",
       "lemma": "jabai",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/jah-1",
       "lemma": "jah",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/jai-1",
       "lemma": "jai",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "got/jainar-1",
@@ -10583,7 +10447,7 @@
     {
       "id": "got/jains-1",
       "lemma": "jains",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/jainthro-1",
@@ -10593,17 +10457,17 @@
     {
       "id": "got/jan-1",
       "lemma": "-jan",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/jaththe-1",
       "lemma": "jaþþē",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/jau-1",
       "lemma": "jau",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "got/jer-1",
@@ -10633,7 +10497,7 @@
     {
       "id": "got/jo-1",
       "lemma": "-jō",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/jota-1",
@@ -10688,12 +10552,12 @@
     {
       "id": "got/jus-1",
       "lemma": "jūs",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/jut-1",
       "lemma": "jut",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/juthan-1",
@@ -10703,7 +10567,7 @@
     {
       "id": "got/juzei-1",
       "lemma": "jūzei",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/kaballareis-1",
@@ -10713,7 +10577,7 @@
     {
       "id": "got/kaeinan-1",
       "lemma": "kaeinan",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/kaisar-1",
@@ -10948,7 +10812,7 @@
     {
       "id": "got/kunds-1",
       "lemma": "-kunds",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/kuni-1",
@@ -10973,7 +10837,7 @@
     {
       "id": "got/kwreinaius-1",
       "lemma": "kwreinaius",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/laggamodei-1",
@@ -11093,7 +10957,7 @@
     {
       "id": "got/landahlauts-1",
       "lemma": "landahlauts",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/landahlauts-2",
@@ -11228,8 +11092,7 @@
     {
       "id": "got/leikains-1",
       "lemma": "leikains",
-      "pos": "noun",
-      "split": "leik+ains"
+      "pos": "noun"
     },
     {
       "id": "got/leikan-1",
@@ -11244,8 +11107,7 @@
     {
       "id": "got/leikeis-1",
       "lemma": "leikeis",
-      "pos": "noun",
-      "split": "leik+eis"
+      "pos": "noun"
     },
     {
       "id": "got/leiki-1",
@@ -11255,7 +11117,7 @@
     {
       "id": "got/leiks-1",
       "lemma": "-leiks",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/lein-1",
@@ -11335,7 +11197,7 @@
     {
       "id": "got/liggs-1",
       "lemma": "-liggs",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/ligrs-1",
@@ -11525,7 +11387,7 @@
     {
       "id": "got/luk-1",
       "lemma": "lūk",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/lukan-1",
@@ -11545,7 +11407,7 @@
     {
       "id": "got/lukas-1",
       "lemma": "lūkās",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/lun-1",
@@ -11670,12 +11532,12 @@
     {
       "id": "got/makaidonja-1",
       "lemma": "makaidōnja",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/makidonja-1",
       "lemma": "makidōnja",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/makidons-1",
@@ -11785,7 +11647,7 @@
     {
       "id": "got/mannahun-1",
       "lemma": "mannahun",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/manniskodus-1",
@@ -11820,12 +11682,12 @@
     {
       "id": "got/maran-1",
       "lemma": "maran",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "got/maran-atha-1",
       "lemma": "maran aþa",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "got/marei-1",
@@ -11855,7 +11717,7 @@
     {
       "id": "got/marja-1",
       "lemma": "marja",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/marka-1",
@@ -11865,17 +11727,17 @@
     {
       "id": "got/markaillius-1",
       "lemma": "markaillius",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/markus-1",
       "lemma": "markus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/martha-1",
       "lemma": "marþa",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/martwr-1",
@@ -11930,7 +11792,7 @@
     {
       "id": "got/matthaius-1",
       "lemma": "matþaius",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/maudjan-1",
@@ -11975,7 +11837,7 @@
     {
       "id": "got/meins-1",
       "lemma": "meins",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/mekeis-1",
@@ -12000,7 +11862,7 @@
     {
       "id": "got/mena-1",
       "lemma": "mēna",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/menoths-1",
@@ -12015,7 +11877,7 @@
     {
       "id": "got/merila-1",
       "lemma": "mērila",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/meritha-1",
@@ -12155,7 +12017,7 @@
     {
       "id": "got/missa-1",
       "lemma": "missa-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/missadeths-1",
@@ -12210,12 +12072,12 @@
     {
       "id": "got/mith-2",
       "lemma": "miþ",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/mith-3",
       "lemma": "miþ-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/mithanakumbjan-1",
@@ -12245,7 +12107,7 @@
       "id": "got/mithgadauthnan-1",
       "lemma": "miþgadauþnan",
       "pos": "verb",
-      "split": "miþ+gadauþnan"
+      "split": "miþ+ga+dauþnan"
     },
     {
       "id": "got/mithgaggan-1",
@@ -12269,31 +12131,31 @@
       "id": "got/mithgasatjan-1",
       "lemma": "miþgasatjan",
       "pos": "verb",
-      "split": "miþ+gasatjan"
+      "split": "miþ+ga+satjan"
     },
     {
       "id": "got/mithgaswiltan-1",
       "lemma": "miþgaswiltan",
       "pos": "verb",
-      "split": "miþ+gaswiltan"
+      "split": "miþ+ga+swiltan"
     },
     {
       "id": "got/mithgatimrjan-1",
       "lemma": "miþgatimrjan",
       "pos": "verb",
-      "split": "miþ+gatimrjan"
+      "split": "miþ+ga+timrjan"
     },
     {
       "id": "got/mithgatiuhan-1",
       "lemma": "miþgatiuhan",
       "pos": "verb",
-      "split": "miþ+gatiuhan"
+      "split": "miþ+ga+tiuhan"
     },
     {
       "id": "got/mithgawisan-1",
       "lemma": "miþgawisan",
       "pos": "verb",
-      "split": "miþ+gawisan"
+      "split": "miþ+ga+wisan"
     },
     {
       "id": "got/mithinngaleithan-1",
@@ -12305,7 +12167,7 @@
       "id": "got/mithinsandjan-1",
       "lemma": "miþinsandjan",
       "pos": "verb",
-      "split": "miþ+insandjan"
+      "split": "miþ+in+sandjan"
     },
     {
       "id": "got/mithkaurjan-1",
@@ -12322,8 +12184,7 @@
     {
       "id": "got/mithlitjan-1",
       "lemma": "miþlitjan",
-      "pos": "verb",
-      "split": "miþ+litjan"
+      "pos": "verb"
     },
     {
       "id": "got/mithmatjan-1",
@@ -12387,7 +12248,7 @@
     {
       "id": "got/miththanei-1",
       "lemma": "miþþanei",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/miththiudanon-1",
@@ -12411,13 +12272,13 @@
       "id": "got/mithushramjan-1",
       "lemma": "miþushramjan",
       "pos": "verb",
-      "split": "miþ+ushramjan"
+      "split": "miþ+us+hramjan"
     },
     {
       "id": "got/mithuskeinan-1",
       "lemma": "miþuskeinan",
       "pos": "verb",
-      "split": "miþ+uskeinan"
+      "split": "miþ+us+keinan"
     },
     {
       "id": "got/mithweitwodjan-1",
@@ -12465,7 +12326,7 @@
     {
       "id": "got/moses-1",
       "lemma": "mōsēs",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/mota-1",
@@ -12541,7 +12402,7 @@
     {
       "id": "got/nabukaudaunausaur-1",
       "lemma": "nabukaudaunausaur",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/nadrs-1",
@@ -12556,7 +12417,7 @@
     {
       "id": "got/nahasson-1",
       "lemma": "nahassōn",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/nahtamats-1",
@@ -12591,7 +12452,7 @@
     {
       "id": "got/nan-1",
       "lemma": "-nan",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/naqadei-1",
@@ -12636,7 +12497,7 @@
     {
       "id": "got/naubaimbair-1",
       "lemma": "naubaimbair",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/naudibandi-1",
@@ -12651,7 +12512,7 @@
     {
       "id": "got/nauel-1",
       "lemma": "nauēl",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/nauh-1",
@@ -12686,17 +12547,17 @@
     {
       "id": "got/nazaraith-1",
       "lemma": "nazaraiþ",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/nds-1",
       "lemma": "-nds",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/ne-1",
       "lemma": "nē",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "got/nehw-1",
@@ -12706,7 +12567,7 @@
     {
       "id": "got/nehwa-1",
       "lemma": "nēƕa",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/nehwis-1",
@@ -12746,7 +12607,7 @@
     {
       "id": "got/ni-1",
       "lemma": "ni",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "got/ni-the-haldis-1",
@@ -12756,7 +12617,7 @@
     {
       "id": "got/nibai-1",
       "lemma": "nibai",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/nidwa-1",
@@ -12766,12 +12627,12 @@
     {
       "id": "got/nih-1",
       "lemma": "nih",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/nikaudemus-1",
       "lemma": "nikaudēmus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/niman-1",
@@ -12801,12 +12662,12 @@
     {
       "id": "got/niththan-1",
       "lemma": "niþþan",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/niu-1",
       "lemma": "niu",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "got/niuhseins-1",
@@ -12841,7 +12702,7 @@
     {
       "id": "got/niun-1",
       "lemma": "niun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/niun-hunda-1",
@@ -12861,7 +12722,7 @@
     {
       "id": "got/niuntehund-jah-niun-1",
       "lemma": "niuntēhund jah niun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/niutan-1",
@@ -12881,17 +12742,17 @@
     {
       "id": "got/nu-2",
       "lemma": "nu",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/nuh-1",
       "lemma": "nuh",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/nunu-1",
       "lemma": "nunu",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/nuta-1",
@@ -12901,17 +12762,17 @@
     {
       "id": "got/o-1",
       "lemma": "-ō",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/o-2",
       "lemma": "ō",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "got/o-3",
       "lemma": "ō",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "got/ogan-1",
@@ -12926,32 +12787,32 @@
     {
       "id": "got/on-1",
       "lemma": "-ōn",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/onds-1",
       "lemma": "-ōnds",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/ons-1",
       "lemma": "-ōns",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/osanna-1",
       "lemma": "ōsanna",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "got/osts-1",
       "lemma": "-ōsts",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/oza-1",
       "lemma": "-ōza",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/paida-1",
@@ -12966,12 +12827,12 @@
     {
       "id": "got/paitru-1",
       "lemma": "paitru",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/paitrus-1",
       "lemma": "paitrus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/papa-1",
@@ -12991,7 +12852,7 @@
     {
       "id": "got/paska-1",
       "lemma": "paska",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/paurpaura-1",
@@ -13011,7 +12872,7 @@
     {
       "id": "got/pawlus-1",
       "lemma": "pawlus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/peikabagms-1",
@@ -13041,7 +12902,7 @@
     {
       "id": "got/praitoriaun-1",
       "lemma": "praitōriaun",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/praizbwtairei-1",
@@ -13196,8 +13057,7 @@
     {
       "id": "got/ragineis-1",
       "lemma": "ragineis",
-      "pos": "noun",
-      "split": "ragin+eis"
+      "pos": "noun"
     },
     {
       "id": "got/raginon-1",
@@ -13227,7 +13087,7 @@
     {
       "id": "got/raihtis-1",
       "lemma": "raihtis",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/raihts-1",
@@ -13412,7 +13272,7 @@
     {
       "id": "got/ruma-1",
       "lemma": "rūma",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/rumons-1",
@@ -13437,17 +13297,17 @@
     {
       "id": "got/sa-1",
       "lemma": "sa",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/sa-2",
       "lemma": "sa",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/sabaillius-1",
       "lemma": "sabaillius",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/saban-1",
@@ -13467,7 +13327,7 @@
     {
       "id": "got/saei-1",
       "lemma": "saei",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/saggqa-1",
@@ -13487,22 +13347,22 @@
     {
       "id": "got/sah-1",
       "lemma": "sah",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/sah-2",
       "lemma": "sah",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/sahwazuh-1",
       "lemma": "saƕazuh",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/sai-1",
       "lemma": "sai",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "got/saian-1",
@@ -13512,7 +13372,7 @@
     {
       "id": "got/saihs-1",
       "lemma": "saihs",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/saihs-tigjus-1",
@@ -13617,7 +13477,7 @@
     {
       "id": "got/sama-1",
       "lemma": "sama",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/samafrathjis-1",
@@ -13652,8 +13512,7 @@
     {
       "id": "got/samaqiss-1",
       "lemma": "samaqiss",
-      "pos": "noun",
-      "split": "sama+qiss"
+      "pos": "noun"
     },
     {
       "id": "got/samasaiwals-1",
@@ -13683,7 +13542,7 @@
     {
       "id": "got/satana-1",
       "lemma": "satana",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/saths-1",
@@ -13703,12 +13562,12 @@
     {
       "id": "got/sauil-1",
       "lemma": "sauil",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/saulaumon-1",
       "lemma": "saulaumōn",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/sauls-1",
@@ -13748,23 +13607,22 @@
     {
       "id": "got/seimon-1",
       "lemma": "seimōn",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/seina-1",
       "lemma": "seina",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/seinagairns-1",
       "lemma": "seinagairns",
-      "pos": "adj",
-      "split": "seina+gairns"
+      "pos": "adj"
     },
     {
       "id": "got/seins-1",
       "lemma": "seins",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/seiteins-1",
@@ -13794,7 +13652,7 @@
     {
       "id": "got/si-1",
       "lemma": "si",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/sibakthani-1",
@@ -13809,7 +13667,7 @@
     {
       "id": "got/sibun-1",
       "lemma": "sibun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/sibuntehund-1",
@@ -13865,7 +13723,7 @@
     {
       "id": "got/sik-1",
       "lemma": "sik",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/sikls-1",
@@ -13875,7 +13733,7 @@
     {
       "id": "got/silba-1",
       "lemma": "silba",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/silbasiuneis-1",
@@ -13965,7 +13823,7 @@
     {
       "id": "got/sis-1",
       "lemma": "sis",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/sitan-1",
@@ -14305,7 +14163,7 @@
     {
       "id": "got/sna-1",
       "lemma": "-sna",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/snaga-1",
@@ -14350,7 +14208,7 @@
     {
       "id": "got/sns-1",
       "lemma": "-sns",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/snutrei-1",
@@ -14651,7 +14509,7 @@
     {
       "id": "got/sums-1",
       "lemma": "sums",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/sunau-1",
@@ -14676,7 +14534,7 @@
     {
       "id": "got/sunjaifrithas-1",
       "lemma": "sunjaifriþas",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/sunjeins-1",
@@ -14701,7 +14559,7 @@
     {
       "id": "got/sunno-1",
       "lemma": "sunnō",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/suns-1",
@@ -14717,7 +14575,7 @@
     {
       "id": "got/sunsei-1",
       "lemma": "sunsei",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/sunu-1",
@@ -14762,7 +14620,7 @@
     {
       "id": "got/swaei-1",
       "lemma": "swaei",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/swah-1",
@@ -14797,7 +14655,7 @@
     {
       "id": "got/swaleiks-1",
       "lemma": "swaleiks",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/swamms-1",
@@ -14827,19 +14685,17 @@
     {
       "id": "got/swaswe-1",
       "lemma": "swaswē",
-      "pos": "adv",
-      "split": "swa+swē"
+      "pos": "adv"
     },
     {
       "id": "got/swaswe-2",
       "lemma": "swaswē",
-      "pos": "other",
-      "split": "swa+swē"
+      "pos": "conj"
     },
     {
       "id": "got/swe-1",
       "lemma": "swē",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/swegnitha-1",
@@ -14889,8 +14745,7 @@
     {
       "id": "got/swethauh-1",
       "lemma": "swēþauh",
-      "pos": "adv",
-      "split": "swē+þauh"
+      "pos": "adv"
     },
     {
       "id": "got/swibls-1",
@@ -14960,7 +14815,7 @@
     {
       "id": "got/swinthila-1",
       "lemma": "swinþila",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/swinthnan-1",
@@ -14985,7 +14840,7 @@
     {
       "id": "got/swmaion-1",
       "lemma": "swmaiōn",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/swnagogafaths-1",
@@ -15005,7 +14860,7 @@
     {
       "id": "got/swria-1",
       "lemma": "swria",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/swultawairthja-1",
@@ -15055,7 +14910,7 @@
     {
       "id": "got/taihun-1",
       "lemma": "taihun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/taihun-thusundjos-1",
@@ -15120,7 +14975,7 @@
     {
       "id": "got/taleitha-1",
       "lemma": "taleiþa",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/tals-1",
@@ -15170,12 +15025,12 @@
     {
       "id": "got/teimauthaius-1",
       "lemma": "teimauþaius",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/teiws-1",
       "lemma": "teiws",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/tekan-1",
@@ -15190,7 +15045,7 @@
     {
       "id": "got/th-1",
       "lemma": "-þ",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/thadei-1",
@@ -15235,25 +15090,22 @@
     {
       "id": "got/thairh-1",
       "lemma": "þairh",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/thairharbaidjan-1",
       "lemma": "þairharbaidjan",
-      "pos": "verb",
-      "split": "þairh+arbaidjan"
+      "pos": "verb"
     },
     {
       "id": "got/thairhbairan-1",
       "lemma": "þairhbairan",
-      "pos": "verb",
-      "split": "þairh+bairan"
+      "pos": "verb"
     },
     {
       "id": "got/thairhgaggan-1",
       "lemma": "þairhgaggan",
-      "pos": "verb",
-      "split": "þairh+gaggan"
+      "pos": "verb"
     },
     {
       "id": "got/thairhgaleikon-1",
@@ -15263,26 +15115,22 @@
     {
       "id": "got/thairhleithan-1",
       "lemma": "þairhleiþan",
-      "pos": "verb",
-      "split": "þairh+leiþan"
+      "pos": "verb"
     },
     {
       "id": "got/thairhsaihwan-1",
       "lemma": "þairhsaiƕan",
-      "pos": "verb",
-      "split": "þairh+saiƕan"
+      "pos": "verb"
     },
     {
       "id": "got/thairhwakan-1",
       "lemma": "þairhwakan",
-      "pos": "verb",
-      "split": "þairh+wakan"
+      "pos": "verb"
     },
     {
       "id": "got/thairhwisan-1",
       "lemma": "þairhwisan",
-      "pos": "verb",
-      "split": "þairh+wisan"
+      "pos": "verb"
     },
     {
       "id": "got/thairko-1",
@@ -15292,7 +15140,7 @@
     {
       "id": "got/thaissalauneika-1",
       "lemma": "þaissalauneika",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/thaissalauneikaius-1",
@@ -15318,7 +15166,7 @@
     {
       "id": "got/thande-1",
       "lemma": "þandē",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/thane-gardei-1",
@@ -15363,12 +15211,12 @@
     {
       "id": "got/that-ain-1",
       "lemma": "þat-ain",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/thatahwah-1",
       "lemma": "þataƕah",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/thatain-1",
@@ -15383,7 +15231,7 @@
     {
       "id": "got/thatei-1",
       "lemma": "þatei",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/thathro-1",
@@ -15408,18 +15256,17 @@
     {
       "id": "got/thau-1",
       "lemma": "þau",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/thauh-1",
       "lemma": "þauh",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/thauhjabai-1",
       "lemma": "þauhjabai",
-      "pos": "other",
-      "split": "þauh+jabai"
+      "pos": "conj"
     },
     {
       "id": "got/thaurban-1",
@@ -15464,22 +15311,22 @@
     {
       "id": "got/the-1",
       "lemma": "þē",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "got/theei-1",
       "lemma": "þēei",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/thei-1",
       "lemma": "þei",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/thei-2",
       "lemma": "þei",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "got/theihan-1",
@@ -15499,7 +15346,7 @@
     {
       "id": "got/theins-1",
       "lemma": "þeins",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/thewis-1",
@@ -15534,7 +15381,7 @@
     {
       "id": "got/thishwazuh-1",
       "lemma": "þisƕazuh",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/thiubi-1",
@@ -15569,7 +15416,7 @@
     {
       "id": "got/thiudareiks-1",
       "lemma": "þiudareiks",
-      "pos": "noun",
+      "pos": "name",
       "split": "þiuda+reiks"
     },
     {
@@ -15666,7 +15513,7 @@
     {
       "id": "got/thomas-1",
       "lemma": "þōmās",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/thrafsteins-1",
@@ -15706,7 +15553,7 @@
     {
       "id": "got/threis-1",
       "lemma": "þreis",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/threis-tigjus-1",
@@ -15731,7 +15578,7 @@
     {
       "id": "got/thro-1",
       "lemma": "-þrō",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/throthjan-1",
@@ -15751,17 +15598,17 @@
     {
       "id": "got/ths-1",
       "lemma": "-þs",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/thu-1",
       "lemma": "þū",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/thuei-1",
       "lemma": "þūei",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/thugkjan-1",
@@ -15786,7 +15633,7 @@
     {
       "id": "got/thus-1",
       "lemma": "-þus",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/thusundi-1",
@@ -15877,17 +15724,17 @@
     {
       "id": "got/toja-1",
       "lemma": "tōja",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/toja-apaustaule-1",
       "lemma": "tōja apaustaulē",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/tojis-1",
       "lemma": "-tōjis",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/trauains-1",
@@ -15977,7 +15824,7 @@
     {
       "id": "got/tuz-1",
       "lemma": "tuz-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/tuzwerjan-1",
@@ -15992,7 +15839,7 @@
     {
       "id": "got/twai-1",
       "lemma": "twai",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/twai-tigjus-1",
@@ -16012,7 +15859,7 @@
     {
       "id": "got/twalif-1",
       "lemma": "twalif",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/tweifl-1",
@@ -16032,12 +15879,12 @@
     {
       "id": "got/tweihnai-1",
       "lemma": "tweihnai",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "got/twis-1",
       "lemma": "twis-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/twisstandan-1",
@@ -16057,7 +15904,7 @@
     {
       "id": "got/u-1",
       "lemma": "-u",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "got/ubilaba-1",
@@ -16092,7 +15939,7 @@
     {
       "id": "got/ubni-1",
       "lemma": "-ubni",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/uf-1",
@@ -16102,12 +15949,12 @@
     {
       "id": "got/uf-2",
       "lemma": "uf",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/uf-3",
       "lemma": "uf-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/ufaitheis-1",
@@ -16122,18 +15969,17 @@
     {
       "id": "got/ufar-2",
       "lemma": "ufar",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/ufar-3",
       "lemma": "ufar-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/ufarassjan-1",
       "lemma": "ufarassjan",
-      "pos": "verb",
-      "split": "ufar+assjan"
+      "pos": "verb"
     },
     {
       "id": "got/ufarassus-1",
@@ -16184,8 +16030,7 @@
     {
       "id": "got/ufarhafnan-1",
       "lemma": "ufarhafnan",
-      "pos": "verb",
-      "split": "ufar+hafnan"
+      "pos": "verb"
     },
     {
       "id": "got/ufarhamon-1",
@@ -16214,8 +16059,7 @@
     {
       "id": "got/ufarhleithrjan-1",
       "lemma": "ufarhleiþrjan",
-      "pos": "verb",
-      "split": "ufar+hleiþrjan"
+      "pos": "verb"
     },
     {
       "id": "got/ufarhugjan-1",
@@ -16270,13 +16114,12 @@
     {
       "id": "got/ufarmunnon-1",
       "lemma": "ufarmunnōn",
-      "pos": "verb",
-      "split": "ufar+munnōn"
+      "pos": "verb"
     },
     {
       "id": "got/ufaro-1",
       "lemma": "ufarō",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/ufarranneins-1",
@@ -16320,8 +16163,7 @@
     {
       "id": "got/ufartrusnjan-1",
       "lemma": "ufartrusnjan",
-      "pos": "verb",
-      "split": "ufar+trusnjan"
+      "pos": "verb"
     },
     {
       "id": "got/ufarwahsjan-1",
@@ -16416,7 +16258,7 @@
     {
       "id": "got/ufitahari-1",
       "lemma": "ufitahari",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/ufjo-1",
@@ -16507,17 +16349,17 @@
     {
       "id": "got/ugkar-1",
       "lemma": "ugkar",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/ugs-1",
       "lemma": "-ugs",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/uh-1",
       "lemma": "-uh",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/uhteigo-1",
@@ -16537,7 +16379,7 @@
     {
       "id": "got/uks-1",
       "lemma": "-uks",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/ulbandus-1",
@@ -16547,17 +16389,17 @@
     {
       "id": "got/uls-1",
       "lemma": "-uls",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/uma-1",
       "lemma": "-uma",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/un-1",
       "lemma": "un-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/unagands-1",
@@ -16653,7 +16495,7 @@
     {
       "id": "got/und-1",
       "lemma": "und",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/undar-1",
@@ -16663,7 +16505,7 @@
     {
       "id": "got/undar-2",
       "lemma": "undar",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/undarists-1",
@@ -16678,7 +16520,7 @@
     {
       "id": "got/undaro-1",
       "lemma": "undarō",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/undaurnimats-1",
@@ -16698,14 +16540,12 @@
     {
       "id": "got/undredan-1",
       "lemma": "undrēdan",
-      "pos": "verb",
-      "split": "und+rēdan"
+      "pos": "verb"
     },
     {
       "id": "got/undrinnan-1",
       "lemma": "undrinnan",
-      "pos": "verb",
-      "split": "und+rinnan"
+      "pos": "verb"
     },
     {
       "id": "got/unfagrs-1",
@@ -17041,7 +16881,7 @@
     {
       "id": "got/unsar-1",
       "lemma": "unsar",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "got/unselei-1",
@@ -17101,7 +16941,7 @@
     {
       "id": "got/unte-1",
       "lemma": "untē",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "got/unthathliuhan-1",
@@ -17281,12 +17121,12 @@
     {
       "id": "got/us-1",
       "lemma": "us",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/us-2",
       "lemma": "us-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "got/usagjan-1",
@@ -17303,8 +17143,7 @@
     {
       "id": "got/usaiwjan-1",
       "lemma": "usaiwjan",
-      "pos": "verb",
-      "split": "us+aiwjan"
+      "pos": "verb"
     },
     {
       "id": "got/usalthans-1",
@@ -17325,8 +17164,7 @@
     {
       "id": "got/usbaugjan-1",
       "lemma": "usbaugjan",
-      "pos": "verb",
-      "split": "us+baugjan"
+      "pos": "verb"
     },
     {
       "id": "got/usbeidan-1",
@@ -17369,14 +17207,12 @@
     {
       "id": "got/usbraidjan-1",
       "lemma": "usbraidjan",
-      "pos": "verb",
-      "split": "us+braidjan"
+      "pos": "verb"
     },
     {
       "id": "got/usbruknan-1",
       "lemma": "usbruknan",
-      "pos": "verb",
-      "split": "us+bruknan"
+      "pos": "verb"
     },
     {
       "id": "got/usbugjan-1",
@@ -17392,8 +17228,7 @@
     {
       "id": "got/usdaudjan-1",
       "lemma": "usdaudjan",
-      "pos": "verb",
-      "split": "us+daudjan"
+      "pos": "verb"
     },
     {
       "id": "got/usdaudo-1",
@@ -17430,8 +17265,7 @@
     {
       "id": "got/usfairina-1",
       "lemma": "usfairina",
-      "pos": "adj",
-      "split": "us+fairina"
+      "pos": "adj"
     },
     {
       "id": "got/usfartho-1",
@@ -17462,8 +17296,7 @@
     {
       "id": "got/usfodeins-1",
       "lemma": "usfōdeins",
-      "pos": "noun",
-      "split": "us+fōdeins"
+      "pos": "noun"
     },
     {
       "id": "got/usfraisan-1",
@@ -17474,8 +17307,7 @@
     {
       "id": "got/usfratwjan-1",
       "lemma": "usfratwjan",
-      "pos": "verb",
-      "split": "us+fratwjan"
+      "pos": "verb"
     },
     {
       "id": "got/usfulleins-1",
@@ -17503,14 +17335,12 @@
     {
       "id": "got/usgaisjan-1",
       "lemma": "usgaisjan",
-      "pos": "verb",
-      "split": "us+gaisjan"
+      "pos": "verb"
     },
     {
       "id": "got/usgeisnan-1",
       "lemma": "usgeisnan",
-      "pos": "verb",
-      "split": "us+geisnan"
+      "pos": "verb"
     },
     {
       "id": "got/usgiban-1",
@@ -17538,8 +17368,7 @@
     {
       "id": "got/usgutnan-1",
       "lemma": "usgutnan",
-      "pos": "verb",
-      "split": "us+gutnan"
+      "pos": "verb"
     },
     {
       "id": "got/ushafjan-1",
@@ -17573,20 +17402,17 @@
     {
       "id": "got/ushauhnan-1",
       "lemma": "ushauhnan",
-      "pos": "verb",
-      "split": "us+hauhnan"
+      "pos": "verb"
     },
     {
       "id": "got/ushinthan-1",
       "lemma": "ushinþan",
-      "pos": "verb",
-      "split": "us+hinþan"
+      "pos": "verb"
     },
     {
       "id": "got/ushlaupan-1",
       "lemma": "ushlaupan",
-      "pos": "verb",
-      "split": "us+hlaupan"
+      "pos": "verb"
     },
     {
       "id": "got/ushneiwan-1",
@@ -17609,14 +17435,12 @@
     {
       "id": "got/ushrisjan-1",
       "lemma": "ushrisjan",
-      "pos": "verb",
-      "split": "us+hrisjan"
+      "pos": "verb"
     },
     {
       "id": "got/ushulon-1",
       "lemma": "ushulōn",
-      "pos": "verb",
-      "split": "us+hulōn"
+      "pos": "verb"
     },
     {
       "id": "got/uskannjan-1",
@@ -17656,8 +17480,7 @@
     {
       "id": "got/uslaubjan-1",
       "lemma": "uslaubjan",
-      "pos": "verb",
-      "split": "us+laubjan"
+      "pos": "verb"
     },
     {
       "id": "got/uslauseins-1",
@@ -17701,8 +17524,7 @@
     {
       "id": "got/usluknan-1",
       "lemma": "usluknan",
-      "pos": "verb",
-      "split": "us+luknan"
+      "pos": "verb"
     },
     {
       "id": "got/usluneins-1",
@@ -17736,8 +17558,7 @@
     {
       "id": "got/usmernan-1",
       "lemma": "usmērnan",
-      "pos": "verb",
-      "split": "us+mērnan"
+      "pos": "verb"
     },
     {
       "id": "got/usmet-1",
@@ -17765,8 +17586,7 @@
     {
       "id": "got/usqiss-1",
       "lemma": "usqiss",
-      "pos": "noun",
-      "split": "us+qiss"
+      "pos": "noun"
     },
     {
       "id": "got/usqistjan-1",
@@ -17835,14 +17655,12 @@
     {
       "id": "got/usskarjan-1",
       "lemma": "usskarjan",
-      "pos": "verb",
-      "split": "us+skarjan"
+      "pos": "verb"
     },
     {
       "id": "got/usskaws-1",
       "lemma": "usskaws",
-      "pos": "adj",
-      "split": "us+skaws"
+      "pos": "adj"
     },
     {
       "id": "got/ussokjan-1",
@@ -17859,8 +17677,7 @@
     {
       "id": "got/usstaggan-1",
       "lemma": "usstaggan",
-      "pos": "verb",
-      "split": "us+staggan"
+      "pos": "verb"
     },
     {
       "id": "got/usstandan-1",
@@ -17871,8 +17688,7 @@
     {
       "id": "got/usstass-1",
       "lemma": "usstass",
-      "pos": "noun",
-      "split": "us+stass"
+      "pos": "noun"
     },
     {
       "id": "got/ussteigan-1",
@@ -17915,8 +17731,7 @@
     {
       "id": "got/usthriutan-1",
       "lemma": "usþriutan",
-      "pos": "verb",
-      "split": "us+þriutan"
+      "pos": "verb"
     },
     {
       "id": "got/usthrotheins-1",
@@ -17932,8 +17747,7 @@
     {
       "id": "got/usthulains-1",
       "lemma": "usþulains",
-      "pos": "noun",
-      "split": "us+þulains"
+      "pos": "noun"
     },
     {
       "id": "got/usthulan-1",
@@ -17984,8 +17798,7 @@
     {
       "id": "got/uswakjan-1",
       "lemma": "uswakjan",
-      "pos": "verb",
-      "split": "us+wakjan"
+      "pos": "verb"
     },
     {
       "id": "got/uswalteins-1",
@@ -18001,8 +17814,7 @@
     {
       "id": "got/uswalugjan-1",
       "lemma": "uswalugjan",
-      "pos": "verb",
-      "split": "us+walugjan"
+      "pos": "verb"
     },
     {
       "id": "got/uswandi-1",
@@ -18039,8 +17851,7 @@
     {
       "id": "got/usweihs-1",
       "lemma": "usweihs",
-      "pos": "adj",
-      "split": "us+weihs"
+      "pos": "adj"
     },
     {
       "id": "got/uswena-1",
@@ -18081,7 +17892,7 @@
     {
       "id": "got/utana-2",
       "lemma": "ūtana",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/utathro-1",
@@ -18166,7 +17977,7 @@
     {
       "id": "got/wai-1",
       "lemma": "wai",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "got/waian-1",
@@ -18272,8 +18083,7 @@
     {
       "id": "got/wainei-1",
       "lemma": "wainei",
-      "pos": "other",
-      "split": "wai+nei"
+      "pos": "intj"
     },
     {
       "id": "got/waips-1",
@@ -18354,7 +18164,7 @@
     {
       "id": "got/wairths-1",
       "lemma": "-wairþs",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/wairths-2",
@@ -18449,8 +18259,7 @@
     {
       "id": "got/wanains-1",
       "lemma": "wanains",
-      "pos": "noun",
-      "split": "wan+ains"
+      "pos": "noun"
     },
     {
       "id": "got/wandjan-1",
@@ -18671,7 +18480,7 @@
     {
       "id": "got/weis-2",
       "lemma": "weis",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/weitan-1",
@@ -18726,7 +18535,7 @@
     {
       "id": "got/wereka-1",
       "lemma": "wērēka",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/widuwairna-1",
@@ -18776,7 +18585,7 @@
     {
       "id": "got/wiljarith-1",
       "lemma": "wiljariþ",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/wiltheis-1",
@@ -18831,7 +18640,7 @@
     {
       "id": "got/wintrus-1",
       "lemma": "-wintrus",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "got/wintrus-2",
@@ -18871,7 +18680,7 @@
     {
       "id": "got/wit-1",
       "lemma": "wit",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "got/witan-1",
@@ -18891,25 +18700,22 @@
     {
       "id": "got/withra-1",
       "lemma": "wiþra",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "got/withragaggan-1",
       "lemma": "wiþragaggan",
-      "pos": "verb",
-      "split": "wiþra+gaggan"
+      "pos": "verb"
     },
     {
       "id": "got/withragamotjan-1",
       "lemma": "wiþragamōtjan",
-      "pos": "verb",
-      "split": "wiþra+gamōtjan"
+      "pos": "verb"
     },
     {
       "id": "got/withrawairths-1",
       "lemma": "wiþrawairþs",
-      "pos": "adj",
-      "split": "wiþra+wairþs"
+      "pos": "adj"
     },
     {
       "id": "got/withrus-1",
@@ -18919,7 +18725,7 @@
     {
       "id": "got/witireiks-1",
       "lemma": "witireiks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/witodafasteis-1",
@@ -19079,7 +18885,7 @@
     {
       "id": "got/wulfila-1",
       "lemma": "wulfila",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/wulfs-1",
@@ -19139,47 +18945,47 @@
     {
       "id": "got/xau-1",
       "lemma": "xau",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/xaus-1",
       "lemma": "xaus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/xristu-1",
       "lemma": "xristu",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/xristus-1",
       "lemma": "xristus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/xs-1",
       "lemma": "xs",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/xu-1",
       "lemma": "xu",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/xus-1",
       "lemma": "xus",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/zakarias-1",
       "lemma": "zakarias",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "got/zelotes-1",
       "lemma": "zēlōtēs",
-      "pos": "noun"
+      "pos": "name"
     }
   ]
 }

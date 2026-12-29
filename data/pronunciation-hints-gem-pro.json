@@ -3,7 +3,7 @@
   "language": "gem-pro",
   "stats": {
     "total_active": 5764,
-    "with_split": 147,
+    "with_split": 112,
     "with_dotted": 0,
     "undotted_unresolved": 0,
     "with_twin_macroned": 0,
@@ -18,12 +18,12 @@
     {
       "id": "gem-pro/ab-2",
       "lemma": "ab",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/aba-1",
       "lemma": "aba-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/abagebana-1",
@@ -198,7 +198,7 @@
     {
       "id": "gem-pro/after-2",
       "lemma": "after",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/afteraz-1",
@@ -263,12 +263,12 @@
     {
       "id": "gem-pro/agilaz-1",
       "lemma": "Agilaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/agithewaz-1",
       "lemma": "Agiþewaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/agitho-1",
@@ -378,17 +378,17 @@
     {
       "id": "gem-pro/ahtou-1",
       "lemma": "ahtōu",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/ahtoutehun-1",
       "lemma": "ahtōutehun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/ahtoutehunda-1",
       "lemma": "ahtōutēhundą",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/ahtudo-1",
@@ -408,7 +408,7 @@
     {
       "id": "gem-pro/ai-1",
       "lemma": "-ai",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/aibraz-1",
@@ -648,7 +648,7 @@
     {
       "id": "gem-pro/ainalif-1",
       "lemma": "ainalif",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/ainalikaz-1",
@@ -683,7 +683,7 @@
     {
       "id": "gem-pro/ainaz-1",
       "lemma": "ainaz",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/ainijaz-1",
@@ -843,7 +843,7 @@
     {
       "id": "gem-pro/ak-1",
       "lemma": "ak",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/akana-1",
@@ -888,7 +888,7 @@
     {
       "id": "gem-pro/ala-1",
       "lemma": "ala-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/alahwitaz-1",
@@ -928,7 +928,7 @@
     {
       "id": "gem-pro/alariks-1",
       "lemma": "Alarīks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/alasno-1",
@@ -953,7 +953,7 @@
     {
       "id": "gem-pro/alaz-1",
       "lemma": "-alaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/alaz-2",
@@ -968,12 +968,12 @@
     {
       "id": "gem-pro/albigaizaz-1",
       "lemma": "Albigaizaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/albiharjaz-1",
       "lemma": "Albiharjaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/albits-1",
@@ -1088,7 +1088,7 @@
     {
       "id": "gem-pro/aljaz-1",
       "lemma": "aljaz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/alko-1",
@@ -1098,7 +1098,7 @@
     {
       "id": "gem-pro/allaz-1",
       "lemma": "allaz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/althi-1",
@@ -1128,7 +1128,7 @@
     {
       "id": "gem-pro/amalariks-1",
       "lemma": "Amalarīks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/ambahtaz-1",
@@ -1153,7 +1153,7 @@
     {
       "id": "gem-pro/amisi-1",
       "lemma": "Amisī",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/amliz-1",
@@ -1193,7 +1193,7 @@
     {
       "id": "gem-pro/an-2",
       "lemma": "an",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/ana-1",
@@ -1208,7 +1208,7 @@
     {
       "id": "gem-pro/ana-3",
       "lemma": "ana-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/ana-handu-gangana-1",
@@ -1261,12 +1261,12 @@
     {
       "id": "gem-pro/anaz-1",
       "lemma": "-anaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/anda-1",
       "lemma": "anda-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/andabindana-1",
@@ -1306,7 +1306,7 @@
     {
       "id": "gem-pro/andaswaruz-1",
       "lemma": "Andaswaruz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/andawardaz-1",
@@ -1331,7 +1331,7 @@
     {
       "id": "gem-pro/andi-1",
       "lemma": "andi",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/andijalausaz-1",
@@ -1446,7 +1446,7 @@
     {
       "id": "gem-pro/aniz-1",
       "lemma": "-aniz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ankijo-1",
@@ -1511,12 +1511,12 @@
     {
       "id": "gem-pro/ansulaibaz-1",
       "lemma": "Ansulaibaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/ansuwaldaz-1",
       "lemma": "Ansuwaldaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/ansuz-1",
@@ -1556,17 +1556,17 @@
     {
       "id": "gem-pro/anulaibaz-1",
       "lemma": "Anulaibaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/anulo-1",
       "lemma": "Anulô",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/anz-1",
       "lemma": "-anz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/apaldraz-1",
@@ -1776,7 +1776,7 @@
     {
       "id": "gem-pro/arnuwulfaz-1",
       "lemma": "Arnuwulfaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/arnuz-1",
@@ -1826,7 +1826,7 @@
     {
       "id": "gem-pro/as-1",
       "lemma": "-as",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/asjo-1",
@@ -1836,12 +1836,12 @@
     {
       "id": "gem-pro/askabergaz-1",
       "lemma": "Askabergaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/askaburgz-1",
       "lemma": "Askaburgz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/askaz-1",
@@ -1886,7 +1886,7 @@
     {
       "id": "gem-pro/at-1",
       "lemma": "at",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/atalaz-1",
@@ -1921,12 +1921,12 @@
     {
       "id": "gem-pro/athalagaizaz-1",
       "lemma": "Aþalagaizaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/athalawulfaz-1",
       "lemma": "Aþalawulfaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/athalaz-1",
@@ -2001,7 +2001,7 @@
     {
       "id": "gem-pro/audamunduz-1",
       "lemma": "Audamunduz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/audanaz-1",
@@ -2011,7 +2011,7 @@
     {
       "id": "gem-pro/audariks-1",
       "lemma": "Audarīks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/audawakraz-1",
@@ -2026,12 +2026,12 @@
     {
       "id": "gem-pro/audawiniz-1",
       "lemma": "Audawiniz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/audawulfaz-1",
       "lemma": "Audawulfaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/audaz-1",
@@ -2061,7 +2061,7 @@
     {
       "id": "gem-pro/auk-2",
       "lemma": "auk",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/aukana-1",
@@ -2147,7 +2147,7 @@
     {
       "id": "gem-pro/austro-1",
       "lemma": "Austrǭ",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/austromenoths-1",
@@ -2182,7 +2182,7 @@
     {
       "id": "gem-pro/auz-1",
       "lemma": "-auz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/auziwandilaz-1",
@@ -2242,22 +2242,22 @@
     {
       "id": "gem-pro/az-1",
       "lemma": "-az",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/az-2",
       "lemma": "-az",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/az-3",
       "lemma": "-az",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/az-4",
       "lemma": "-az",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/azaniz-1",
@@ -2297,7 +2297,7 @@
     {
       "id": "gem-pro/badwinjo-1",
       "lemma": "Badwinjō",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/badwo-1",
@@ -2307,7 +2307,7 @@
     {
       "id": "gem-pro/badwohildiz-1",
       "lemma": "Badwōhildiz",
-      "pos": "noun",
+      "pos": "name",
       "split": "badwō+hildiz"
     },
     {
@@ -2318,7 +2318,7 @@
     {
       "id": "gem-pro/bai-1",
       "lemma": "bai",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/baidijana-1",
@@ -2348,8 +2348,7 @@
     {
       "id": "gem-pro/baitilaz-1",
       "lemma": "baitilaz",
-      "pos": "noun",
-      "split": "bai+tilaz"
+      "pos": "noun"
     },
     {
       "id": "gem-pro/baitisla-1",
@@ -2369,7 +2368,7 @@
     {
       "id": "gem-pro/bajahaimaz-1",
       "lemma": "Bajahaimaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/bajaz-1",
@@ -2409,7 +2408,7 @@
     {
       "id": "gem-pro/baldraz-1",
       "lemma": "Baldraz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/balgijana-1",
@@ -2574,7 +2573,7 @@
     {
       "id": "gem-pro/bardilaz-1",
       "lemma": "Bardilaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/bardo-1",
@@ -2679,7 +2678,7 @@
     {
       "id": "gem-pro/batawjo-1",
       "lemma": "Batawjō",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/bataz-1",
@@ -2884,7 +2883,7 @@
     {
       "id": "gem-pro/berhtameraz-1",
       "lemma": "Berhtamēraz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/berhtaz-1",
@@ -2974,12 +2973,12 @@
     {
       "id": "gem-pro/bi-1",
       "lemma": "bi",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/bi-2",
       "lemma": "bi-",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/bibana-1",
@@ -3005,8 +3004,7 @@
     {
       "id": "gem-pro/bidjana-1",
       "lemma": "bidjaną",
-      "pos": "verb",
-      "split": "bi+djaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/bidona-1",
@@ -3046,8 +3044,7 @@
     {
       "id": "gem-pro/bikjana-1",
       "lemma": "bikjaną",
-      "pos": "verb",
-      "split": "bi+kjaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/bikjo-1",
@@ -3080,8 +3077,7 @@
     {
       "id": "gem-pro/bindana-1",
       "lemma": "bindaną",
-      "pos": "verb",
-      "split": "bi+ndaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/binemana-1",
@@ -3103,8 +3099,7 @@
     {
       "id": "gem-pro/birhtijana-1",
       "lemma": "birhtijaną",
-      "pos": "verb",
-      "split": "bi+rhtijaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/birkijo-1",
@@ -3148,8 +3143,7 @@
     {
       "id": "gem-pro/bistalkona-1",
       "lemma": "bistalkōną",
-      "pos": "verb",
-      "split": "bi+stalkōną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/bistandana-1",
@@ -3913,7 +3907,7 @@
     {
       "id": "gem-pro/brunjohildiz-1",
       "lemma": "Brunjōhildiz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/brunnaz-1",
@@ -4483,7 +4477,7 @@
     {
       "id": "gem-pro/daugardaz-1",
       "lemma": "Daugardaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/daugijana-1",
@@ -4798,7 +4792,7 @@
     {
       "id": "gem-pro/domaz-1",
       "lemma": "-dōmaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/domaz-2",
@@ -4823,7 +4817,7 @@
     {
       "id": "gem-pro/donawjaz-1",
       "lemma": "Dōnawjaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/drabana-1",
@@ -4913,7 +4907,7 @@
     {
       "id": "gem-pro/dre-1",
       "lemma": "-drê",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/dreno-1",
@@ -5313,7 +5307,7 @@
     {
       "id": "gem-pro/duthiz-1",
       "lemma": "-dūþiz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/duttaz-1",
@@ -5433,7 +5427,7 @@
     {
       "id": "gem-pro/efthau-1",
       "lemma": "efþau",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/egulaz-1",
@@ -5443,12 +5437,12 @@
     {
       "id": "gem-pro/eh-1",
       "lemma": "eh",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "gem-pro/ehthau-1",
       "lemma": "ehþau",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/ehwaraido-1",
@@ -5463,12 +5457,12 @@
     {
       "id": "gem-pro/ek-1",
       "lemma": "ek",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/eka-1",
       "lemma": "eka",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/elaz-1",
@@ -5508,7 +5502,7 @@
     {
       "id": "gem-pro/enu-1",
       "lemma": "ēnu",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/erbo-1",
@@ -5538,12 +5532,12 @@
     {
       "id": "gem-pro/ermunahildiz-1",
       "lemma": "Ermunahildiz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/ermunaz-1",
       "lemma": "Ermunaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/ermunaz-2",
@@ -5588,7 +5582,7 @@
     {
       "id": "gem-pro/ertho-1",
       "lemma": "Erþō",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/ertho-2",
@@ -5688,7 +5682,7 @@
     {
       "id": "gem-pro/eutalanda-1",
       "lemma": "Eutalandą",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/eutaz-1",
@@ -5958,7 +5952,7 @@
     {
       "id": "gem-pro/fane-1",
       "lemma": "fanē",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/fanga-1",
@@ -6013,7 +6007,7 @@
     {
       "id": "gem-pro/far-wela-1",
       "lemma": "far wela",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "gem-pro/fara-1",
@@ -6208,7 +6202,7 @@
     {
       "id": "gem-pro/fedurtehun-1",
       "lemma": "fedurtehun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/fedurtho-1",
@@ -6223,12 +6217,12 @@
     {
       "id": "gem-pro/fedwor-1",
       "lemma": "fedwōr",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/fedwor-tigiwiz-1",
       "lemma": "fedwōr tigiwiz",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/fegijana-1",
@@ -6323,7 +6317,7 @@
     {
       "id": "gem-pro/felu-2",
       "lemma": "felu",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/felufaihaz-1",
@@ -6444,7 +6438,7 @@
     {
       "id": "gem-pro/fethur-1",
       "lemma": "feþur-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/fethurfalthaz-1",
@@ -6514,17 +6508,17 @@
     {
       "id": "gem-pro/fimf-1",
       "lemma": "fimf",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/fimf-tigiwiz-1",
       "lemma": "fimf tigiwiz",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/fimftehun-1",
       "lemma": "fimftehun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/fimfto-1",
@@ -6584,7 +6578,7 @@
     {
       "id": "gem-pro/firi-1",
       "lemma": "firi-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/firigripana-1",
@@ -7009,7 +7003,7 @@
     {
       "id": "gem-pro/fra-1",
       "lemma": "fra-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/fraberana-1",
@@ -7073,8 +7067,7 @@
     {
       "id": "gem-pro/fraisana-1",
       "lemma": "fraisaną",
-      "pos": "verb",
-      "split": "fra+isaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/fraiso-1",
@@ -7084,14 +7077,12 @@
     {
       "id": "gem-pro/fraisona-1",
       "lemma": "fraisōną",
-      "pos": "verb",
-      "split": "fra+isōną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/fraistona-1",
       "lemma": "fraistōną",
-      "pos": "verb",
-      "split": "fra+istōną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/fraiwa-1",
@@ -7158,8 +7149,7 @@
     {
       "id": "gem-pro/fraluznana-1",
       "lemma": "fraluznaną",
-      "pos": "verb",
-      "split": "fra+luznaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/fram-1",
@@ -7169,7 +7159,7 @@
     {
       "id": "gem-pro/fram-2",
       "lemma": "fram",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/framathiz-1",
@@ -7179,8 +7169,7 @@
     {
       "id": "gem-pro/framathjana-1",
       "lemma": "framaþjaną",
-      "pos": "verb",
-      "split": "fra+maþjaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/framaz-1",
@@ -7195,8 +7184,7 @@
     {
       "id": "gem-pro/framjana-1",
       "lemma": "framjaną",
-      "pos": "verb",
-      "split": "fra+mjaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/framona-1",
@@ -7223,8 +7211,7 @@
     {
       "id": "gem-pro/frathjana-1",
       "lemma": "fraþjaną",
-      "pos": "verb",
-      "split": "fra+þjaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/fratrudana-1",
@@ -7235,8 +7222,7 @@
     {
       "id": "gem-pro/fratwijana-1",
       "lemma": "fratwijaną",
-      "pos": "verb",
-      "split": "fra+twijaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/frawalikaz-1",
@@ -7388,7 +7374,7 @@
     {
       "id": "gem-pro/frijjo-1",
       "lemma": "Frijjō",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/frijo-1",
@@ -7458,12 +7444,12 @@
     {
       "id": "gem-pro/frithuberhtaz-1",
       "lemma": "Friþuberhtaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/frithugaizaz-1",
       "lemma": "Friþugaizaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/frithulanda-1",
@@ -7478,12 +7464,12 @@
     {
       "id": "gem-pro/frithumunduz-1",
       "lemma": "Friþumunduz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/frithuriks-1",
       "lemma": "Friþurīks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/frithusamaz-1",
@@ -7513,7 +7499,7 @@
     {
       "id": "gem-pro/frodo-1",
       "lemma": "Frōdô",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/froi-1",
@@ -7633,7 +7619,7 @@
     {
       "id": "gem-pro/fulkamerijaz-1",
       "lemma": "Fulkamērijaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/fulkawiga-1",
@@ -7698,7 +7684,7 @@
     {
       "id": "gem-pro/fulu-2",
       "lemma": "fulu",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/fun-1",
@@ -7743,12 +7729,12 @@
     {
       "id": "gem-pro/furai-2",
       "lemma": "furai",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/furai-3",
       "lemma": "furai-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/furaidurja-1",
@@ -7846,12 +7832,12 @@
     {
       "id": "gem-pro/furi-2",
       "lemma": "furi",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/furi-3",
       "lemma": "furi-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/furibeudana-1",
@@ -7924,7 +7910,7 @@
     {
       "id": "gem-pro/ga-1",
       "lemma": "ga-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/gab-1",
@@ -7934,8 +7920,7 @@
     {
       "id": "gem-pro/gabbona-1",
       "lemma": "gabbōną",
-      "pos": "verb",
-      "split": "ga+bbōną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gaberana-1",
@@ -7974,8 +7959,7 @@
     {
       "id": "gem-pro/gaburjona-1",
       "lemma": "gaburjōną",
-      "pos": "verb",
-      "split": "ga+burjōną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gaburthiz-1",
@@ -8032,13 +8016,12 @@
     {
       "id": "gem-pro/gagin-1",
       "lemma": "gagin",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/gaginjana-1",
       "lemma": "gaginjaną",
-      "pos": "verb",
-      "split": "ga+ginjaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gagulaz-1",
@@ -8101,8 +8084,7 @@
     {
       "id": "gem-pro/gaigijana-1",
       "lemma": "gaigijaną",
-      "pos": "verb",
-      "split": "ga+igijaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gailaz-1",
@@ -8112,8 +8094,7 @@
     {
       "id": "gem-pro/gailijana-1",
       "lemma": "gailijaną",
-      "pos": "verb",
-      "split": "ga+ilijaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gailo-1",
@@ -8143,27 +8124,27 @@
     {
       "id": "gem-pro/gaizafrithuz-1",
       "lemma": "Gaizafriþuz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/gaizaharduz-1",
       "lemma": "Gaizaharduz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/gaizariks-1",
       "lemma": "Gaizarīks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/gaizawaldaz-1",
       "lemma": "Gaizawaldaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/gaizawulfaz-1",
       "lemma": "Gaizawulfaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/gaizaz-1",
@@ -8204,8 +8185,7 @@
     {
       "id": "gem-pro/galdijana-1",
       "lemma": "galdijaną",
-      "pos": "verb",
-      "split": "ga+ldijaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/galdijaz-1",
@@ -8241,8 +8221,7 @@
     {
       "id": "gem-pro/galikona-1",
       "lemma": "galīkōną",
-      "pos": "verb",
-      "split": "ga+līkōną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gallo-1",
@@ -8267,8 +8246,7 @@
     {
       "id": "gem-pro/galpona-1",
       "lemma": "galpōną",
-      "pos": "verb",
-      "split": "ga+lpōną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gamainijana-1",
@@ -8359,8 +8337,7 @@
     {
       "id": "gem-pro/gangana-1",
       "lemma": "ganganą",
-      "pos": "verb",
-      "split": "ga+nganą"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gangaz-1",
@@ -8375,8 +8352,7 @@
     {
       "id": "gem-pro/gangijana-1",
       "lemma": "gangijaną",
-      "pos": "verb",
-      "split": "ga+ngijaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gangijo-1",
@@ -8406,8 +8382,7 @@
     {
       "id": "gem-pro/ganhatjana-1",
       "lemma": "ganhatjaną",
-      "pos": "verb",
-      "split": "ga+nhatjaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/ganhtiz-1",
@@ -8432,8 +8407,7 @@
     {
       "id": "gem-pro/ganogijana-1",
       "lemma": "ganōgijaną",
-      "pos": "verb",
-      "split": "ga+nōgijaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gans-1",
@@ -8443,8 +8417,7 @@
     {
       "id": "gem-pro/ganugana-1",
       "lemma": "ganuganą",
-      "pos": "verb",
-      "split": "ga+nuganą"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/ganuhtiz-1",
@@ -8542,8 +8515,7 @@
     {
       "id": "gem-pro/garwakona-1",
       "lemma": "garwakōną",
-      "pos": "verb",
-      "split": "ga+rwakōną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/garwaz-1",
@@ -8558,8 +8530,7 @@
     {
       "id": "gem-pro/garwijana-1",
       "lemma": "garwijaną",
-      "pos": "verb",
-      "split": "ga+rwijaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/garwitho-1",
@@ -8644,8 +8615,7 @@
     {
       "id": "gem-pro/gaumijana-1",
       "lemma": "gaumijaną",
-      "pos": "verb",
-      "split": "ga+umijaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gaumo-1",
@@ -8665,8 +8635,7 @@
     {
       "id": "gem-pro/gausijana-1",
       "lemma": "gausijaną",
-      "pos": "verb",
-      "split": "ga+usijaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gautaz-1",
@@ -8681,8 +8650,7 @@
     {
       "id": "gem-pro/gawahwana-1",
       "lemma": "gawahwaną",
-      "pos": "verb",
-      "split": "ga+wahwaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gawedana-1",
@@ -8726,8 +8694,7 @@
     {
       "id": "gem-pro/gawjana-1",
       "lemma": "gawjaną",
-      "pos": "verb",
-      "split": "ga+wjaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/gawrekana-1",
@@ -8913,7 +8880,7 @@
     {
       "id": "gem-pro/gin-1",
       "lemma": "-gin",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "gem-pro/ginana-1",
@@ -9143,7 +9110,7 @@
     {
       "id": "gem-pro/go-1",
       "lemma": "-gô",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/go-2",
@@ -9343,7 +9310,7 @@
     {
       "id": "gem-pro/grimaz-1",
       "lemma": "Grīmaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/grimmalikaz-1",
@@ -9623,17 +9590,17 @@
     {
       "id": "gem-pro/gunthiharjaz-1",
       "lemma": "Gunþiharjaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/gunthilaibaz-1",
       "lemma": "Gunþilaibaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/gunthiwulfaz-1",
       "lemma": "Gunþiwulfaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/gunthiz-1",
@@ -9883,7 +9850,7 @@
     {
       "id": "gem-pro/haimariks-1",
       "lemma": "Haimarīks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/haimatjana-1",
@@ -10389,7 +10356,7 @@
     {
       "id": "gem-pro/harjabrandaz-1",
       "lemma": "Harjabrandaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/harjafardiz-1",
@@ -10404,7 +10371,7 @@
     {
       "id": "gem-pro/harjagastiz-1",
       "lemma": "Harjagastiz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/harjamann-1",
@@ -10414,7 +10381,7 @@
     {
       "id": "gem-pro/harjamodaz-1",
       "lemma": "Harjamōdaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/harjanaz-1",
@@ -10424,7 +10391,7 @@
     {
       "id": "gem-pro/harjawaldaz-1",
       "lemma": "Harjawaldaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/harjawegaz-1",
@@ -10524,7 +10491,7 @@
     {
       "id": "gem-pro/haswaz-1",
       "lemma": "Haswaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/haswaz-2",
@@ -10544,7 +10511,7 @@
     {
       "id": "gem-pro/hathuwulfaz-1",
       "lemma": "Haþuwulfaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/hathuz-1",
@@ -10754,7 +10721,7 @@
     {
       "id": "gem-pro/helpariks-1",
       "lemma": "Helparīks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/helpo-1",
@@ -10844,7 +10811,7 @@
     {
       "id": "gem-pro/hes-1",
       "lemma": "hes",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/heso-1",
@@ -10869,12 +10836,12 @@
     {
       "id": "gem-pro/hezoi-1",
       "lemma": "hezōi",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/hezoz-1",
       "lemma": "hezōz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/hidre-1",
@@ -10889,17 +10856,17 @@
     {
       "id": "gem-pro/hijo-1",
       "lemma": "hijō",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/hildibrandaz-1",
       "lemma": "Hildibrandaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/hildiriks-1",
       "lemma": "Hildirīks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/hildiz-1",
@@ -10909,7 +10876,7 @@
     {
       "id": "gem-pro/himaz-1",
       "lemma": "himaz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/himinaz-1",
@@ -10919,7 +10886,7 @@
     {
       "id": "gem-pro/himmai-1",
       "lemma": "himmai",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/hinder-1",
@@ -10929,7 +10896,7 @@
     {
       "id": "gem-pro/hinder-2",
       "lemma": "hinder",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/hinderona-1",
@@ -10969,7 +10936,7 @@
     {
       "id": "gem-pro/hit-1",
       "lemma": "hit",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/hitjo-1",
@@ -11019,12 +10986,12 @@
     {
       "id": "gem-pro/hiz-1",
       "lemma": "hiz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/hiz-2",
       "lemma": "hīz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/hlagulaz-1",
@@ -11264,12 +11231,12 @@
     {
       "id": "gem-pro/hludaharjaz-1",
       "lemma": "Hlūdaharjaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/hludahildiz-1",
       "lemma": "Hlūdahildiz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/hludaz-1",
@@ -11899,12 +11866,12 @@
     {
       "id": "gem-pro/hrothiberhtaz-1",
       "lemma": "Hrōþiberhtaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/hrothigaizaz-1",
       "lemma": "Hrōþigaizaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/hrothigaz-1",
@@ -11914,12 +11881,12 @@
     {
       "id": "gem-pro/hrothiriks-1",
       "lemma": "Hrōþirīks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/hrothiwulfaz-1",
       "lemma": "Hrōþiwulfaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/hrothiz-1",
@@ -12164,7 +12131,7 @@
     {
       "id": "gem-pro/hun-1",
       "lemma": "-hun",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "gem-pro/hunaga-1",
@@ -12354,7 +12321,7 @@
     {
       "id": "gem-pro/hw-1",
       "lemma": "-hw",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "gem-pro/hwadre-1",
@@ -12399,7 +12366,7 @@
     {
       "id": "gem-pro/hwammai-1",
       "lemma": "hwammai",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/hwan-1",
@@ -12409,7 +12376,7 @@
     {
       "id": "gem-pro/hwande-1",
       "lemma": "hwandê",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/hwanno-1",
@@ -12444,12 +12411,12 @@
     {
       "id": "gem-pro/hwarjaz-1",
       "lemma": "hwarjaz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/hwarjazuh-1",
       "lemma": "hwarjazuh",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/hwaruh-1",
@@ -12474,7 +12441,7 @@
     {
       "id": "gem-pro/hwat-1",
       "lemma": "hwat",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/hwataz-1",
@@ -12484,12 +12451,12 @@
     {
       "id": "gem-pro/hwatheraz-1",
       "lemma": "hwaþeraz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/hwatherazuh-1",
       "lemma": "hwaþerazuh",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/hwathjana-1",
@@ -12509,17 +12476,17 @@
     {
       "id": "gem-pro/hwaz-1",
       "lemma": "hwaz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/hwazuh-1",
       "lemma": "hwazuh",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/hwe-1",
       "lemma": "hwē",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/hwehwla-1",
@@ -12574,7 +12541,7 @@
     {
       "id": "gem-pro/hwi-1",
       "lemma": "hwī",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/hwilana-1",
@@ -12584,7 +12551,7 @@
     {
       "id": "gem-pro/hwilikaz-1",
       "lemma": "hwilīkaz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/hwilo-1",
@@ -12649,7 +12616,7 @@
     {
       "id": "gem-pro/hwo-1",
       "lemma": "hwō",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/hwopana-1",
@@ -12689,7 +12656,7 @@
     {
       "id": "gem-pro/i-1",
       "lemma": "-ī",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/i-2",
@@ -12699,7 +12666,7 @@
     {
       "id": "gem-pro/i-3",
       "lemma": "ī",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "gem-pro/ibahs-1",
@@ -12709,17 +12676,17 @@
     {
       "id": "gem-pro/idi-1",
       "lemma": "idi",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/idi-2",
       "lemma": "idi-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/idisijo-waso-1",
       "lemma": "Idisijǫ̂ wasô",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/idisiz-1",
@@ -12754,27 +12721,27 @@
     {
       "id": "gem-pro/ijaz-1",
       "lemma": "-ijaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ik-1",
       "lemma": "ik",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/ilaz-1",
       "lemma": "-ilaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ilaz-2",
       "lemma": "-ilaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ilaz-3",
       "lemma": "-ilaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ilhilaz-1",
@@ -12799,7 +12766,7 @@
     {
       "id": "gem-pro/ilo-2",
       "lemma": "-ilō",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ilo-3",
@@ -12814,7 +12781,7 @@
     {
       "id": "gem-pro/in-1",
       "lemma": "in",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/inassuz-1",
@@ -12834,7 +12801,7 @@
     {
       "id": "gem-pro/inguz-1",
       "lemma": "Inguz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/ingwo-1",
@@ -12844,12 +12811,12 @@
     {
       "id": "gem-pro/ingwomeraz-1",
       "lemma": "Ingwômēraz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/ini-1",
       "lemma": "-inī",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/iniz-1",
@@ -12864,17 +12831,17 @@
     {
       "id": "gem-pro/inkw-1",
       "lemma": "inkw",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/inkweraz-1",
       "lemma": "inkweraz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/inkwiz-1",
       "lemma": "inkwiz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/inliuhtijana-1",
@@ -12930,7 +12897,7 @@
     {
       "id": "gem-pro/inz-1",
       "lemma": "-inz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/irthinaz-1",
@@ -12985,12 +12952,12 @@
     {
       "id": "gem-pro/ist-1",
       "lemma": "-ist",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/istaz-1",
       "lemma": "-istaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/isti-1",
@@ -13000,12 +12967,12 @@
     {
       "id": "gem-pro/it-1",
       "lemma": "it",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/itho-1",
       "lemma": "-iþō",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/itja-1",
@@ -13025,37 +12992,37 @@
     {
       "id": "gem-pro/iwi-1",
       "lemma": "-iwi",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/iwiz-1",
       "lemma": "-iwiz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/iz-1",
       "lemma": "-iz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/iz-2",
       "lemma": "-iz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/iz-3",
       "lemma": "-iz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/iz-4",
       "lemma": "-īz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/iz-5",
       "lemma": "iz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/izi-1",
@@ -13065,12 +13032,12 @@
     {
       "id": "gem-pro/izi-2",
       "lemma": "izī",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/izo-1",
       "lemma": "-izô",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/izud-1",
@@ -13085,12 +13052,12 @@
     {
       "id": "gem-pro/izweraz-1",
       "lemma": "izweraz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/izwiz-1",
       "lemma": "izwiz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/ja-1",
@@ -13100,7 +13067,7 @@
     {
       "id": "gem-pro/ja-2",
       "lemma": "ja",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "gem-pro/jaatjana-1",
@@ -13115,17 +13082,17 @@
     {
       "id": "gem-pro/jabai-1",
       "lemma": "jabai",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/jahw-1",
       "lemma": "jahw",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/jai-1",
       "lemma": "jai",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "gem-pro/jainar-1",
@@ -13135,7 +13102,7 @@
     {
       "id": "gem-pro/jainaz-1",
       "lemma": "jainaz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/jakkona-1",
@@ -13145,27 +13112,27 @@
     {
       "id": "gem-pro/jana-1",
       "lemma": "-janą",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/jana-2",
       "lemma": "-janą",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/jaz-1",
       "lemma": "-jaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/jaz-2",
       "lemma": "-jaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/jaz-3",
       "lemma": "-jaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/jazjana-1",
@@ -13250,12 +13217,12 @@
     {
       "id": "gem-pro/jit-1",
       "lemma": "jit",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/jiz-1",
       "lemma": "jīz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/jo-1",
@@ -13335,7 +13302,7 @@
     {
       "id": "gem-pro/jut-1",
       "lemma": "jut",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/juta-1",
@@ -13345,7 +13312,7 @@
     {
       "id": "gem-pro/juz-1",
       "lemma": "jūz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/kabisjo-1",
@@ -14510,7 +14477,7 @@
     {
       "id": "gem-pro/kunimunduz-1",
       "lemma": "Kunimunduz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/kuningadomaz-1",
@@ -15005,7 +14972,7 @@
     {
       "id": "gem-pro/laika-1",
       "lemma": "-laiką",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/laikana-1",
@@ -15015,7 +14982,7 @@
     {
       "id": "gem-pro/laikaz-1",
       "lemma": "-laikaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/laikaz-2",
@@ -15340,7 +15307,7 @@
     {
       "id": "gem-pro/laugorikija-1",
       "lemma": "Laugōrīkiją",
-      "pos": "noun",
+      "pos": "name",
       "split": "laugō+rīkiją"
     },
     {
@@ -15366,7 +15333,7 @@
     {
       "id": "gem-pro/lausaz-1",
       "lemma": "-lausaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/lausaz-2",
@@ -15671,7 +15638,7 @@
     {
       "id": "gem-pro/lif-1",
       "lemma": "-lif",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/lifnana-1",
@@ -16206,7 +16173,7 @@
     {
       "id": "gem-pro/mahtihildiz-1",
       "lemma": "Mahtihildiz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/mahtijana-1",
@@ -16486,7 +16453,7 @@
     {
       "id": "gem-pro/manngardaz-1",
       "lemma": "Manngardaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/manniskaz-1",
@@ -16506,7 +16473,7 @@
     {
       "id": "gem-pro/mannz-1",
       "lemma": "Mannz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/mano-1",
@@ -16616,7 +16583,7 @@
     {
       "id": "gem-pro/maso-1",
       "lemma": "Masō",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/masona-1",
@@ -16746,7 +16713,7 @@
     {
       "id": "gem-pro/mek-1",
       "lemma": "mek",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/mekijas-agjo-1",
@@ -16826,7 +16793,7 @@
     {
       "id": "gem-pro/meno-1",
       "lemma": "Mēnô",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/meno-2",
@@ -16916,7 +16883,7 @@
     {
       "id": "gem-pro/midi-1",
       "lemma": "midi",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/midja-1",
@@ -16981,7 +16948,7 @@
     {
       "id": "gem-pro/mik-1",
       "lemma": "mik",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/mikilaz-1",
@@ -17046,7 +17013,7 @@
     {
       "id": "gem-pro/minaz-1",
       "lemma": "mīnaz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/mindiz-1",
@@ -17111,7 +17078,7 @@
     {
       "id": "gem-pro/missa-1",
       "lemma": "missa-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/missadediz-1",
@@ -17161,7 +17128,7 @@
     {
       "id": "gem-pro/miz-1",
       "lemma": "miz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/mizdo-1",
@@ -17171,7 +17138,7 @@
     {
       "id": "gem-pro/mo-1",
       "lemma": "-mô",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/modagaz-1",
@@ -17531,7 +17498,7 @@
     {
       "id": "gem-pro/nainaz-1",
       "lemma": "nainaz",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/naitijana-1",
@@ -17691,7 +17658,7 @@
     {
       "id": "gem-pro/ndz-1",
       "lemma": "-ndz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ne-1",
@@ -17701,7 +17668,7 @@
     {
       "id": "gem-pro/ne-2",
       "lemma": "ne",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "gem-pro/neana-1",
@@ -17726,7 +17693,7 @@
     {
       "id": "gem-pro/nehw-1",
       "lemma": "nehw",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/nehw-2",
@@ -17781,7 +17748,7 @@
     {
       "id": "gem-pro/nerthuz-1",
       "lemma": "Nerþuz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/nesana-1",
@@ -17826,12 +17793,12 @@
     {
       "id": "gem-pro/newun-1",
       "lemma": "newun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/newun-tigiwiz-1",
       "lemma": "newun tigiwiz",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/newundo-1",
@@ -17841,12 +17808,12 @@
     {
       "id": "gem-pro/newuntehun-1",
       "lemma": "newuntehun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/newuntehunda-1",
       "lemma": "newuntēhundą",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/neza-1",
@@ -17856,7 +17823,7 @@
     {
       "id": "gem-pro/ni-1",
       "lemma": "ni",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "gem-pro/nibilaz-1",
@@ -18096,22 +18063,22 @@
     {
       "id": "gem-pro/o-3",
       "lemma": "-ō",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/o-4",
       "lemma": "-ō",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/o-5",
       "lemma": "-ō",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/o-6",
       "lemma": "-ǫ̂",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/o-7",
@@ -18126,7 +18093,7 @@
     {
       "id": "gem-pro/odaz-1",
       "lemma": "-ōdaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ogijana-1",
@@ -18136,7 +18103,7 @@
     {
       "id": "gem-pro/oi-1",
       "lemma": "-ōi",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/oliz-1",
@@ -18156,12 +18123,12 @@
     {
       "id": "gem-pro/oniz-2",
       "lemma": "-ōniz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ono-1",
       "lemma": "-ōnǫ̂",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/osaz-1",
@@ -18176,7 +18143,7 @@
     {
       "id": "gem-pro/ostaz-1",
       "lemma": "-ōstaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/othala-1",
@@ -18196,12 +18163,12 @@
     {
       "id": "gem-pro/oz-1",
       "lemma": "-ōz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/oz-2",
       "lemma": "-ōz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ozo-1",
@@ -18747,7 +18714,7 @@
     {
       "id": "gem-pro/redawulfaz-1",
       "lemma": "Rēdawulfaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/redaz-1",
@@ -18987,7 +18954,7 @@
     {
       "id": "gem-pro/rinaz-1",
       "lemma": "Rīnaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/rindo-1",
@@ -19192,7 +19159,7 @@
     {
       "id": "gem-pro/rumo-1",
       "lemma": "Rūmō",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/rumoniz-1",
@@ -19262,7 +19229,7 @@
     {
       "id": "gem-pro/sa-1",
       "lemma": "sa",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/sabjana-1",
@@ -19332,7 +19299,7 @@
     {
       "id": "gem-pro/sahsamunduz-1",
       "lemma": "Sahsamunduz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/sahtaz-1",
@@ -19347,12 +19314,12 @@
     {
       "id": "gem-pro/sahw-1",
       "lemma": "sahw",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/sai-1",
       "lemma": "saī",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/saidaz-1",
@@ -19552,7 +19519,7 @@
     {
       "id": "gem-pro/sama-1",
       "lemma": "sama-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/samafadrijaz-1",
@@ -19597,7 +19564,7 @@
     {
       "id": "gem-pro/samaz-2",
       "lemma": "samaz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/samdaz-1",
@@ -19757,7 +19724,7 @@
     {
       "id": "gem-pro/se-1",
       "lemma": "se-",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/seana-1",
@@ -19772,12 +19739,12 @@
     {
       "id": "gem-pro/sebun-1",
       "lemma": "sebun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/sebun-tigiwiz-1",
       "lemma": "sebun tigiwiz",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/sebundo-1",
@@ -19792,12 +19759,12 @@
     {
       "id": "gem-pro/sebuntehun-1",
       "lemma": "sebuntehun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/sebuntehunda-1",
       "lemma": "sebuntēhundą",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/sediz-1",
@@ -19827,17 +19794,17 @@
     {
       "id": "gem-pro/sehs-1",
       "lemma": "sehs",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/sehs-tigiwiz-1",
       "lemma": "sehs tigiwiz",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/sehstehun-1",
       "lemma": "sehstehun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/sehto-1",
@@ -19857,7 +19824,7 @@
     {
       "id": "gem-pro/sek-1",
       "lemma": "sek",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/selbawiljaz-1",
@@ -19867,7 +19834,7 @@
     {
       "id": "gem-pro/selbaz-1",
       "lemma": "selbaz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/seldalikaz-1",
@@ -19912,7 +19879,7 @@
     {
       "id": "gem-pro/semi-1",
       "lemma": "sēmi-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/semo-1",
@@ -20077,17 +20044,17 @@
     {
       "id": "gem-pro/sigigastiz-1",
       "lemma": "Sigigastiz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/sigimeraz-1",
       "lemma": "Sigimēraz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/sigimunduz-1",
       "lemma": "Sigimunduz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/sigithiz-1",
@@ -20102,7 +20069,7 @@
     {
       "id": "gem-pro/sigiwarduz-1",
       "lemma": "Sigiwarduz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/sigizona-1",
@@ -20137,7 +20104,7 @@
     {
       "id": "gem-pro/sik-1",
       "lemma": "sik",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/sika-1",
@@ -20192,7 +20159,7 @@
     {
       "id": "gem-pro/sin-1",
       "lemma": "sin-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/sin-2",
@@ -20202,7 +20169,7 @@
     {
       "id": "gem-pro/sinaz-1",
       "lemma": "sīnaz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/sindi-1",
@@ -20327,7 +20294,7 @@
     {
       "id": "gem-pro/siz-1",
       "lemma": "siz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/skabana-1",
@@ -20342,7 +20309,7 @@
     {
       "id": "gem-pro/skadinawjo-1",
       "lemma": "Skadinawjō",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/skaduz-1",
@@ -20552,7 +20519,7 @@
     {
       "id": "gem-pro/skapiz-1",
       "lemma": "-skapiz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/skapjana-1",
@@ -21792,7 +21759,7 @@
     {
       "id": "gem-pro/sno-1",
       "lemma": "-snō",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/snodo-1",
@@ -21847,7 +21814,7 @@
     {
       "id": "gem-pro/so-1",
       "lemma": "sō",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/sodijana-1",
@@ -21872,7 +21839,7 @@
     {
       "id": "gem-pro/sol-1",
       "lemma": "Sōl",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/sol-2",
@@ -22357,7 +22324,7 @@
     {
       "id": "gem-pro/stainawarjaz-1",
       "lemma": "Stainawarjaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/stainaz-1",
@@ -22672,7 +22639,7 @@
     {
       "id": "gem-pro/steupa-1",
       "lemma": "steupa-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/steupabarna-1",
@@ -23227,7 +23194,7 @@
     {
       "id": "gem-pro/sumaz-1",
       "lemma": "sumaz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/sumbla-1",
@@ -23297,7 +23264,7 @@
     {
       "id": "gem-pro/sunizi-1",
       "lemma": "sunizī",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/sunjaz-1",
@@ -23322,7 +23289,7 @@
     {
       "id": "gem-pro/sunno-1",
       "lemma": "Sunnǭ",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/sunno-2",
@@ -23487,7 +23454,7 @@
     {
       "id": "gem-pro/swalikaz-1",
       "lemma": "swalīkaz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/swaljana-1",
@@ -23617,7 +23584,7 @@
     {
       "id": "gem-pro/swebaharjaz-1",
       "lemma": "Swēbaharjaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/swebaz-1",
@@ -23787,7 +23754,7 @@
     {
       "id": "gem-pro/swihaniz-1",
       "lemma": "swihaniz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/swiho-1",
@@ -23972,7 +23939,7 @@
     {
       "id": "gem-pro/ta-1",
       "lemma": "ta",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/tabjana-1",
@@ -24267,12 +24234,12 @@
     {
       "id": "gem-pro/tehun-1",
       "lemma": "tehun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/tehunda-1",
       "lemma": "-tēhundą",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/tehundo-1",
@@ -24287,7 +24254,7 @@
     {
       "id": "gem-pro/tehuntehunda-1",
       "lemma": "tehuntēhundą",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/tehwo-1",
@@ -24422,7 +24389,7 @@
     {
       "id": "gem-pro/thai-1",
       "lemma": "þai",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/thainaz-1",
@@ -24467,12 +24434,12 @@
     {
       "id": "gem-pro/than-2",
       "lemma": "þan",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/thane-1",
       "lemma": "þanē",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/thangilaz-1",
@@ -24537,7 +24504,7 @@
     {
       "id": "gem-pro/that-1",
       "lemma": "þat",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/thau-1",
@@ -24567,7 +24534,7 @@
     {
       "id": "gem-pro/thaz-1",
       "lemma": "-þaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/thebona-1",
@@ -24612,7 +24579,7 @@
     {
       "id": "gem-pro/thek-1",
       "lemma": "þek",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/thekuz-1",
@@ -24637,7 +24604,7 @@
     {
       "id": "gem-pro/therhw-1",
       "lemma": "þerhw",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/therkona-1",
@@ -24667,22 +24634,22 @@
     {
       "id": "gem-pro/theudoberhtaz-1",
       "lemma": "Þeudōberhtaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/theudomeraz-1",
       "lemma": "Þeudōmēraz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/theudoriks-1",
       "lemma": "Þeudōrīks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/theudowulfaz-1",
       "lemma": "Þeudōwulfaz",
-      "pos": "noun",
+      "pos": "name",
       "split": "þeudō+wulfaz"
     },
     {
@@ -24743,12 +24710,12 @@
     {
       "id": "gem-pro/thi-1",
       "lemma": "þī",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/thi-2",
       "lemma": "þī",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "gem-pro/thidaz-1",
@@ -24763,7 +24730,7 @@
     {
       "id": "gem-pro/thik-1",
       "lemma": "þik",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/thiljo-1",
@@ -24778,7 +24745,7 @@
     {
       "id": "gem-pro/thinaz-1",
       "lemma": "þīnaz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/thinga-1",
@@ -24803,7 +24770,7 @@
     {
       "id": "gem-pro/thinhsaz-1",
       "lemma": "Þinhsaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/thinhslo-1",
@@ -24863,7 +24830,7 @@
     {
       "id": "gem-pro/thiz-2",
       "lemma": "þiz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/thra-1",
@@ -24998,7 +24965,7 @@
     {
       "id": "gem-pro/thri-1",
       "lemma": "þri-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/thribana-1",
@@ -25038,17 +25005,17 @@
     {
       "id": "gem-pro/thritehun-1",
       "lemma": "þritehun",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/thriz-1",
       "lemma": "þrīz",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/thriz-tigiwiz-1",
       "lemma": "þrīz tigiwiz",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/throwona-1",
@@ -25123,7 +25090,7 @@
     {
       "id": "gem-pro/thu-1",
       "lemma": "þū",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/thufto-1",
@@ -25203,7 +25170,7 @@
     {
       "id": "gem-pro/thunraz-1",
       "lemma": "Þunraz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/thunraz-2",
@@ -25228,7 +25195,7 @@
     {
       "id": "gem-pro/thurhw-1",
       "lemma": "þurhw",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/thurisaz-1",
@@ -25258,7 +25225,7 @@
     {
       "id": "gem-pro/thursahildiz-1",
       "lemma": "Þursahildiz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/thurskaz-1",
@@ -25378,7 +25345,7 @@
     {
       "id": "gem-pro/thwo-1",
       "lemma": "-þwō",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/tibo-1",
@@ -25528,7 +25495,7 @@
     {
       "id": "gem-pro/to-1",
       "lemma": "tō",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/to-banini-werthana-1",
@@ -25898,17 +25865,17 @@
     {
       "id": "gem-pro/tuz-1",
       "lemma": "tuz-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/twai-1",
       "lemma": "twai",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/twai-tigiwiz-1",
       "lemma": "twai tigiwiz",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/twajjaz-1",
@@ -25918,12 +25885,12 @@
     {
       "id": "gem-pro/twajjo-1",
       "lemma": "Twajjô",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/twalif-1",
       "lemma": "twalif",
-      "pos": "other"
+      "pos": "num"
     },
     {
       "id": "gem-pro/twalifwintruz-1",
@@ -25938,7 +25905,7 @@
     {
       "id": "gem-pro/twi-1",
       "lemma": "twi-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/twifaldaz-1",
@@ -25998,7 +25965,7 @@
     {
       "id": "gem-pro/twisko-1",
       "lemma": "Twiskô",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/twitwizona-1",
@@ -26008,7 +25975,7 @@
     {
       "id": "gem-pro/twiz-1",
       "lemma": "twiz-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/twiznana-1",
@@ -26023,12 +25990,12 @@
     {
       "id": "gem-pro/u-1",
       "lemma": "-u",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "gem-pro/u-2",
       "lemma": "-ū",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ub-1",
@@ -26038,12 +26005,12 @@
     {
       "id": "gem-pro/ub-2",
       "lemma": "ub",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/uba-1",
       "lemma": "uba-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/ubane-1",
@@ -26053,7 +26020,7 @@
     {
       "id": "gem-pro/uber-1",
       "lemma": "uber",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/uberfullaz-1",
@@ -26113,7 +26080,7 @@
     {
       "id": "gem-pro/ubiri-2",
       "lemma": "ubiri",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/ubiswo-1",
@@ -26123,7 +26090,7 @@
     {
       "id": "gem-pro/ud-1",
       "lemma": "-ud-",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ud-2",
@@ -26153,7 +26120,7 @@
     {
       "id": "gem-pro/uh-1",
       "lemma": "-uh",
-      "pos": "other"
+      "pos": "particle"
     },
     {
       "id": "gem-pro/uhnaz-1",
@@ -26168,32 +26135,32 @@
     {
       "id": "gem-pro/uhtaharjaz-1",
       "lemma": "Uhtaharjaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/ukaz-1",
       "lemma": "-ukaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/uko-1",
       "lemma": "-ukô",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ukona-1",
       "lemma": "-ukōną",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ulaz-1",
       "lemma": "-ulaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ulaz-2",
       "lemma": "-ulaz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ulbanduz-1",
@@ -26208,7 +26175,7 @@
     {
       "id": "gem-pro/umbi-1",
       "lemma": "umbi",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/umbigangana-1",
@@ -26234,7 +26201,7 @@
     {
       "id": "gem-pro/un-1",
       "lemma": "un-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/unberandz-1",
@@ -26244,12 +26211,12 @@
     {
       "id": "gem-pro/und-1",
       "lemma": "und",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/under-1",
       "lemma": "under",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/underkuningaz-1",
@@ -26259,13 +26226,12 @@
     {
       "id": "gem-pro/undero-1",
       "lemma": "underô",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/understandana-1",
       "lemma": "understandaną",
-      "pos": "verb",
-      "split": "under+standaną"
+      "pos": "verb"
     },
     {
       "id": "gem-pro/undiz-1",
@@ -26290,7 +26256,7 @@
     {
       "id": "gem-pro/ungo-1",
       "lemma": "-ungō",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/ungwo-1",
@@ -26325,17 +26291,17 @@
     {
       "id": "gem-pro/unk-1",
       "lemma": "unk",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/unkeraz-1",
       "lemma": "unkeraz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/unkiz-1",
       "lemma": "unkiz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/unkunthaz-1",
@@ -26385,7 +26351,7 @@
     {
       "id": "gem-pro/uns-1",
       "lemma": "uns",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/unseliz-1",
@@ -26395,12 +26361,12 @@
     {
       "id": "gem-pro/unseraz-1",
       "lemma": "unseraz",
-      "pos": "other"
+      "pos": "det"
     },
     {
       "id": "gem-pro/unsiz-1",
       "lemma": "unsiz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/unswotuz-1",
@@ -26410,7 +26376,7 @@
     {
       "id": "gem-pro/untha-1",
       "lemma": "unþa-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/unthafleuhana-1",
@@ -26450,12 +26416,12 @@
     {
       "id": "gem-pro/unz-1",
       "lemma": "-unz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/unz-2",
       "lemma": "-unz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/upanaz-1",
@@ -26540,7 +26506,7 @@
     {
       "id": "gem-pro/uththan-1",
       "lemma": "uþþan",
-      "pos": "other"
+      "pos": "conj"
     },
     {
       "id": "gem-pro/utijana-1",
@@ -26565,12 +26531,12 @@
     {
       "id": "gem-pro/uz-1",
       "lemma": "uz",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/uz-2",
       "lemma": "uz-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/uzanana-1",
@@ -26604,12 +26570,12 @@
     {
       "id": "gem-pro/uzdagaizaz-1",
       "lemma": "Uzdagaizaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/uzdawulfaz-1",
       "lemma": "Uzdawulfaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/uzdaz-1",
@@ -26834,7 +26800,7 @@
     {
       "id": "gem-pro/wahalaz-1",
       "lemma": "Wahalaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/wahsa-1",
@@ -26879,7 +26845,7 @@
     {
       "id": "gem-pro/wai-1",
       "lemma": "wai",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "gem-pro/waibijana-1",
@@ -26949,8 +26915,7 @@
     {
       "id": "gem-pro/waithiz-1",
       "lemma": "waiþiz",
-      "pos": "noun",
-      "split": "wai+þiz"
+      "pos": "noun"
     },
     {
       "id": "gem-pro/waitho-1",
@@ -27055,7 +27020,7 @@
     {
       "id": "gem-pro/waldaharjaz-1",
       "lemma": "Waldaharjaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/waldana-1",
@@ -27180,7 +27145,7 @@
     {
       "id": "gem-pro/walubergo-1",
       "lemma": "Walubergō",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/waluz-1",
@@ -27215,7 +27180,7 @@
     {
       "id": "gem-pro/wana-1",
       "lemma": "wana-",
-      "pos": "other"
+      "pos": "prefix"
     },
     {
       "id": "gem-pro/wanana-1",
@@ -27535,7 +27500,7 @@
     {
       "id": "gem-pro/we-landuz-1",
       "lemma": "Wē₂landuz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/weana-1",
@@ -27860,7 +27825,7 @@
     {
       "id": "gem-pro/wet-1",
       "lemma": "wet",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/wetaz-1",
@@ -28110,12 +28075,12 @@
     {
       "id": "gem-pro/wiljahelmaz-1",
       "lemma": "Wiljahelmaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/wiljakwemo-1",
       "lemma": "wiljakwemô",
-      "pos": "other"
+      "pos": "intj"
     },
     {
       "id": "gem-pro/wiljakwemo-2",
@@ -28220,7 +28185,7 @@
     {
       "id": "gem-pro/wintruz-1",
       "lemma": "-wintruz",
-      "pos": "other"
+      "pos": "suffix"
     },
     {
       "id": "gem-pro/wintruz-2",
@@ -28360,7 +28325,7 @@
     {
       "id": "gem-pro/wit-1",
       "lemma": "wit",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/wita-1",
@@ -28440,7 +28405,7 @@
     {
       "id": "gem-pro/withra-1",
       "lemma": "wiþrą",
-      "pos": "other"
+      "pos": "prep"
     },
     {
       "id": "gem-pro/witija-1",
@@ -28490,12 +28455,12 @@
     {
       "id": "gem-pro/wiz-1",
       "lemma": "wiz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/wiz-2",
       "lemma": "wīz",
-      "pos": "other"
+      "pos": "pron"
     },
     {
       "id": "gem-pro/wlaitona-1",
@@ -28535,7 +28500,7 @@
     {
       "id": "gem-pro/wodanaz-1",
       "lemma": "Wōdanaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/wodaz-1",
@@ -28820,12 +28785,12 @@
     {
       "id": "gem-pro/wulfagaizaz-1",
       "lemma": "Wulfagaizaz",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/wulfariks-1",
       "lemma": "Wulfarīks",
-      "pos": "noun"
+      "pos": "name"
     },
     {
       "id": "gem-pro/wulfaz-1",

@@ -51,6 +51,8 @@ All content in `wurda-lexicon-data` is licensed under the Creative Commons Attri
 - [scripts/extract_language_names.py](scripts/extract_language_names.py): Deterministic Python 3 stdlib script that regenerates and `--check`s [data/language-names.tsv](data/language-names.tsv) from the pinned extract.
 - [scripts/generate_name_elements.py](scripts/generate_name_elements.py): Deterministic Python 3 stdlib script (plus the `zstd` CLI for `.jsonl.zst` inputs) that regenerates [data/gem-pro/name-elements.yaml](data/gem-pro/name-elements.yaml) and [docs/name-review-2026-12-21.md](docs/name-review-2026-12-21.md).
 - [scripts/validate_name_elements.py](scripts/validate_name_elements.py): Schema, ID-map, and licence-separation validator run in CI.
+- [scripts/export_pronunciation_hints.py](scripts/export_pronunciation_hints.py): Deterministic Python 3 stdlib exporter that regenerates `data/pronunciation-hints-{gem-pro,non,got,ang,ofs}.json` from `ids/*.tsv` and `data/pronunciation-*.json`.
+- [scripts/validate_pronunciation_hints.py](scripts/validate_pronunciation_hints.py): Schema, ID-map, spelling-preservation, and freshness validator for `data/pronunciation-hints-*.json`, run in CI.
 - [curated/gem-pro/](curated/gem-pro/): Per-entry curated YAML files (`224` files covering `303` reviewed operations across irregular nouns, adjectives, verbs, and pronouns).
 - [sources/works.yaml](sources/works.yaml): Scholarly works catalog (`enwiktionary`, `pgd`) cited by curated entries.
 - [config/ofs.toml](config/ofs.toml): Pinned Old Frisian extract and the two Old Frisian word lists.

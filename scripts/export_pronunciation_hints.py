@@ -15,9 +15,12 @@ DATA_DIR = ROOT / "data"
 
 LANGUAGES = ("gem-pro", "non", "got", "ang", "ofs")
 
+CONTENT_POS = {"noun", "adj", "verb", "adv", "name"}
+
+# Verb prefixes (longest matching prefix wins; double prefixes allowed when remainder is a real stem).
 VERB_PREFIXES = {
     "ang": (
-        "under", "ofer", "ymbe", "wiþ", "for", "mis", "ymb",
+        "under", "ofer", "fore", "ymbe", "wiþ", "for", "mis", "ymb",
         "æt", "be", "ġe", "ge", "on", "tō", "oþ", "of", "un", "ā",
     ),
     "got": (
@@ -29,10 +32,42 @@ VERB_PREFIXES = {
     ),
 }
 
-VERB_ENDINGS = {
-    "ang": ("ian", "an", "on"),
-    "got": ("jan", "nan", "ōn", "an"),
-    "gem-pro": ("janą", "ōną", "ēną", "aną"),
+# Non-verb prefixes split only when the remainder is a real stem (or nested prefix + stem).
+NOMINAL_PREFIXES = {
+    "ang": ("un", "fore", "for", "be", "ġe", "ge", "ā", "on", "tō"),
+    "got": ("ga", "bi", "fra"),
+    "non": ("ú", "ó"),
+}
+
+# Words where an apparent prefix is part of the root or otherwise must not be split.
+PREFIX_EXCLUDE_WORDS = {
+    "ang": {
+        "under", "unnan", "unne", "unc", "uncer", "unor",
+        "ġeorn", "ġeong", "ġeard", "ġeoguþ", "ġeolu", "ġēar", "ġeofon", "ġeond",
+        "ġefan", "ġerela", "ġelagu", "ġemǣnelīċ", "ġemǣnsċipe",
+        "georn", "geong", "geard", "geoguþ", "geolu", "gear", "geofon", "geond",
+        "beorgan", "bendan", "berstan", "ġelpan", "ācsian",
+    },
+    "got": {
+        "gabei", "gabigs", "gabigaba", "gaits", "gaitein", "garda",
+        "gastigōdei", "gastigōþs", "gaggan", "bindan", "bidjan", "fraþjan",
+        "frauja", "fram", "framis", "framwairþis", "framwigis",
+    },
+    "non": {
+        "úfr", "óflunarmaðr", "úffúinn",
+    },
+    "gem-pro": {
+        "ganganą", "bindaną", "bidjaną", "gawjaną",
+    },
+}
+
+# Inflectional/derivational endings and non-compound lookalikes excluded from right-hand compound stems.
+SUFFIX_EXCLUDE_RIGHT = {
+    "non": {"inn", "andi", "ari", "ing", "ung", "úfr", "umb", "um", "ið", "að", "nað"},
+    "ofs": {"en", "er", "ia", "gia", "tia", "ing", "ting", "ser", "fa", "os", "is", "as", "an", "on"},
+    "ang": {"en", "er", "ig", "iġ", "nes", "ness", "ing", "ung", "ed", "od", "an", "on", "um"},
+    "gem-pro": {"þiz", "ingaz", "ungō", "janą", "ōną", "ēną", "aną"},
+    "got": {"ins", "eis", "sa", "af", "in", "us", "du", "bi"},
 }
 
 SHORT_STEMS = {
@@ -40,7 +75,14 @@ SHORT_STEMS = {
     "non": {"fé", "sæ", "bý", "tré", "ár", "ór", "ís", "ós", "úr", "ær", "æ"},
     "got": {"sa", "af", "in", "us", "du", "bi"},
     "gem-pro": {"sī", "fō", "hō"},
-    "ofs": {"fē", "ā", "ē", "ī", "ō", "ū", "fa", "en", "os", "sē"},
+    "ofs": {"fē", "ā", "ē", "ī", "ō", "ū", "os", "sē"},
+}
+
+ANG_NON_PREFIX_GE_ROOTS = {
+    "ġeorn", "ġeong", "ġeard", "ġeoguþ", "ġeolu", "ġēar", "ġeofon", "ġeond",
+    "ġefan", "ġerela", "ġelagu",
+    "georn", "geong", "geard", "geoguþ", "geolu", "gear", "geofon", "geond",
+    "gefan", "gerela", "gelagu",
 }
 
 # Verified non-affricate Old English /gg/ stems (Campbell 1959; Hogg 1992).
@@ -65,25 +107,29 @@ ANG_VELAR_GG_WORDS = {
     "wæterfrocga",
 }
 
+ANG_NO_DOT_WORDS = {"beġānnes"}
+
 # Verified Old English undotted compound words with c+g or nc+g boundaries.
+# Keep split strictly to the lemma's own letters (no added dots inside split).
 ANG_EXPLICIT_SPLITS = {
-    "blæcgymm": "blæc+ġymm",
-    "folcgetrum": "folc+ġetrum",
-    "hrǣcgebræc": "hrǣc+ġebræc",
-    "lācgeofa": "lāc+ġeofa",
-    "mearcgemot": "mearc+ġemōt",
-    "munucgegyrela": "munuc+ġegyrela",
-    "oferbæcgetēung": "ofer+bæc+ġetēung",
-    "relicgang": "relic+gang",
-    "scancgebeorg": "scanc+ġebeorg",
-    "scancgegirela": "scanc+ġegirela",
-    "scuccgyld": "scucc+gyld",
-    "sincgewæge": "sinc+ġewæge",
-    "sincgim": "sinc+ġim",
-    "badimyncgtun": "badimyncg+tūn",
+    "beġānnes": ("be+ġān+nes", None),
+    "blæcgymm": ("blæc+gymm", "blæc+ġymm"),
+    "folcgetrum": ("folc+getrum", "folc+ġetrum"),
+    "hrǣcgebræc": ("hrǣc+gebræc", "hrǣc+ġebræc"),
+    "lācgeofa": ("lāc+geofa", "lāc+ġeofa"),
+    "mearcgemot": ("mearc+gemot", "mearc+ġemōt"),
+    "munucgegyrela": ("munuc+gegyrela", "munuc+ġegyrela"),
+    "oferbæcgetēung": ("ofer+bæc+getēung", "ofer+bæc+ġetēung"),
+    "relicgang": ("relic+gang", "relic+gang"),
+    "scancgebeorg": ("scanc+gebeorg", "scanc+ġebeorg"),
+    "scancgegirela": ("scanc+gegirela", "scanc+ġegirela"),
+    "scuccgyld": ("scucc+gyld", "scucc+gyld"),
+    "sincgewæge": ("sinc+gewæge", "sinc+ġewæge"),
+    "sincgim": ("sinc+gim", "sinc+ġim"),
+    "badimyncgtun": ("badimyncg+tun", "badimyncg+tūn"),
 }
 
-# Verified Old English palatal ċġ stems/elements used only when Wiktionary does not list the compound.
+# Verified Old English palatal ċġ stems/elements (Campbell 1959; Hogg 1992).
 ANG_CG_PALATAL_REPLACEMENTS = (
     ("hycgende", "hyċġende"),
     ("hicgende", "hiċġende"),
@@ -141,16 +187,11 @@ def nfc_lower(s: str) -> str:
 
 
 def norm_pos(raw_pos: str) -> str:
-    p = raw_pos.strip().lower()
-    if p in ("verb", "v"):
-        return "verb"
-    if p in ("noun", "name", "propn"):
-        return "noun"
-    if p in ("adj", "adjective"):
-        return "adj"
-    if p in ("adv", "adverb"):
-        return "adv"
-    return "other"
+    return raw_pos.strip().lower()
+
+
+def strip_dots(s: str) -> str:
+    return nfc_lower(s).translate(ANG_DOT_TRANS)
 
 
 def load_active_rows(lang: str) -> list[dict[str, str]]:
@@ -163,15 +204,21 @@ def load_wikt_ids(lang: str) -> set[str]:
     return {e["id"] for e in doc["entries"]}
 
 
-def is_usable_stem(lang: str, lemma: str, pos: str) -> bool:
-    if pos in ("prefix", "suffix", "infix", "circumfix", "interfix", "phrase", "proverb"):
-        return False
+def is_usable_stem(lang: str, lemma: str, pos: str, *, for_right: bool = False) -> bool:
+    p = norm_pos(pos)
+    if p not in CONTENT_POS:
+        # Allow OFS 'x' (Richthofen unspecified POS) only for length >= 4 stems.
+        if not (lang == "ofs" and p == "x" and len(nfc_lower(lemma.lstrip("*"))) >= 4):
+            return False
     clean = nfc_lower(lemma.lstrip("*"))
     if not clean or " " in clean or "-" in clean or "+" in clean:
         return False
-    if len(clean) >= 3:
+    if for_right and clean in SUFFIX_EXCLUDE_RIGHT.get(lang, set()):
+        return False
+    min_len = 3 if not for_right else 3
+    if len(clean) >= min_len:
         return True
-    return clean in SHORT_STEMS.get(lang, set())
+    return (not for_right) and clean in SHORT_STEMS.get(lang, set())
 
 
 def build_undotted_to_dotted(ang_rows: list[dict[str, str]]) -> dict[str, str]:
@@ -188,31 +235,51 @@ def build_undotted_to_dotted(ang_rows: list[dict[str, str]]) -> dict[str, str]:
     return {plain: next(iter(vals)) for plain, vals in buckets.items() if len(vals) == 1}
 
 
-def strip_dots(s: str) -> str:
-    return nfc_lower(s).translate(ANG_DOT_TRANS)
-
-
-def find_verb_prefix_split(lang: str, clean: str, stems: set[str]) -> tuple[str | None, bool]:
-    prefixes = VERB_PREFIXES.get(lang, ())
-    endings = VERB_ENDINGS.get(lang, ())
-    if not prefixes:
-        return None, False
+def _match_prefix_chain(
+    clean: str,
+    prefixes: tuple[str, ...],
+    stems: set[str],
+    lang: str,
+    allow_double: bool = True,
+) -> list[str]:
     matches: list[str] = []
     for pref in prefixes:
         if not clean.startswith(pref):
             continue
         rest = clean[len(pref):]
-        if len(rest) < 4:
+        if len(rest) < 3:
             continue
-        if rest in stems:
+        nested_matches: list[str] = []
+        if allow_double:
+            for pref2 in prefixes:
+                if not rest.startswith(pref2):
+                    continue
+                rest2 = rest[len(pref2):]
+                if len(rest2) >= 3 and rest2 in stems:
+                    nested_matches.append(f"{pref}+{pref2}+{rest2}")
+        if nested_matches:
+            matches.extend(nested_matches)
+        elif rest in stems:
             matches.append(f"{pref}+{rest}")
-        elif any(rest.endswith(end) for end in endings) and len(rest) >= (5 if lang == "gem-pro" else 4):
-            # Only accept ending-only fallback when prefix is unambiguously verbal (not overlapping root)
-            if pref in ("ā", "be", "for", "ġe", "on", "tō", "ofer", "under", "wiþ", "ga", "us", "af", "fra", "bi", "dis", "faur", "faura", "miþ", "ufar", "uz", "furi", "umbi"):
-                matches.append(f"{pref}+{rest}")
+    return matches
+
+
+def find_prefix_split(
+    lang: str,
+    clean: str,
+    pos: str,
+    stems: set[str],
+    *,
+    is_verb_mode: bool,
+) -> tuple[str | None, bool]:
+    if clean in PREFIX_EXCLUDE_WORDS.get(lang, set()):
+        return None, False
+    prefixes = VERB_PREFIXES.get(lang, ()) if is_verb_mode else NOMINAL_PREFIXES.get(lang, ())
+    if not prefixes:
+        return None, False
+    matches = _match_prefix_chain(clean, prefixes, stems, lang, allow_double=True)
     if not matches:
         return None, False
-    # Prefer longest prefix match if one prefix is a strict extension of another (e.g. faura+ vs faur+, ymbe+ vs ymb+, ofer+ vs of+)
     best_pref_len = max(len(m.split("+", 1)[0]) for m in matches)
     longest = sorted({m for m in matches if len(m.split("+", 1)[0]) == best_pref_len})
     if len(longest) == 1:
@@ -220,33 +287,45 @@ def find_verb_prefix_split(lang: str, clean: str, stems: set[str]) -> tuple[str 
     return None, True
 
 
-def find_compound_split(lang: str, clean: str, stems: set[str]) -> tuple[str | None, bool]:
+def find_compound_split(
+    lang: str,
+    clean: str,
+    left_stems: set[str],
+    right_stems: set[str],
+) -> tuple[str | None, bool]:
     if len(clean) < 5:
         return None, False
-    candidates: set[str] = set()
 
-    # Two-part split A + B
-    for i in range(2, len(clean) - 1):
-        a = clean[:i]
-        b = clean[i:]
-        if a in stems and b in stems:
-            candidates.add(f"{a}+{b}")
-            continue
-        # Old Norse genitive -s- link (e.g. A + s + B)
-        if lang == "non" and b.startswith("s") and len(b) >= 4 and a in stems and b[1:] in stems:
-            candidates.add(f"{a}s+{b[1:]}")
-
-    # Old English three-part A + ge + B (fixes wætergelād -> wæter+ġe+lād)
-    if lang == "ang" and not candidates:
+    # Old English three-part A + ge + B (prefer over A + geB unless geB is a non-prefixed root).
+    if lang == "ang":
+        ge_cands: set[str] = set()
         for i in range(3, len(clean) - 4):
             a = clean[:i]
-            if a not in stems:
+            if a not in left_stems:
                 continue
             for mid in ("ġe", "ge"):
                 if clean.startswith(mid, i):
+                    tail = clean[i:]
+                    if tail in ANG_NON_PREFIX_GE_ROOTS:
+                        continue
                     b = clean[i + len(mid):]
-                    if len(b) >= 3 and b in stems:
-                        candidates.add(f"{a}+ġe+{b}")
+                    if len(b) >= 3 and b in right_stems:
+                        ge_cands.add(f"{a}+{mid}+{b}")
+        if len(ge_cands) == 1:
+            return next(iter(ge_cands)), False
+        if len(ge_cands) > 1:
+            return None, True
+
+    candidates: set[str] = set()
+
+    # Two-part split A + B and Old Norse linking -s- (As + B).
+    for i in range(2, len(clean) - 1):
+        a = clean[:i]
+        b = clean[i:]
+        if a in left_stems and b in right_stems:
+            candidates.add(f"{a}+{b}")
+        if lang == "non" and b.startswith("s") and len(b) >= 4 and a in left_stems and b[1:] in right_stems:
+            candidates.add(f"{a}s+{b[1:]}")
 
     if len(candidates) == 1:
         return next(iter(candidates)), False
@@ -255,41 +334,48 @@ def find_compound_split(lang: str, clean: str, stems: set[str]) -> tuple[str | N
     return None, False
 
 
-def transfer_ang_dots_to_part(part: str, dotted_map: dict[str, str]) -> str:
+def _combine_sources(sources: set[str]) -> str | None:
+    if not sources:
+        return None
+    if len(sources) == 1:
+        return next(iter(sources))
+    return "mixed"
+
+
+def transfer_ang_dots_to_part(part: str, dotted_map: dict[str, str]) -> tuple[str, set[str]]:
     low = nfc_lower(part)
+    sources: set[str] = set()
     if "ċ" in low or "ġ" in low:
-        return low
+        return low, sources
     if low in ANG_VELAR_GG_WORDS:
-        return low
+        return low, sources
     if low in dotted_map:
-        return dotted_map[low]
+        return dotted_map[low], {"wiktionary"}
     if low == "ge":
-        return "ġe"
+        return "ġe", {"wiktionary"}
     # Apply verified ċġ palatal stems
     for plain, dotted in ANG_CG_PALATAL_REPLACEMENTS:
         if low == plain:
-            return dotted
+            return dotted, {"hand-list"}
         if low.endswith(plain) and len(low) > len(plain):
-            return low[:-len(plain)] + dotted
-    # Apply unambiguous Wiktionary dotted suffix/stem transfers for known patterns
+            return low[:-len(plain)] + dotted, {"hand-list"}
+    # Apply unambiguous Campbell (1959) / Hogg (1992) sc/scr + front vowel rule
     if low.startswith("scr") and len(low) >= 5 and any(ch in ANG_FRONT_VOWELS for ch in low[3:4]):
-        low = "sċr" + low[3:]
-    elif low.startswith("sc") and len(low) >= 4 and low[2:3] in ("i", "ī", "e", "ē", "æ", "ǣ", "y", "ȳ"):
-        low = "sċ" + low[2:]
-    return low
+        return "sċr" + low[3:], {"sc-rule"}
+    if low.startswith("sc") and len(low) >= 4 and low[2:3] in ("i", "ī", "e", "ē", "æ", "ǣ", "y", "ȳ"):
+        return "sċ" + low[2:], {"sc-rule"}
+    return low, sources
 
 
 def has_unresolved_ang_dots(text: str) -> bool:
     plain = nfc_lower(text).replace("+", "")
     if plain in ANG_VELAR_GG_WORDS:
         return False
-    # Check undotted cg (excluding ncg which is velar ŋɡ)
     for m in re.finditer(r"cg", plain):
         start = m.start()
         if start > 0 and plain[start - 1] == "n":
             continue
         return True
-    # Check undotted c or g adjacent to a front vowel (skipping sċ/sc which is ʃ)
     for idx, ch in enumerate(plain):
         if ch not in ("c", "g"):
             continue
@@ -302,22 +388,59 @@ def has_unresolved_ang_dots(text: str) -> bool:
     return False
 
 
+def preserve_clean_boundaries(clean: str, raw_split: str) -> str:
+    """Apply `+` positions from raw_split back onto `clean`, keeping `clean`'s exact letters."""
+    parts = raw_split.split("+")
+    out_parts: list[str] = []
+    cursor = 0
+    for part in parts:
+        plen = len(part)
+        out_parts.append(clean[cursor:cursor + plen])
+        cursor += plen
+    return "+".join(out_parts)
+
+
 def export_language(lang: str) -> dict:
     rows = load_active_rows(lang)
     wikt_ids = load_wikt_ids(lang)
 
-    stems: set[str] = set()
+    all_stems: set[str] = set()
+    left_stems: set[str] = set()
+    right_stems: set[str] = set()
+
     for r in rows:
-        if is_usable_stem(lang, r["lemma"], r["pos"]):
-            stems.add(nfc_lower(r["lemma"].lstrip("*")))
+        lem = nfc_lower(r["lemma"].lstrip("*"))
+        p = norm_pos(r["pos"])
+        if p not in ("prefix", "suffix", "infix", "circumfix", "interfix", "phrase", "proverb"):
+            if " " not in lem and "-" not in lem and "+" not in lem and len(lem) >= 3:
+                all_stems.add(lem)
+        if is_usable_stem(lang, r["lemma"], r["pos"], for_right=False):
+            left_stems.add(lem)
+        if is_usable_stem(lang, r["lemma"], r["pos"], for_right=True):
+            right_stems.add(lem)
+
+    # For Old Frisian compounds, also index macron-stripped stems so unmacroned compounds
+    # like stenhus / breidhus split cleanly and refuse instead of guessing short vowels.
+    if lang == "ofs":
+        for s in list(left_stems):
+            plain = s.translate(OFS_MACRON_TRANS)
+            if len(plain) >= 3:
+                left_stems.add(plain)
+        for s in list(right_stems):
+            plain = s.translate(OFS_MACRON_TRANS)
+            if len(plain) >= 3 and plain not in SUFFIX_EXCLUDE_RIGHT["ofs"]:
+                right_stems.add(plain)
 
     # For Old English, also index undotted stems so Clark Hall compounds split cleanly.
-    ang_undotted_stems: set[str] = set()
+    ang_undotted_all: set[str] = set()
+    ang_undotted_left: set[str] = set()
+    ang_undotted_right: set[str] = set()
     ang_dotted_map: dict[str, str] = {}
     if lang == "ang":
         ang_dotted_map = build_undotted_to_dotted(rows)
-        for s in stems:
-            ang_undotted_stems.add(strip_dots(s))
+        ang_undotted_all = {strip_dots(s) for s in all_stems}
+        ang_undotted_left = {strip_dots(s) for s in left_stems}
+        ang_undotted_right = {strip_dots(s) for s in right_stems}
 
     # Build POS-aware plain -> macroned twin index for Old Frisian.
     ofs_macron_twins: dict[tuple[str, str], set[str]] = {}
@@ -360,49 +483,54 @@ def export_language(lang: str) -> dict:
             continue
 
         split: str | None = None
+        explicit_dotted: str | None = None
         uncertain = False
         uncertain_reason: str | None = None
 
         if lang == "ang" and clean in ANG_EXPLICIT_SPLITS:
-            split = ANG_EXPLICIT_SPLITS[clean]
+            split, explicit_dotted = ANG_EXPLICIT_SPLITS[clean]
         elif pos == "verb" and lang in VERB_PREFIXES:
-            split, uncertain = find_verb_prefix_split(lang, clean, stems)
+            split, uncertain = find_prefix_split(lang, clean, pos, all_stems, is_verb_mode=True)
             if uncertain:
                 uncertain_reason = "ambiguous verb prefix split"
             elif split is None and lang == "ang":
-                split, uncertain = find_verb_prefix_split(lang, strip_dots(clean), ang_undotted_stems)
-                if split is not None and "ċ" not in clean and "ġ" not in clean:
-                    pass
-                elif split is not None:
-                    # Preserve original dots when present
-                    pref_len = len(split.split("+", 1)[0])
-                    split = f"{clean[:pref_len]}+{clean[pref_len:]}"
-                if uncertain:
+                raw_split, uncertain = find_prefix_split(
+                    lang, strip_dots(clean), pos, ang_undotted_all, is_verb_mode=True
+                )
+                if raw_split is not None:
+                    split = preserve_clean_boundaries(clean, raw_split)
+                elif uncertain:
                     uncertain_reason = "ambiguous verb prefix split"
+        elif pos in ("noun", "adj", "adv") and lang in NOMINAL_PREFIXES:
+            split, uncertain = find_prefix_split(lang, clean, pos, all_stems, is_verb_mode=False)
+            if uncertain:
+                uncertain_reason = "ambiguous nominal prefix split"
+            elif split is None and lang == "ang":
+                raw_split, uncertain = find_prefix_split(
+                    lang, strip_dots(clean), pos, ang_undotted_all, is_verb_mode=False
+                )
+                if raw_split is not None:
+                    split = preserve_clean_boundaries(clean, raw_split)
+                elif uncertain:
+                    uncertain_reason = "ambiguous nominal prefix split"
 
         if split is None and not uncertain:
             if lang == "ang" and is_clark_hall:
-                raw_split, uncertain = find_compound_split(lang, strip_dots(clean), ang_undotted_stems)
+                raw_split, uncertain = find_compound_split(
+                    lang, strip_dots(clean), ang_undotted_left, ang_undotted_right
+                )
                 if raw_split is not None:
-                    # Preserve original dot positions from `clean` while inserting `+` boundaries
-                    out_parts = []
-                    cursor = 0
-                    for part in raw_split.split("+"):
-                        plen = len(part)
-                        if part == "ġe" and clean[cursor:cursor + plen] == "ge":
-                            out_parts.append("ġe")
-                        else:
-                            out_parts.append(clean[cursor:cursor + plen])
-                        cursor += plen
-                    split = "+".join(out_parts)
+                    split = preserve_clean_boundaries(clean, raw_split)
             elif not is_wikt or (lang in ("non", "ang") and len(clean) >= 7):
-                split, uncertain = find_compound_split(lang, clean, stems)
+                split, uncertain = find_compound_split(lang, clean, left_stems, right_stems)
             if uncertain:
                 uncertain_reason = "ambiguous compound split"
 
-        # Old English nominal prefix/element fallback for attested bound forms (e.g. twi-, riht+sċrīfend, -hām)
+        # Old English nominal prefix/element fallback for attested bound forms.
         if lang == "ang" and split is None and not uncertain:
-            if clean.startswith("twi") and len(clean) >= 7 and (clean[3:] in stems or strip_dots(clean[3:]) in ang_undotted_stems):
+            if clean.startswith("twi") and len(clean) >= 7 and (
+                clean[3:] in all_stems or strip_dots(clean[3:]) in ang_undotted_all
+            ):
                 split = f"twi+{clean[3:]}"
             elif clean.endswith("hām") and len(clean) >= 7 and clean != "hām" and not clean.endswith("ġehām"):
                 split = f"{clean[:-3]}+hām"
@@ -413,16 +541,27 @@ def export_language(lang: str) -> dict:
             entry["split"] = split
             with_split += 1
 
-        # Old English Clark Hall dot transfer and unresolved check
-        if lang == "ang" and (is_clark_hall or (not is_wikt and "ċ" not in clean and "ġ" not in clean)):
-            if clean in ANG_EXPLICIT_SPLITS:
-                dotted = ANG_EXPLICIT_SPLITS[clean]
+        # Old English Clark Hall dot transfer and unresolved check.
+        if (
+            lang == "ang"
+            and clean not in ANG_NO_DOT_WORDS
+            and (is_clark_hall or (not is_wikt and "ċ" not in clean and "ġ" not in clean))
+        ):
+            if explicit_dotted is not None:
+                dotted = explicit_dotted
+                dot_sources: set[str] = {"hand-list"} if ("ċ" in dotted or "ġ" in dotted) else set()
             else:
                 parts = (split or clean).split("+")
-                dotted_parts = [transfer_ang_dots_to_part(p, ang_dotted_map) for p in parts]
+                dotted_parts: list[str] = []
+                dot_sources = set()
+                for p in parts:
+                    dp, ds = transfer_ang_dots_to_part(p, ang_dotted_map)
+                    dotted_parts.append(dp)
+                    dot_sources.update(ds)
                 dotted = "+".join(dotted_parts)
             if "ċ" in dotted or "ġ" in dotted:
                 entry["dotted"] = dotted
+                entry["dot_source"] = _combine_sources(dot_sources) or "wiktionary"
                 with_dotted += 1
             if has_unresolved_ang_dots(dotted):
                 entry["undotted"] = True
