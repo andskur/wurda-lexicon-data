@@ -3,7 +3,7 @@
   "language": "got",
   "stats": {
     "total_active": 3675,
-    "with_split": 602,
+    "with_split": 600,
     "with_dotted": 0,
     "undotted_unresolved": 0,
     "with_twin_macroned": 0,
@@ -43,8 +43,7 @@
     {
       "id": "got/abiathar-1",
       "lemma": "abiaþar",
-      "pos": "name",
-      "split": "abia+þar"
+      "pos": "name"
     },
     {
       "id": "got/abraba-1",
@@ -15416,8 +15415,7 @@
     {
       "id": "got/thiudareiks-1",
       "lemma": "þiudareiks",
-      "pos": "name",
-      "split": "þiuda+reiks"
+      "pos": "name"
     },
     {
       "id": "got/thiudinassus-1",

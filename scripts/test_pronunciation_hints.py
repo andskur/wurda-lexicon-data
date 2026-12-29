@@ -68,10 +68,22 @@ def main() -> int:
     for lem in ("ganganą", "bindaną", "bidjaną", "gawjaną", "waiþiz"):
         assert_no_split(pgm, "gem-pro", lem, errors)
 
+    # No OE nominal be-/ġe-/ā-/for- vowel/diphthong false splits
+    for lem in (
+        "bearm", "beall", "bearg", "bearu", "beald", "bealdor", "bealu", "bearce", "beorc",
+        "ġealdor", "ġeofen", "āfor", "ānett", "formest",
+    ):
+        assert_no_split(ang, "ang", lem, errors)
+
     # No suffix-as-compound false splits
-    for lem in ("fallinn", "enginn", "dróttinn", "umbreyta", "úfr", "óflunarmaðr", "úffúinn"):
+    for lem in ("fallinn", "enginn", "dróttinn", "umbreyta", "úfr", "óflunarmaðr", "úffúinn", "tiltala", "úróast"):
         assert_no_split(non, "non", lem, errors)
-    for lem in ("kostia", "fergia", "gaten", "keiser", "schatting"):
+    assert_no_split(got, "got", "abiaþar", errors)
+    for lem in (
+        "kostia", "fergia", "gaten", "keiser", "schatting",
+        "fadere", "festere", "haldere", "lageria", "bedelia", "wernia", "wissia",
+        "krawel", "wigila", "wether", "mother",
+    ):
         assert_no_split(ofs, "ofs", lem, errors)
     assert_uncertain(non, "non", "fornyrðislag", errors)
 
@@ -94,12 +106,19 @@ def main() -> int:
     assert_split(ofs, "ofs", "stenhus", "sten+hus", errors)
     assert_split(ofs, "ofs", "breidhus", "breid+hus", errors)
 
-    # Dotted entry keeps split free of added dots and carries dot_source
+    # Dotted entry keeps split free of added dots and carries accurate dot_source
     for e in ang.get("brēostgebeorh", []):
         if e.get("dotted") != "brēost+ġe+beorh":
             errors.append(f"ang brēostgebeorh: expected dotted 'brēost+ġe+beorh', got {e.get('dotted')!r}")
-        if e.get("dot_source") != "wiktionary":
-            errors.append(f"ang brēostgebeorh: expected dot_source 'wiktionary', got {e.get('dot_source')!r}")
+        if e.get("dot_source") != "rule":
+            errors.append(f"ang brēostgebeorh: expected dot_source 'rule', got {e.get('dot_source')!r}")
+
+    # Verify all dot_source labels are populated accurately
+    ang_doc = json.loads((DATA_DIR / "pronunciation-hints-ang.json").read_text(encoding="utf-8"))
+    dot_sources = {e.get("dot_source") for e in ang_doc["entries"] if "dotted" in e}
+    for required in ("lemma", "wiktionary", "rule", "hand-list"):
+        if required not in dot_sources:
+            errors.append(f"ang dot_source missing expected value {required!r} (got {dot_sources!r})")
 
     if errors:
         print(f"FAIL ({len(errors)}):", file=sys.stderr)

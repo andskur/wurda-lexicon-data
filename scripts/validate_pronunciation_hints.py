@@ -122,8 +122,12 @@ def validate_file(lang: str, path: Path, validator: Draft202012Validator, check_
         from export_pronunciation_hints import export_language  # noqa: E402
 
         fresh = export_language(lang)
-        if doc != fresh:
-            errors.append(f"{path.relative_to(ROOT)} differs from a fresh run of export_pronunciation_hints.py")
+        expected_bytes = (json.dumps(fresh, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+        actual_bytes = path.read_bytes()
+        if actual_bytes != expected_bytes:
+            errors.append(
+                f"{path.relative_to(ROOT)} differs byte-for-byte from a fresh run of export_pronunciation_hints.py"
+            )
 
     return errors
 

@@ -54,7 +54,7 @@ All content in `wurda-lexicon-data` is licensed under the Creative Commons Attri
 - [scripts/export_pronunciation_hints.py](scripts/export_pronunciation_hints.py): Deterministic Python 3 stdlib exporter that regenerates `data/pronunciation-hints-{gem-pro,non,got,ang,ofs}.json` from `ids/*.tsv` and `data/pronunciation-*.json`.
 - [scripts/validate_pronunciation_hints.py](scripts/validate_pronunciation_hints.py): Schema, ID-map, spelling-preservation, and freshness validator for `data/pronunciation-hints-*.json`, run in CI.
 - [curated/gem-pro/](curated/gem-pro/): Per-entry curated YAML files (`224` files covering `303` reviewed operations across irregular nouns, adjectives, verbs, and pronouns).
-- [sources/works.yaml](sources/works.yaml): Scholarly works catalog (`enwiktionary`, `pgd`) cited by curated entries.
+- [sources/works.yaml](sources/works.yaml): Scholarly works catalog cited by curated entries and pronunciation hints (including `enwiktionary`, `pgd`, `campbell-1959`, and `hogg-1992`).
 - [config/ofs.toml](config/ofs.toml): Pinned Old Frisian extract and the two Old Frisian word lists.
 - [data/ofs/richthofen.jsonl](data/ofs/richthofen.jsonl): Headwords, spellings, genders, German meanings and page numbers (`6,686` rows) transcribed from the scan of Richthofen's *Altfriesisches Wörterbuch* (1840).
 - [data/ofs/family-trees.jsonl](data/ofs/family-trees.jsonl): Old Frisian words (`3,549` rows) listed under Proto-Germanic and Proto-West Germanic words in English Wiktionary.

@@ -3,11 +3,11 @@
   "language": "non",
   "stats": {
     "total_active": 30761,
-    "with_split": 6974,
+    "with_split": 6998,
     "with_dotted": 0,
     "undotted_unresolved": 0,
     "with_twin_macroned": 0,
-    "uncertain": 288
+    "uncertain": 283
   },
   "entries": [
     {
@@ -52210,8 +52210,7 @@
       "id": "non/gridsala-1",
       "lemma": "griðsala",
       "pos": "noun",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "grið+sala"
     },
     {
       "id": "non/gridsamr-1",
@@ -60489,8 +60488,7 @@
       "id": "non/heysala-1",
       "lemma": "heysala",
       "pos": "noun",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "hey+sala"
     },
     {
       "id": "non/heystai-1",
@@ -76848,8 +76846,7 @@
       "id": "non/kornsala-1",
       "lemma": "kornsala",
       "pos": "noun",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "korn+sala"
     },
     {
       "id": "non/kornskreppa-1",
@@ -92475,8 +92472,7 @@
       "id": "non/mistala-1",
       "lemma": "mistala",
       "pos": "verb",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "mis+tala"
     },
     {
       "id": "non/mistekja-1",
@@ -100526,7 +100522,8 @@
     {
       "id": "non/omaka-1",
       "lemma": "ómaka",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ó+maka"
     },
     {
       "id": "non/oman-1",
@@ -116867,8 +116864,7 @@
       "id": "non/skipsala-1",
       "lemma": "skipsala",
       "pos": "noun",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "skip+sala"
     },
     {
       "id": "non/skipsaumr-1",
@@ -137848,8 +137844,7 @@
     {
       "id": "non/tiltala-1",
       "lemma": "tiltala",
-      "pos": "noun",
-      "split": "tilt+ala"
+      "pos": "noun"
     },
     {
       "id": "non/tiltekja-1",
@@ -141825,7 +141820,8 @@
     {
       "id": "non/ufagna-1",
       "lemma": "úfagna",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+fagna"
     },
     {
       "id": "non/ufagnadr-1",
@@ -142092,7 +142088,8 @@
     {
       "id": "non/ufraegja-1",
       "lemma": "úfrægja",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+frægja"
     },
     {
       "id": "non/ufraegr-1",
@@ -142173,7 +142170,8 @@
     {
       "id": "non/ufrelsa-1",
       "lemma": "úfrelsa",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+frelsa"
     },
     {
       "id": "non/ufrelsi-1",
@@ -142652,7 +142650,8 @@
     {
       "id": "non/ugledja-1",
       "lemma": "úgleðja",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+gleðja"
     },
     {
       "id": "non/uglikr-1",
@@ -142754,7 +142753,8 @@
     {
       "id": "non/ugreida-1",
       "lemma": "úgreiða",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+greiða"
     },
     {
       "id": "non/ugreidfoerr-1",
@@ -142997,7 +142997,8 @@
     {
       "id": "non/uheimila-1",
       "lemma": "úheimila",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+heimila"
     },
     {
       "id": "non/uheimill-1",
@@ -143008,7 +143009,8 @@
     {
       "id": "non/uhelga-1",
       "lemma": "úhelga",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+helga"
     },
     {
       "id": "non/uhelgi-1",
@@ -143154,7 +143156,8 @@
     {
       "id": "non/uhoegja-1",
       "lemma": "úhœgja",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+hœgja"
     },
     {
       "id": "non/uhoegligr-1",
@@ -143730,7 +143733,8 @@
     {
       "id": "non/ukyrra-2",
       "lemma": "úkyrra",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+kyrra"
     },
     {
       "id": "non/ukyrrleikr-1",
@@ -144523,7 +144527,8 @@
     {
       "id": "non/umegna-1",
       "lemma": "úmegna",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+megna"
     },
     {
       "id": "non/umeinn-1",
@@ -144693,7 +144698,8 @@
     {
       "id": "non/uminnast-1",
       "lemma": "úminnast",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+minnast"
     },
     {
       "id": "non/uminni-1",
@@ -145126,7 +145132,8 @@
     {
       "id": "non/unada-1",
       "lemma": "únáða",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+náða"
     },
     {
       "id": "non/unadir-1",
@@ -145762,7 +145769,8 @@
     {
       "id": "non/unyta-1",
       "lemma": "únýta",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+nýta"
     },
     {
       "id": "non/unytja-1",
@@ -146730,8 +146738,7 @@
     {
       "id": "non/uroast-1",
       "lemma": "úróast",
-      "pos": "verb",
-      "split": "úr+óast"
+      "pos": "verb"
     },
     {
       "id": "non/uroekiliga-1",
@@ -146923,7 +146930,8 @@
     {
       "id": "non/usanna-1",
       "lemma": "úsanna",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+sanna"
     },
     {
       "id": "non/usannligr-1",
@@ -147537,7 +147545,8 @@
     {
       "id": "non/usoema-1",
       "lemma": "úsœma",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+sœma"
     },
     {
       "id": "non/usoemd-1",
@@ -147576,7 +147585,8 @@
     {
       "id": "non/usoera-1",
       "lemma": "úsœra",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+sœra"
     },
     {
       "id": "non/usoerr-1",
@@ -148309,7 +148319,8 @@
     {
       "id": "non/uthaegja-1",
       "lemma": "úþægja",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+þægja"
     },
     {
       "id": "non/uthaegr-1",
@@ -148498,7 +148509,8 @@
     {
       "id": "non/uthokka-1",
       "lemma": "úþokka",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+þokka"
     },
     {
       "id": "non/uthokkadael-1",
@@ -149446,7 +149458,8 @@
     {
       "id": "non/uvaenkast-1",
       "lemma": "úvænkast",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+vænkast"
     },
     {
       "id": "non/uvaenliga-1",
@@ -149809,7 +149822,8 @@
     {
       "id": "non/uvingast-1",
       "lemma": "úvingast",
-      "pos": "verb"
+      "pos": "verb",
+      "split": "ú+vingast"
     },
     {
       "id": "non/uvingjarnliga-1",

@@ -27,6 +27,7 @@ VERB_PREFIXES = {
         "faura", "faur", "ufar", "ana", "and", "dis", "fra", "miþ",
         "af", "at", "bi", "du", "ga", "in", "uf", "us",
     ),
+    "non": ("ú", "ó"),
     "gem-pro": (
         "furi", "umbi", "ana", "and", "fra", "af", "bi", "ga", "in", "uz",
     ),
@@ -47,14 +48,17 @@ PREFIX_EXCLUDE_WORDS = {
         "ġefan", "ġerela", "ġelagu", "ġemǣnelīċ", "ġemǣnsċipe",
         "georn", "geong", "geard", "geoguþ", "geolu", "gear", "geofon", "geond",
         "beorgan", "bendan", "berstan", "ġelpan", "ācsian",
+        "āfor", "ānett", "formest",
+        "bearm", "beall", "bearg", "bearu", "beald", "bealdor", "bealu", "bearce", "beorc",
+        "ġealdor", "ġeofen",
     },
     "got": {
         "gabei", "gabigs", "gabigaba", "gaits", "gaitein", "garda",
         "gastigōdei", "gastigōþs", "gaggan", "bindan", "bidjan", "fraþjan",
-        "frauja", "fram", "framis", "framwairþis", "framwigis",
+        "frauja", "fram", "framis", "framwairþis", "framwigis", "abiaþar",
     },
     "non": {
-        "úfr", "óflunarmaðr", "úffúinn",
+        "úfr", "óflunarmaðr", "úffúinn", "tiltala", "úróast",
     },
     "gem-pro": {
         "ganganą", "bindaną", "bidjaną", "gawjaną",
@@ -63,12 +67,18 @@ PREFIX_EXCLUDE_WORDS = {
 
 # Inflectional/derivational endings and non-compound lookalikes excluded from right-hand compound stems.
 SUFFIX_EXCLUDE_RIGHT = {
-    "non": {"inn", "andi", "ari", "ing", "ung", "úfr", "umb", "um", "ið", "að", "nað"},
-    "ofs": {"en", "er", "ia", "gia", "tia", "ing", "ting", "ser", "fa", "os", "is", "as", "an", "on"},
+    "non": {"inn", "andi", "ari", "ing", "ung", "úfr", "umb", "um", "ið", "að", "nað", "ala"},
+    "ofs": {
+        "en", "er", "ia", "gia", "tia", "ing", "ting", "ser", "fa", "os", "is", "as", "an", "on",
+        "ere", "ria", "lia", "nia", "sia", "ila", "wel", "her", "der", "ter", "ner", "ler",
+    },
     "ang": {"en", "er", "ig", "iġ", "nes", "ness", "ing", "ung", "ed", "od", "an", "on", "um"},
     "gem-pro": {"þiz", "ingaz", "ungō", "janą", "ōną", "ēną", "aną"},
     "got": {"ins", "eis", "sa", "af", "in", "us", "du", "bi"},
 }
+
+OFS_ALLOWED_SHORT_RIGHT = {"hus", "hūs", "fot", "fōt", "bok", "bōk", "dag", "man", "mon", "rad", "rēd", "red", "lan", "land", "sē", "dōm", "hof", "hōf", "sperne"}
+ANG_ALL_VOWELS = set("aeiouyæāēīōūȳǣ")
 
 SHORT_STEMS = {
     "ang": {"sǣ", "ēa", "īe", "ā", "fē", "gē", "sē", "dō", "gā", "ōs", "īs", "ūr"},
@@ -85,7 +95,7 @@ ANG_NON_PREFIX_GE_ROOTS = {
     "gefan", "gerela", "gelagu",
 }
 
-# Verified non-affricate Old English /gg/ stems (Campbell 1959; Hogg 1992).
+# Verified non-affricate Old English /gg/ stems (Campbell 1959, sec. 427; Hogg 1992, sec. 7.16).
 # Never given palatal dots.
 ANG_VELAR_GG_WORDS = {
     "docga",
@@ -129,7 +139,7 @@ ANG_EXPLICIT_SPLITS = {
     "badimyncgtun": ("badimyncg+tun", "badimyncg+tūn"),
 }
 
-# Verified Old English palatal ċġ stems/elements (Campbell 1959; Hogg 1992).
+# Verified Old English palatal ċġ stems/elements (Campbell 1959, sec. 427; Hogg 1992, sec. 7.16).
 ANG_CG_PALATAL_REPLACEMENTS = (
     ("hycgende", "hyċġende"),
     ("hicgende", "hiċġende"),
@@ -215,8 +225,12 @@ def is_usable_stem(lang: str, lemma: str, pos: str, *, for_right: bool = False) 
         return False
     if for_right and clean in SUFFIX_EXCLUDE_RIGHT.get(lang, set()):
         return False
-    min_len = 3 if not for_right else 3
-    if len(clean) >= min_len:
+    if for_right and lang == "ofs":
+        if norm_pos(pos) == "x":
+            return clean in OFS_ALLOWED_SHORT_RIGHT
+        if len(clean) == 3 and clean not in OFS_ALLOWED_SHORT_RIGHT:
+            return False
+    if len(clean) >= 3:
         return True
     return (not for_right) and clean in SHORT_STEMS.get(lang, set())
 
@@ -241,6 +255,7 @@ def _match_prefix_chain(
     stems: set[str],
     lang: str,
     allow_double: bool = True,
+    is_verb_mode: bool = True,
 ) -> list[str]:
     matches: list[str] = []
     for pref in prefixes:
@@ -248,6 +263,9 @@ def _match_prefix_chain(
             continue
         rest = clean[len(pref):]
         if len(rest) < 3:
+            continue
+        # Refuse OE nominal be-/ġe-/ge- before a vowel to avoid splitting ea/eo root diphthongs.
+        if lang == "ang" and not is_verb_mode and pref in ("be", "ġe", "ge") and rest[0] in ANG_ALL_VOWELS:
             continue
         nested_matches: list[str] = []
         if allow_double:
@@ -277,7 +295,7 @@ def find_prefix_split(
     prefixes = VERB_PREFIXES.get(lang, ()) if is_verb_mode else NOMINAL_PREFIXES.get(lang, ())
     if not prefixes:
         return None, False
-    matches = _match_prefix_chain(clean, prefixes, stems, lang, allow_double=True)
+    matches = _match_prefix_chain(clean, prefixes, stems, lang, allow_double=True, is_verb_mode=is_verb_mode)
     if not matches:
         return None, False
     best_pref_len = max(len(m.split("+", 1)[0]) for m in matches)
@@ -346,24 +364,24 @@ def transfer_ang_dots_to_part(part: str, dotted_map: dict[str, str]) -> tuple[st
     low = nfc_lower(part)
     sources: set[str] = set()
     if "ċ" in low or "ġ" in low:
-        return low, sources
+        return low, {"lemma"}
     if low in ANG_VELAR_GG_WORDS:
         return low, sources
+    if low == "ge":
+        return "ġe", {"rule"}
     if low in dotted_map:
         return dotted_map[low], {"wiktionary"}
-    if low == "ge":
-        return "ġe", {"wiktionary"}
-    # Apply verified ċġ palatal stems
+    # Apply verified ċġ palatal stems (Campbell 1959, sec. 427; Hogg 1992, sec. 7.16).
     for plain, dotted in ANG_CG_PALATAL_REPLACEMENTS:
         if low == plain:
             return dotted, {"hand-list"}
         if low.endswith(plain) and len(low) > len(plain):
             return low[:-len(plain)] + dotted, {"hand-list"}
-    # Apply unambiguous Campbell (1959) / Hogg (1992) sc/scr + front vowel rule
+    # Apply unambiguous sc/scr + front vowel rule (Campbell 1959, sec. 440; Hogg 1992, sec. 7.37).
     if low.startswith("scr") and len(low) >= 5 and any(ch in ANG_FRONT_VOWELS for ch in low[3:4]):
-        return "sċr" + low[3:], {"sc-rule"}
+        return "sċr" + low[3:], {"rule"}
     if low.startswith("sc") and len(low) >= 4 and low[2:3] in ("i", "ī", "e", "ē", "æ", "ǣ", "y", "ȳ"):
-        return "sċ" + low[2:], {"sc-rule"}
+        return "sċ" + low[2:], {"rule"}
     return low, sources
 
 
@@ -514,7 +532,7 @@ def export_language(lang: str) -> dict:
                 elif uncertain:
                     uncertain_reason = "ambiguous nominal prefix split"
 
-        if split is None and not uncertain:
+        if split is None and not uncertain and not (lang == "got" and pos == "name") and clean not in PREFIX_EXCLUDE_WORDS.get(lang, set()):
             if lang == "ang" and is_clark_hall:
                 raw_split, uncertain = find_compound_split(
                     lang, strip_dots(clean), ang_undotted_left, ang_undotted_right
@@ -561,7 +579,10 @@ def export_language(lang: str) -> dict:
                 dotted = "+".join(dotted_parts)
             if "ċ" in dotted or "ġ" in dotted:
                 entry["dotted"] = dotted
-                entry["dot_source"] = _combine_sources(dot_sources) or "wiktionary"
+                combined = _combine_sources(dot_sources)
+                if combined is None:
+                    raise RuntimeError(f"missing dot_source for dotted entry {eid}")
+                entry["dot_source"] = combined
                 with_dotted += 1
             if has_unresolved_ang_dots(dotted):
                 entry["undotted"] = True

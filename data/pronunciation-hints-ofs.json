@@ -3,11 +3,11 @@
   "language": "ofs",
   "stats": {
     "total_active": 9034,
-    "with_split": 1162,
+    "with_split": 731,
     "with_dotted": 0,
     "undotted_unresolved": 0,
     "with_twin_macroned": 128,
-    "uncertain": 17
+    "uncertain": 4
   },
   "entries": [
     {
@@ -150,14 +150,12 @@
     {
       "id": "ofs/achtasum-1",
       "lemma": "achtasum",
-      "pos": "x",
-      "split": "achta+sum"
+      "pos": "x"
     },
     {
       "id": "ofs/achtatich-1",
       "lemma": "achtatich",
-      "pos": "num",
-      "split": "achta+tich"
+      "pos": "num"
     },
     {
       "id": "ofs/achtatin-1",
@@ -172,8 +170,7 @@
     {
       "id": "ofs/achtatine-1",
       "lemma": "achtatine",
-      "pos": "x",
-      "split": "achta+tine"
+      "pos": "x"
     },
     {
       "id": "ofs/achtatwintegosta-1",
@@ -188,15 +185,13 @@
     {
       "id": "ofs/achtelik-1",
       "lemma": "achtelik",
-      "pos": "x",
-      "split": "achte+lik"
+      "pos": "x"
     },
     {
       "id": "ofs/achtenda-1",
       "lemma": "achtenda",
       "pos": "x",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "acht+enda"
     },
     {
       "id": "ofs/achtende-1",
@@ -234,8 +229,7 @@
     {
       "id": "ofs/achtich-1",
       "lemma": "achtich",
-      "pos": "x",
-      "split": "ach+tich"
+      "pos": "x"
     },
     {
       "id": "ofs/achtiensta-1",
@@ -481,8 +475,7 @@
     {
       "id": "ofs/agelas-1",
       "lemma": "āgelās",
-      "pos": "adj",
-      "split": "āge+lās"
+      "pos": "adj"
     },
     {
       "id": "ofs/agen-1",
@@ -517,8 +510,7 @@
     {
       "id": "ofs/aidertam-1",
       "lemma": "aidertam",
-      "pos": "x",
-      "split": "aider+tam"
+      "pos": "x"
     },
     {
       "id": "ofs/aien-1",
@@ -558,8 +550,7 @@
     {
       "id": "ofs/aindom-1",
       "lemma": "aindom",
-      "pos": "noun",
-      "split": "ain+dom"
+      "pos": "noun"
     },
     {
       "id": "ofs/ainerved-1",
@@ -574,8 +565,7 @@
     {
       "id": "ofs/ainlik-1",
       "lemma": "ainlik",
-      "pos": "x",
-      "split": "ain+lik"
+      "pos": "x"
     },
     {
       "id": "ofs/ainse-1",
@@ -695,20 +685,17 @@
     {
       "id": "ofs/alderefter-1",
       "lemma": "aldērefter",
-      "pos": "adv",
-      "split": "aldēr+efter"
+      "pos": "adv"
     },
     {
       "id": "ofs/alderlang-1",
       "lemma": "alderlang",
-      "pos": "adj",
-      "split": "alder+lang"
+      "pos": "adj"
     },
     {
       "id": "ofs/alderlas-1",
       "lemma": "alderlas",
-      "pos": "adj",
-      "split": "alder+las"
+      "pos": "adj"
     },
     {
       "id": "ofs/alderman-1",
@@ -786,8 +773,7 @@
     {
       "id": "ofs/allerek-1",
       "lemma": "allerek",
-      "pos": "x",
-      "split": "alle+rek"
+      "pos": "x"
     },
     {
       "id": "ofs/allererost-1",
@@ -923,8 +909,7 @@
     {
       "id": "ofs/ammermar-1",
       "lemma": "ammermar",
-      "pos": "x",
-      "split": "ammer+mar"
+      "pos": "x"
     },
     {
       "id": "ofs/ammia-1",
@@ -1710,8 +1695,7 @@
     {
       "id": "ofs/atwasla-1",
       "lemma": "atwasla",
-      "pos": "verb",
-      "split": "atwa+sla"
+      "pos": "verb"
     },
     {
       "id": "ofs/atwasteta-1",
@@ -2079,8 +2063,7 @@
     {
       "id": "ofs/bannia-1",
       "lemma": "bannia",
-      "pos": "verb",
-      "split": "ban+nia"
+      "pos": "verb"
     },
     {
       "id": "ofs/banschildich-1",
@@ -2301,8 +2284,7 @@
     {
       "id": "ofs/bedelia-1",
       "lemma": "bedelia",
-      "pos": "verb",
-      "split": "bede+lia"
+      "pos": "verb"
     },
     {
       "id": "ofs/bedinge-1",
@@ -2323,8 +2305,7 @@
     {
       "id": "ofs/bedselma-1",
       "lemma": "bedselma",
-      "pos": "x",
-      "split": "bed+selma"
+      "pos": "x"
     },
     {
       "id": "ofs/befatta-1",
@@ -2436,8 +2417,7 @@
     {
       "id": "ofs/bekken-1",
       "lemma": "bekken",
-      "pos": "noun",
-      "split": "bek+ken"
+      "pos": "noun"
     },
     {
       "id": "ofs/beklamethe-1",
@@ -2448,8 +2428,7 @@
     {
       "id": "ofs/bekward-1",
       "lemma": "bekward",
-      "pos": "adj",
-      "split": "bek+ward"
+      "pos": "adj"
     },
     {
       "id": "ofs/bekwardich-1",
@@ -2510,8 +2489,7 @@
     {
       "id": "ofs/beneda-1",
       "lemma": "beneda",
-      "pos": "verb",
-      "split": "ben+eda"
+      "pos": "verb"
     },
     {
       "id": "ofs/benedictus-1",
@@ -2552,8 +2530,7 @@
     {
       "id": "ofs/benfrotha-1",
       "lemma": "benfrotha",
-      "pos": "x",
-      "split": "ben+frotha"
+      "pos": "x"
     },
     {
       "id": "ofs/benk-1",
@@ -2563,8 +2540,7 @@
     {
       "id": "ofs/bensechtich-1",
       "lemma": "bensechtich",
-      "pos": "x",
-      "split": "ben+sechtich"
+      "pos": "x"
     },
     {
       "id": "ofs/benskredene-1",
@@ -2575,8 +2551,7 @@
     {
       "id": "ofs/benstallich-1",
       "lemma": "benstallich",
-      "pos": "x",
-      "split": "ben+stallich"
+      "pos": "x"
     },
     {
       "id": "ofs/ber-1",
@@ -2660,8 +2635,7 @@
     {
       "id": "ofs/berdlas-1",
       "lemma": "berdlās",
-      "pos": "adj",
-      "split": "berd+lās"
+      "pos": "adj"
     },
     {
       "id": "ofs/berdwendene-1",
@@ -2750,8 +2724,7 @@
     {
       "id": "ofs/bernere-1",
       "lemma": "bernere",
-      "pos": "noun",
-      "split": "bern+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/bernig-1",
@@ -2771,20 +2744,17 @@
     {
       "id": "ofs/bernlas-1",
       "lemma": "bernlas",
-      "pos": "adj",
-      "split": "bern+las"
+      "pos": "adj"
     },
     {
       "id": "ofs/berntam-1",
       "lemma": "berntam",
-      "pos": "noun",
-      "split": "bern+tam"
+      "pos": "noun"
     },
     {
       "id": "ofs/bernwedene-1",
       "lemma": "bernwedene",
-      "pos": "noun",
-      "split": "bern+wedene"
+      "pos": "noun"
     },
     {
       "id": "ofs/berskins-1",
@@ -2819,8 +2789,7 @@
     {
       "id": "ofs/berwed-1",
       "lemma": "berwed",
-      "pos": "noun",
-      "split": "ber+wed"
+      "pos": "noun"
     },
     {
       "id": "ofs/beschiria-1",
@@ -2891,8 +2860,7 @@
       "id": "ofs/beteria-1",
       "lemma": "beteria",
       "pos": "verb",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "bet+eria"
     },
     {
       "id": "ofs/beteringe-1",
@@ -2912,8 +2880,7 @@
     {
       "id": "ofs/beththa-1",
       "lemma": "beththa",
-      "pos": "verb",
-      "split": "beth+tha"
+      "pos": "verb"
     },
     {
       "id": "ofs/betimbra-1",
@@ -2969,14 +2936,12 @@
     {
       "id": "ofs/biarlem-1",
       "lemma": "biarlem",
-      "pos": "x",
-      "split": "biar+lem"
+      "pos": "x"
     },
     {
       "id": "ofs/biarskeppene-1",
       "lemma": "biarskeppene",
-      "pos": "noun",
-      "split": "biar+skeppene"
+      "pos": "noun"
     },
     {
       "id": "ofs/biasa-1",
@@ -3356,8 +3321,7 @@
     {
       "id": "ofs/biiaria-1",
       "lemma": "biiaria",
-      "pos": "verb",
-      "split": "biia+ria"
+      "pos": "verb"
     },
     {
       "id": "ofs/biienna-1",
@@ -3512,8 +3476,7 @@
     {
       "id": "ofs/biletha-1",
       "lemma": "biletha",
-      "pos": "verb",
-      "split": "bile+tha"
+      "pos": "verb"
     },
     {
       "id": "ofs/bilethe-1",
@@ -4043,8 +4006,7 @@
     {
       "id": "ofs/bitalia-1",
       "lemma": "bitalia",
-      "pos": "verb",
-      "split": "bita+lia"
+      "pos": "verb"
     },
     {
       "id": "ofs/bitalinge-1",
@@ -4544,14 +4506,12 @@
     {
       "id": "ofs/blodielene-1",
       "lemma": "blodielene",
-      "pos": "x",
-      "split": "blod+ielene"
+      "pos": "x"
     },
     {
       "id": "ofs/blodrad-1",
       "lemma": "blōdrād",
-      "pos": "adj",
-      "split": "blōd+rād"
+      "pos": "adj"
     },
     {
       "id": "ofs/blodrene-1",
@@ -4670,8 +4630,7 @@
     {
       "id": "ofs/bodeldel-1",
       "lemma": "bodeldel",
-      "pos": "noun",
-      "split": "bodel+del"
+      "pos": "noun"
     },
     {
       "id": "ofs/bodeled-1",
@@ -5008,8 +4967,7 @@
     {
       "id": "ofs/botelas-1",
       "lemma": "botelas",
-      "pos": "x",
-      "split": "bote+las"
+      "pos": "x"
     },
     {
       "id": "ofs/boter-1",
@@ -5223,8 +5181,7 @@
     {
       "id": "ofs/breidbonk-1",
       "lemma": "breidbonk",
-      "pos": "noun",
-      "split": "breid+bonk"
+      "pos": "noun"
     },
     {
       "id": "ofs/breidelik-1",
@@ -5280,8 +5237,7 @@
     {
       "id": "ofs/breinkop-1",
       "lemma": "breinkop",
-      "pos": "x",
-      "split": "brein+kop"
+      "pos": "x"
     },
     {
       "id": "ofs/breinponne-1",
@@ -5298,8 +5254,7 @@
     {
       "id": "ofs/breinskerdene-1",
       "lemma": "breinskerdene",
-      "pos": "noun",
-      "split": "brein+skerdene"
+      "pos": "noun"
     },
     {
       "id": "ofs/breinwunde-1",
@@ -5330,8 +5285,7 @@
     {
       "id": "ofs/brekheftich-1",
       "lemma": "brekheftich",
-      "pos": "x",
-      "split": "brek+heftich"
+      "pos": "x"
     },
     {
       "id": "ofs/brekma-1",
@@ -5377,8 +5331,7 @@
     {
       "id": "ofs/bridel-1",
       "lemma": "brīdel",
-      "pos": "noun",
-      "split": "brī+del"
+      "pos": "noun"
     },
     {
       "id": "ofs/brief-1",
@@ -5529,8 +5482,7 @@
     {
       "id": "ofs/brotherdel-1",
       "lemma": "brotherdel",
-      "pos": "noun",
-      "split": "brother+del"
+      "pos": "noun"
     },
     {
       "id": "ofs/brothersunu-1",
@@ -5763,8 +5715,7 @@
     {
       "id": "ofs/burger-1",
       "lemma": "burger",
-      "pos": "noun",
-      "split": "bur+ger"
+      "pos": "noun"
     },
     {
       "id": "ofs/burgere-1",
@@ -5842,8 +5793,7 @@
     {
       "id": "ofs/burstben-1",
       "lemma": "burstben",
-      "pos": "noun",
-      "split": "burst+ben"
+      "pos": "noun"
     },
     {
       "id": "ofs/burstbreke-1",
@@ -5999,8 +5949,7 @@
     {
       "id": "ofs/dadlik-1",
       "lemma": "dadlik",
-      "pos": "adj",
-      "split": "dad+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/dadslach-1",
@@ -6215,8 +6164,7 @@
     {
       "id": "ofs/dedeth-1",
       "lemma": "dedeth",
-      "pos": "noun",
-      "split": "ded+eth"
+      "pos": "noun"
     },
     {
       "id": "ofs/dedich-1",
@@ -6226,8 +6174,7 @@
     {
       "id": "ofs/dedlade-1",
       "lemma": "dedlade",
-      "pos": "noun",
-      "split": "ded+lade"
+      "pos": "noun"
     },
     {
       "id": "ofs/dedoch-1",
@@ -6508,8 +6455,7 @@
     {
       "id": "ofs/dernfia-1",
       "lemma": "dernfia",
-      "pos": "noun",
-      "split": "dern+fia"
+      "pos": "noun"
     },
     {
       "id": "ofs/dernlendenge-1",
@@ -6676,8 +6622,7 @@
       "id": "ofs/dikatha-1",
       "lemma": "dikatha",
       "pos": "noun",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "dik+atha"
     },
     {
       "id": "ofs/dikfretho-1",
@@ -6693,8 +6638,7 @@
     {
       "id": "ofs/dikraf-1",
       "lemma": "dikraf",
-      "pos": "x",
-      "split": "dik+raf"
+      "pos": "x"
     },
     {
       "id": "ofs/dikriuchter-1",
@@ -7175,8 +7119,7 @@
     {
       "id": "ofs/drochten-1",
       "lemma": "drochten",
-      "pos": "noun",
-      "split": "droch+ten"
+      "pos": "noun"
     },
     {
       "id": "ofs/drof-1",
@@ -7298,8 +7241,7 @@
     {
       "id": "ofs/dukaten-1",
       "lemma": "dukaten",
-      "pos": "x",
-      "split": "duka+ten"
+      "pos": "x"
     },
     {
       "id": "ofs/dukia-1",
@@ -7445,8 +7387,7 @@
     {
       "id": "ofs/dustskowe-1",
       "lemma": "dustskowe",
-      "pos": "x",
-      "split": "dust+skowe"
+      "pos": "x"
     },
     {
       "id": "ofs/dustslek-1",
@@ -7463,8 +7404,7 @@
     {
       "id": "ofs/duststow-1",
       "lemma": "duststow",
-      "pos": "x",
-      "split": "dust+stow"
+      "pos": "x"
     },
     {
       "id": "ofs/dustsweng-1",
@@ -7495,8 +7435,7 @@
     {
       "id": "ofs/dwalia-1",
       "lemma": "dwalia",
-      "pos": "verb",
-      "split": "dwa+lia"
+      "pos": "verb"
     },
     {
       "id": "ofs/dwalikhed-1",
@@ -7701,8 +7640,7 @@
     {
       "id": "ofs/edeldom-1",
       "lemma": "edeldom",
-      "pos": "x",
-      "split": "edel+dom"
+      "pos": "x"
     },
     {
       "id": "ofs/edelhed-1",
@@ -7729,14 +7667,12 @@
     {
       "id": "ofs/edelwif-1",
       "lemma": "edelwif",
-      "pos": "noun",
-      "split": "edel+wif"
+      "pos": "noun"
     },
     {
       "id": "ofs/edelwif-2",
       "lemma": "edelwif",
-      "pos": "noun",
-      "split": "edel+wif"
+      "pos": "noun"
     },
     {
       "id": "ofs/eder-1",
@@ -7993,14 +7929,12 @@
     {
       "id": "ofs/eindom-1",
       "lemma": "eindom",
-      "pos": "noun",
-      "split": "ein+dom"
+      "pos": "noun"
     },
     {
       "id": "ofs/einlik-1",
       "lemma": "einlik",
-      "pos": "x",
-      "split": "ein+lik"
+      "pos": "x"
     },
     {
       "id": "ofs/einse-1",
@@ -8332,8 +8266,7 @@
     {
       "id": "ofs/endelas-1",
       "lemma": "endelās",
-      "pos": "adj",
-      "split": "ende+lās"
+      "pos": "adj"
     },
     {
       "id": "ofs/endelest-1",
@@ -8344,8 +8277,7 @@
     {
       "id": "ofs/endelik-1",
       "lemma": "endelik",
-      "pos": "adj",
-      "split": "ende+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/enderka-1",
@@ -8500,8 +8432,7 @@
     {
       "id": "ofs/enstlik-1",
       "lemma": "enstlik",
-      "pos": "adj",
-      "split": "enst+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/entale-1",
@@ -8553,8 +8484,7 @@
     {
       "id": "ofs/epenber-1",
       "lemma": "epenber",
-      "pos": "adj",
-      "split": "epen+ber"
+      "pos": "adj"
     },
     {
       "id": "ofs/epenberia-1",
@@ -8570,8 +8500,7 @@
     {
       "id": "ofs/epenberlik-1",
       "lemma": "epenberlik",
-      "pos": "adj",
-      "split": "epenber+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/epenia-1",
@@ -8924,8 +8853,7 @@
     {
       "id": "ofs/ervemeithe-1",
       "lemma": "ervemeithe",
-      "pos": "noun",
-      "split": "erve+meithe"
+      "pos": "noun"
     },
     {
       "id": "ofs/ervia-1",
@@ -9050,14 +8978,12 @@
     {
       "id": "ofs/etheldom-1",
       "lemma": "etheldom",
-      "pos": "x",
-      "split": "ethel+dom"
+      "pos": "x"
     },
     {
       "id": "ofs/ethele-1",
       "lemma": "ethele",
-      "pos": "adj",
-      "split": "eth+ele"
+      "pos": "adj"
     },
     {
       "id": "ofs/ethelia-1",
@@ -9167,8 +9093,7 @@
     {
       "id": "ofs/evendel-1",
       "lemma": "evendel",
-      "pos": "x",
-      "split": "even+del"
+      "pos": "x"
     },
     {
       "id": "ofs/eveneker-1",
@@ -9295,21 +9220,18 @@
     {
       "id": "ofs/fadera-1",
       "lemma": "fadera",
-      "pos": "noun",
-      "split": "fad+era"
+      "pos": "noun"
     },
     {
       "id": "ofs/fadere-1",
       "lemma": "fadere",
-      "pos": "noun",
-      "split": "fad+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/faderlik-1",
       "lemma": "faderlik",
       "pos": "adj",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "fad+erlik"
     },
     {
       "id": "ofs/fadersfader-1",
@@ -9502,8 +9424,7 @@
     {
       "id": "ofs/faradel-1",
       "lemma": "faradel",
-      "pos": "x",
-      "split": "fara+del"
+      "pos": "x"
     },
     {
       "id": "ofs/farahafd-1",
@@ -9529,8 +9450,7 @@
     {
       "id": "ofs/farewei-1",
       "lemma": "farewei",
-      "pos": "noun",
-      "split": "fare+wei"
+      "pos": "noun"
     },
     {
       "id": "ofs/farfastere-1",
@@ -9623,8 +9543,7 @@
     {
       "id": "ofs/federgod-1",
       "lemma": "federgod",
-      "pos": "noun",
-      "split": "feder+god"
+      "pos": "noun"
     },
     {
       "id": "ofs/federia-1",
@@ -9640,8 +9559,7 @@
     {
       "id": "ofs/federlik-1",
       "lemma": "federlik",
-      "pos": "adj",
-      "split": "feder+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/federmega-1",
@@ -9930,8 +9848,7 @@
     {
       "id": "ofs/ferdlos-1",
       "lemma": "ferdlos",
-      "pos": "adj",
-      "split": "ferd+los"
+      "pos": "adj"
     },
     {
       "id": "ofs/ferdloshed-1",
@@ -9972,14 +9889,12 @@
     {
       "id": "ofs/fereth-1",
       "lemma": "fereth",
-      "pos": "noun",
-      "split": "fer+eth"
+      "pos": "noun"
     },
     {
       "id": "ofs/fereth-2",
       "lemma": "fereth",
-      "pos": "x",
-      "split": "fer+eth"
+      "pos": "x"
     },
     {
       "id": "ofs/fergia-1",
@@ -10114,8 +10029,7 @@
     {
       "id": "ofs/festelik-1",
       "lemma": "festelik",
-      "pos": "adj",
-      "split": "feste+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/festene-1",
@@ -10125,8 +10039,7 @@
     {
       "id": "ofs/festere-1",
       "lemma": "festere",
-      "pos": "noun",
-      "split": "fest+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/festia-1",
@@ -10166,8 +10079,7 @@
     {
       "id": "ofs/festnia-1",
       "lemma": "festnia",
-      "pos": "verb",
-      "split": "fest+nia"
+      "pos": "verb"
     },
     {
       "id": "ofs/festslek-1",
@@ -10203,8 +10115,7 @@
     {
       "id": "ofs/fethem-1",
       "lemma": "fethem",
-      "pos": "noun",
-      "split": "fet+hem"
+      "pos": "noun"
     },
     {
       "id": "ofs/fethere-1",
@@ -10235,8 +10146,7 @@
     {
       "id": "ofs/fiaeth-1",
       "lemma": "fiaeth",
-      "pos": "noun",
-      "split": "fia+eth"
+      "pos": "noun"
     },
     {
       "id": "ofs/fiafollinge-1",
@@ -10438,8 +10348,7 @@
     {
       "id": "ofs/fingerlin-1",
       "lemma": "fingerlin",
-      "pos": "x",
-      "split": "finger+lin"
+      "pos": "x"
     },
     {
       "id": "ofs/fink-1",
@@ -10540,8 +10449,7 @@
     {
       "id": "ofs/fiskdam-1",
       "lemma": "fiskdam",
-      "pos": "noun",
-      "split": "fisk+dam"
+      "pos": "noun"
     },
     {
       "id": "ofs/fisker-1",
@@ -10587,8 +10495,7 @@
     {
       "id": "ofs/fiuchtere-1",
       "lemma": "fiuchtere",
-      "pos": "noun",
-      "split": "fiucht+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/fiuchtinge-1",
@@ -10761,8 +10668,7 @@
     {
       "id": "ofs/flasklik-1",
       "lemma": "flasklik",
-      "pos": "adj",
-      "split": "flask+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/flat-1",
@@ -10915,8 +10821,7 @@
     {
       "id": "ofs/fliather-1",
       "lemma": "fliāther",
-      "pos": "noun",
-      "split": "fliāt+her"
+      "pos": "noun"
     },
     {
       "id": "ofs/flint-1",
@@ -10967,8 +10872,7 @@
     {
       "id": "ofs/flokskivech-1",
       "lemma": "flokskivech",
-      "pos": "x",
-      "split": "flok+skivech"
+      "pos": "x"
     },
     {
       "id": "ofs/flor-1",
@@ -11255,8 +11159,7 @@
     {
       "id": "ofs/fordera-1",
       "lemma": "fordera",
-      "pos": "verb",
-      "split": "ford+era"
+      "pos": "verb"
     },
     {
       "id": "ofs/forderia-1",
@@ -11392,8 +11295,7 @@
     {
       "id": "ofs/forieta-1",
       "lemma": "forieta",
-      "pos": "verb",
-      "split": "fori+eta"
+      "pos": "verb"
     },
     {
       "id": "ofs/forieva-1",
@@ -11765,8 +11667,7 @@
     {
       "id": "ofs/fotlas-1",
       "lemma": "fotlas",
-      "pos": "x",
-      "split": "fot+las"
+      "pos": "x"
     },
     {
       "id": "ofs/fotsperne-1",
@@ -11928,8 +11829,7 @@
     {
       "id": "ofs/freslik-1",
       "lemma": "freslik",
-      "pos": "adj",
-      "split": "fres+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/freta-1",
@@ -11959,8 +11859,7 @@
     {
       "id": "ofs/frethobon-1",
       "lemma": "frethobon",
-      "pos": "noun",
-      "split": "fretho+bon"
+      "pos": "noun"
     },
     {
       "id": "ofs/frethofest-1",
@@ -11971,8 +11870,7 @@
     {
       "id": "ofs/fretholas-1",
       "lemma": "fretholas",
-      "pos": "adj",
-      "split": "fretho+las"
+      "pos": "adj"
     },
     {
       "id": "ofs/frethopanning-1",
@@ -12061,8 +11959,7 @@
     {
       "id": "ofs/frilik-1",
       "lemma": "frilik",
-      "pos": "x",
-      "split": "fri+lik"
+      "pos": "x"
     },
     {
       "id": "ofs/friling-1",
@@ -12094,8 +11991,7 @@
     {
       "id": "ofs/friondlik-1",
       "lemma": "friondlik",
-      "pos": "adj",
-      "split": "friond+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/friondskip-1",
@@ -12187,8 +12083,7 @@
     {
       "id": "ofs/fromsind-1",
       "lemma": "fromsind",
-      "pos": "noun",
-      "split": "from+sind"
+      "pos": "noun"
     },
     {
       "id": "ofs/frosk-1",
@@ -12233,8 +12128,7 @@
     {
       "id": "ofs/frowlik-1",
       "lemma": "frowlik",
-      "pos": "noun",
-      "split": "frow+lik"
+      "pos": "noun"
     },
     {
       "id": "ofs/frucht-1",
@@ -12254,8 +12148,7 @@
     {
       "id": "ofs/fruchtbar-1",
       "lemma": "fruchtbar",
-      "pos": "adj",
-      "split": "frucht+bar"
+      "pos": "adj"
     },
     {
       "id": "ofs/fruchte-1",
@@ -12303,8 +12196,7 @@
     {
       "id": "ofs/fugelere-1",
       "lemma": "fugelere",
-      "pos": "noun",
-      "split": "fugel+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/fugelskule-1",
@@ -12362,8 +12254,7 @@
     {
       "id": "ofs/fuldel-1",
       "lemma": "fuldel",
-      "pos": "x",
-      "split": "ful+del"
+      "pos": "x"
     },
     {
       "id": "ofs/fule-1",
@@ -12405,14 +12296,12 @@
     {
       "id": "ofs/fulldua-1",
       "lemma": "fullduā",
-      "pos": "verb",
-      "split": "full+duā"
+      "pos": "verb"
     },
     {
       "id": "ofs/fullia-1",
       "lemma": "fullia",
-      "pos": "verb",
-      "split": "ful+lia"
+      "pos": "verb"
     },
     {
       "id": "ofs/fullinge-1",
@@ -12586,8 +12475,7 @@
       "id": "ofs/gadursia-1",
       "lemma": "gadursia",
       "pos": "verb",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "gad+ursia"
     },
     {
       "id": "ofs/gadurstonda-1",
@@ -13045,8 +12933,7 @@
     {
       "id": "ofs/gerdel-1",
       "lemma": "gerdel",
-      "pos": "noun",
-      "split": "ger+del"
+      "pos": "noun"
     },
     {
       "id": "ofs/gere-1",
@@ -13062,8 +12949,7 @@
     {
       "id": "ofs/gerfonge-1",
       "lemma": "gerfonge",
-      "pos": "noun",
-      "split": "ger+fonge"
+      "pos": "noun"
     },
     {
       "id": "ofs/gergeve-1",
@@ -13094,14 +12980,12 @@
     {
       "id": "ofs/gersfal-1",
       "lemma": "gersfal",
-      "pos": "noun",
-      "split": "gers+fal"
+      "pos": "noun"
     },
     {
       "id": "ofs/gersfalle-1",
       "lemma": "gersfalle",
-      "pos": "x",
-      "split": "gers+falle"
+      "pos": "x"
     },
     {
       "id": "ofs/gersfallich-1",
@@ -13118,8 +13002,7 @@
     {
       "id": "ofs/gersia-1",
       "lemma": "gersia",
-      "pos": "verb",
-      "split": "ger+sia"
+      "pos": "verb"
     },
     {
       "id": "ofs/gersich-1",
@@ -13135,8 +13018,7 @@
     {
       "id": "ofs/gerstel-1",
       "lemma": "gerstel",
-      "pos": "noun",
-      "split": "gers+tel"
+      "pos": "noun"
     },
     {
       "id": "ofs/gerstelbreke-1",
@@ -13385,8 +13267,7 @@
     {
       "id": "ofs/godeshusgod-1",
       "lemma": "godeshusgod",
-      "pos": "noun",
-      "split": "godeshus+god"
+      "pos": "noun"
     },
     {
       "id": "ofs/godesliode-1",
@@ -13437,14 +13318,12 @@
     {
       "id": "ofs/godlas-1",
       "lemma": "godlās",
-      "pos": "adj",
-      "split": "god+lās"
+      "pos": "adj"
     },
     {
       "id": "ofs/godlik-1",
       "lemma": "godlik",
       "pos": "adj",
-      "split": "god+lik",
       "twin_macroned": "gōdlīk"
     },
     {
@@ -13472,8 +13351,7 @@
     {
       "id": "ofs/godwob-1",
       "lemma": "godwob",
-      "pos": "noun",
-      "split": "god+wob"
+      "pos": "noun"
     },
     {
       "id": "ofs/gold-1",
@@ -13735,8 +13613,7 @@
     {
       "id": "ofs/grimlik-1",
       "lemma": "grimlik",
-      "pos": "adj",
-      "split": "grim+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/grimm-1",
@@ -13746,8 +13623,7 @@
     {
       "id": "ofs/grimmlik-1",
       "lemma": "grimmlik",
-      "pos": "adj",
-      "split": "grimm+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/grind-1",
@@ -13798,14 +13674,12 @@
     {
       "id": "ofs/grislik-1",
       "lemma": "grislik",
-      "pos": "x",
-      "split": "gris+lik"
+      "pos": "x"
     },
     {
       "id": "ofs/gristel-1",
       "lemma": "gristel",
-      "pos": "noun",
-      "split": "gris+tel"
+      "pos": "noun"
     },
     {
       "id": "ofs/gristelsiama-1",
@@ -13881,8 +13755,7 @@
     {
       "id": "ofs/grundiet-1",
       "lemma": "grundiet",
-      "pos": "noun",
-      "split": "grund+iet"
+      "pos": "noun"
     },
     {
       "id": "ofs/gruwia-1",
@@ -13982,8 +13855,7 @@
     {
       "id": "ofs/hachtid-1",
       "lemma": "hachtid",
-      "pos": "noun",
-      "split": "hach+tid"
+      "pos": "noun"
     },
     {
       "id": "ofs/had-1",
@@ -14013,8 +13885,7 @@
     {
       "id": "ofs/haftich-1",
       "lemma": "haftich",
-      "pos": "x",
-      "split": "haf+tich"
+      "pos": "x"
     },
     {
       "id": "ofs/hag-1",
@@ -14104,14 +13975,12 @@
     {
       "id": "ofs/haldene-1",
       "lemma": "haldene",
-      "pos": "noun",
-      "split": "hal+dene"
+      "pos": "noun"
     },
     {
       "id": "ofs/haldere-1",
       "lemma": "haldere",
-      "pos": "noun",
-      "split": "hald+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/haldinge-1",
@@ -14137,8 +14006,7 @@
     {
       "id": "ofs/halfdel-1",
       "lemma": "halfdel",
-      "pos": "noun",
-      "split": "half+del"
+      "pos": "noun"
     },
     {
       "id": "ofs/halffederia-1",
@@ -14185,8 +14053,7 @@
     {
       "id": "ofs/halier-1",
       "lemma": "halier",
-      "pos": "x",
-      "split": "hal+ier"
+      "pos": "x"
     },
     {
       "id": "ofs/halik-1",
@@ -14211,8 +14078,7 @@
     {
       "id": "ofs/hallem-1",
       "lemma": "hallem",
-      "pos": "x",
-      "split": "hal+lem"
+      "pos": "x"
     },
     {
       "id": "ofs/halling-1",
@@ -14238,8 +14104,7 @@
     {
       "id": "ofs/halsdok-1",
       "lemma": "halsdok",
-      "pos": "noun",
-      "split": "hals+dok"
+      "pos": "noun"
     },
     {
       "id": "ofs/halse-1",
@@ -14284,14 +14149,12 @@
     {
       "id": "ofs/halsraf-1",
       "lemma": "halsraf",
-      "pos": "noun",
-      "split": "hals+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/halssene-1",
       "lemma": "halssene",
-      "pos": "x",
-      "split": "hals+sene"
+      "pos": "x"
     },
     {
       "id": "ofs/halssinkerf-1",
@@ -14308,7 +14171,6 @@
       "id": "ofs/halsum-1",
       "lemma": "halsum",
       "pos": "adj",
-      "split": "hal+sum",
       "twin_macroned": "hālsum"
     },
     {
@@ -14330,8 +14192,7 @@
     {
       "id": "ofs/haltre-1",
       "lemma": "haltre",
-      "pos": "noun",
-      "split": "hal+tre"
+      "pos": "noun"
     },
     {
       "id": "ofs/halve-1",
@@ -14437,8 +14298,7 @@
     {
       "id": "ofs/handbird-1",
       "lemma": "handbird",
-      "pos": "x",
-      "split": "hand+bird"
+      "pos": "x"
     },
     {
       "id": "ofs/handbled-1",
@@ -14492,8 +14352,7 @@
     {
       "id": "ofs/handieftich-1",
       "lemma": "handieftich",
-      "pos": "adj",
-      "split": "hand+ieftich"
+      "pos": "adj"
     },
     {
       "id": "ofs/handirsen-1",
@@ -14504,8 +14363,7 @@
     {
       "id": "ofs/handlas-1",
       "lemma": "handlās",
-      "pos": "adj",
-      "split": "hand+lās"
+      "pos": "adj"
     },
     {
       "id": "ofs/handlinge-1",
@@ -14515,8 +14373,7 @@
     {
       "id": "ofs/handlos-1",
       "lemma": "handlos",
-      "pos": "x",
-      "split": "hand+los"
+      "pos": "x"
     },
     {
       "id": "ofs/handschoch-1",
@@ -14644,21 +14501,18 @@
     {
       "id": "ofs/harsen-1",
       "lemma": "harsen",
-      "pos": "noun",
-      "split": "har+sen"
+      "pos": "noun"
     },
     {
       "id": "ofs/harsum-1",
       "lemma": "harsum",
       "pos": "adj",
-      "split": "har+sum",
       "twin_macroned": "hārsum"
     },
     {
       "id": "ofs/harsum-2",
       "lemma": "hārsum",
-      "pos": "adj",
-      "split": "hār+sum"
+      "pos": "adj"
     },
     {
       "id": "ofs/has-1",
@@ -14710,8 +14564,7 @@
     {
       "id": "ofs/hastich-1",
       "lemma": "hastich",
-      "pos": "adj",
-      "split": "has+tich"
+      "pos": "adj"
     },
     {
       "id": "ofs/hat-1",
@@ -14813,8 +14666,7 @@
     {
       "id": "ofs/havedlas-1",
       "lemma": "havedlas",
-      "pos": "adj",
-      "split": "haved+las"
+      "pos": "adj"
     },
     {
       "id": "ofs/havedleine-1",
@@ -14843,14 +14695,12 @@
     {
       "id": "ofs/havedned-1",
       "lemma": "havedned",
-      "pos": "noun",
-      "split": "haved+ned"
+      "pos": "noun"
     },
     {
       "id": "ofs/havedraf-1",
       "lemma": "havedraf",
-      "pos": "noun",
-      "split": "haved+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/havedseke-1",
@@ -14872,8 +14722,7 @@
     {
       "id": "ofs/havenia-1",
       "lemma": "havenia",
-      "pos": "verb",
-      "split": "have+nia"
+      "pos": "verb"
     },
     {
       "id": "ofs/havera-1",
@@ -14970,8 +14819,7 @@
     {
       "id": "ofs/heftich-1",
       "lemma": "heftich",
-      "pos": "x",
-      "split": "hef+tich"
+      "pos": "x"
     },
     {
       "id": "ofs/heftnese-1",
@@ -15048,8 +14896,7 @@
     {
       "id": "ofs/heilia-1",
       "lemma": "heilia",
-      "pos": "verb",
-      "split": "hei+lia"
+      "pos": "verb"
     },
     {
       "id": "ofs/heilich-1",
@@ -15084,8 +14931,7 @@
     {
       "id": "ofs/heitha-1",
       "lemma": "heitha",
-      "pos": "noun",
-      "split": "hei+tha"
+      "pos": "noun"
     },
     {
       "id": "ofs/hek-1",
@@ -15156,8 +15002,7 @@
     {
       "id": "ofs/heleth-1",
       "lemma": "heleth",
-      "pos": "noun",
-      "split": "hel+eth"
+      "pos": "noun"
     },
     {
       "id": "ofs/helfte-1",
@@ -15254,8 +15099,7 @@
     {
       "id": "ofs/helpelos-1",
       "lemma": "helpelos",
-      "pos": "adj",
-      "split": "helpe+los"
+      "pos": "adj"
     },
     {
       "id": "ofs/helpere-1",
@@ -15286,8 +15130,7 @@
     {
       "id": "ofs/helsinekerf-1",
       "lemma": "helsinekerf",
-      "pos": "x",
-      "split": "hel+sinekerf"
+      "pos": "x"
     },
     {
       "id": "ofs/helte-1",
@@ -15377,8 +15220,7 @@
     {
       "id": "ofs/hemlik-1",
       "lemma": "hemlik",
-      "pos": "adj",
-      "split": "hem+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/hemma-1",
@@ -15393,8 +15235,7 @@
     {
       "id": "ofs/hemmerikdel-1",
       "lemma": "hemmerikdel",
-      "pos": "noun",
-      "split": "hemmerik+del"
+      "pos": "noun"
     },
     {
       "id": "ofs/hemmerikhavd-1",
@@ -15404,8 +15245,7 @@
     {
       "id": "ofs/hemmerikmar-1",
       "lemma": "hemmerikmar",
-      "pos": "x",
-      "split": "hemmerik+mar"
+      "pos": "x"
     },
     {
       "id": "ofs/hemminge-1",
@@ -15599,14 +15439,12 @@
     {
       "id": "ofs/heranat-1",
       "lemma": "heranat",
-      "pos": "noun",
-      "split": "hera+nat"
+      "pos": "noun"
     },
     {
       "id": "ofs/heranat-2",
       "lemma": "heranat",
-      "pos": "noun",
-      "split": "hera+nat"
+      "pos": "noun"
     },
     {
       "id": "ofs/herberge-1",
@@ -15663,20 +15501,17 @@
     {
       "id": "ofs/herdene-1",
       "lemma": "herdene",
-      "pos": "noun",
-      "split": "her+dene"
+      "pos": "noun"
     },
     {
       "id": "ofs/herdere-1",
       "lemma": "herdere",
-      "pos": "noun",
-      "split": "herd+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/herdere-2",
       "lemma": "herdere",
-      "pos": "noun",
-      "split": "herd+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/herdia-1",
@@ -15722,8 +15557,7 @@
       "id": "ofs/herened-1",
       "lemma": "herened",
       "pos": "noun",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "her+ened"
     },
     {
       "id": "ofs/hereng-1",
@@ -15733,14 +15567,12 @@
     {
       "id": "ofs/herest-1",
       "lemma": "herest",
-      "pos": "x",
-      "split": "her+est"
+      "pos": "x"
     },
     {
       "id": "ofs/herewei-1",
       "lemma": "herewei",
-      "pos": "noun",
-      "split": "here+wei"
+      "pos": "noun"
     },
     {
       "id": "ofs/herfana-1",
@@ -15826,14 +15658,12 @@
     {
       "id": "ofs/herned-1",
       "lemma": "herned",
-      "pos": "adj",
-      "split": "her+ned"
+      "pos": "adj"
     },
     {
       "id": "ofs/herned-2",
       "lemma": "herned",
-      "pos": "noun",
-      "split": "her+ned"
+      "pos": "noun"
     },
     {
       "id": "ofs/hernisse-1",
@@ -15954,15 +15784,13 @@
       "id": "ofs/herteken-1",
       "lemma": "herteken",
       "pos": "noun",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "her+teken"
     },
     {
       "id": "ofs/herteken-2",
       "lemma": "herteken",
       "pos": "noun",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "her+teken"
     },
     {
       "id": "ofs/herth-1",
@@ -15983,8 +15811,7 @@
     {
       "id": "ofs/herwei-1",
       "lemma": "herwei",
-      "pos": "noun",
-      "split": "her+wei"
+      "pos": "noun"
     },
     {
       "id": "ofs/hespe-1",
@@ -16190,8 +16017,7 @@
     {
       "id": "ofs/hindera-1",
       "lemma": "hindera",
-      "pos": "x",
-      "split": "hind+era"
+      "pos": "x"
     },
     {
       "id": "ofs/hinderia-1",
@@ -16203,8 +16029,7 @@
       "id": "ofs/hinderlik-1",
       "lemma": "hinderlik",
       "pos": "adj",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "hind+erlik"
     },
     {
       "id": "ofs/hinen-1",
@@ -16294,8 +16119,7 @@
     {
       "id": "ofs/hirefter-1",
       "lemma": "hirefter",
-      "pos": "x",
-      "split": "hir+efter"
+      "pos": "x"
     },
     {
       "id": "ofs/hirem-1",
@@ -16355,8 +16179,7 @@
     {
       "id": "ofs/hirnei-1",
       "lemma": "hirnei",
-      "pos": "x",
-      "split": "hir+nei"
+      "pos": "x"
     },
     {
       "id": "ofs/hiron-1",
@@ -16573,8 +16396,7 @@
     {
       "id": "ofs/hliapa-1",
       "lemma": "hliapa",
-      "pos": "verb",
-      "split": "hli+apa"
+      "pos": "verb"
     },
     {
       "id": "ofs/hliaw-1",
@@ -16609,8 +16431,7 @@
     {
       "id": "ofs/hlinia-1",
       "lemma": "hlinia",
-      "pos": "verb",
-      "split": "hli+nia"
+      "pos": "verb"
     },
     {
       "id": "ofs/hliuwe-1",
@@ -16751,8 +16572,7 @@
     {
       "id": "ofs/hodere-1",
       "lemma": "hodere",
-      "pos": "noun",
-      "split": "hod+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/hof-1",
@@ -16800,8 +16620,7 @@
     {
       "id": "ofs/hofmar-1",
       "lemma": "hofmar",
-      "pos": "x",
-      "split": "hof+mar"
+      "pos": "x"
     },
     {
       "id": "ofs/hofmaster-1",
@@ -16829,8 +16648,7 @@
     {
       "id": "ofs/hofwal-1",
       "lemma": "hofwal",
-      "pos": "x",
-      "split": "hof+wal"
+      "pos": "x"
     },
     {
       "id": "ofs/hofware-1",
@@ -16897,8 +16715,7 @@
     {
       "id": "ofs/holten-1",
       "lemma": "holten",
-      "pos": "x",
-      "split": "hol+ten"
+      "pos": "x"
     },
     {
       "id": "ofs/holtfot-1",
@@ -17016,8 +16833,7 @@
     {
       "id": "ofs/hongerned-1",
       "lemma": "hongerned",
-      "pos": "noun",
-      "split": "honger+ned"
+      "pos": "noun"
     },
     {
       "id": "ofs/hop-1",
@@ -17062,8 +16878,7 @@
     {
       "id": "ofs/hordom-1",
       "lemma": "hordom",
-      "pos": "noun",
-      "split": "hor+dom"
+      "pos": "noun"
     },
     {
       "id": "ofs/hore-1",
@@ -17095,8 +16910,7 @@
     {
       "id": "ofs/hornfia-1",
       "lemma": "hornfia",
-      "pos": "noun",
-      "split": "horn+fia"
+      "pos": "noun"
     },
     {
       "id": "ofs/horning-1",
@@ -17278,8 +17092,7 @@
     {
       "id": "ofs/hrelik-1",
       "lemma": "hrelik",
-      "pos": "x",
-      "split": "hre+lik"
+      "pos": "x"
     },
     {
       "id": "ofs/hrembende-1",
@@ -17314,8 +17127,7 @@
     {
       "id": "ofs/hreraf-1",
       "lemma": "hreraf",
-      "pos": "noun",
-      "split": "hre+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/hrespa-1",
@@ -17558,8 +17370,7 @@
     {
       "id": "ofs/hungerier-1",
       "lemma": "hungerier",
-      "pos": "noun",
-      "split": "hunger+ier"
+      "pos": "noun"
     },
     {
       "id": "ofs/hunig-1",
@@ -17607,8 +17418,7 @@
     {
       "id": "ofs/husefna-1",
       "lemma": "husefna",
-      "pos": "noun",
-      "split": "hus+efna"
+      "pos": "noun"
     },
     {
       "id": "ofs/huseng-1",
@@ -17664,14 +17474,12 @@
     {
       "id": "ofs/huslak-1",
       "lemma": "hūslāk",
-      "pos": "noun",
-      "split": "hūs+lāk"
+      "pos": "noun"
     },
     {
       "id": "ofs/huslas-1",
       "lemma": "huslas",
-      "pos": "adj",
-      "split": "hus+las"
+      "pos": "adj"
     },
     {
       "id": "ofs/huslase-1",
@@ -17699,8 +17507,7 @@
     {
       "id": "ofs/husraf-1",
       "lemma": "husraf",
-      "pos": "noun",
-      "split": "hus+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/husskot-1",
@@ -17905,8 +17712,7 @@
     {
       "id": "ofs/hwertha-1",
       "lemma": "hwertha",
-      "pos": "verb",
-      "split": "hwer+tha"
+      "pos": "verb"
     },
     {
       "id": "ofs/hwerumbe-1",
@@ -18017,8 +17823,7 @@
     {
       "id": "ofs/iamerlik-1",
       "lemma": "iamerlik",
-      "pos": "adj",
-      "split": "iamer+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/iar-1",
@@ -18083,14 +17888,12 @@
     {
       "id": "ofs/iechtich-1",
       "lemma": "iechtich",
-      "pos": "adj",
-      "split": "iech+tich"
+      "pos": "adj"
     },
     {
       "id": "ofs/iechtichlik-1",
       "lemma": "iechtichlik",
-      "pos": "adj",
-      "split": "iechtich+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/iechtwird-1",
@@ -18179,8 +17982,7 @@
     {
       "id": "ofs/ieldlas-1",
       "lemma": "ieldlas",
-      "pos": "noun",
-      "split": "ield+las"
+      "pos": "noun"
     },
     {
       "id": "ofs/ieldmerk-1",
@@ -18191,8 +17993,7 @@
     {
       "id": "ofs/ieldstopa-1",
       "lemma": "ieldstopa",
-      "pos": "verb",
-      "split": "ield+stopa"
+      "pos": "verb"
     },
     {
       "id": "ofs/ielene-1",
@@ -18361,8 +18162,7 @@
     {
       "id": "ofs/ierlik-1",
       "lemma": "ierlik",
-      "pos": "adj",
-      "split": "ier+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/iermarked-1",
@@ -18372,8 +18172,7 @@
     {
       "id": "ofs/iermel-1",
       "lemma": "iermel",
-      "pos": "noun",
-      "split": "ier+mel"
+      "pos": "noun"
     },
     {
       "id": "ofs/ierne-1",
@@ -18511,8 +18310,7 @@
     {
       "id": "ofs/ililend-1",
       "lemma": "ililend",
-      "pos": "noun",
-      "split": "ili+lend"
+      "pos": "noun"
     },
     {
       "id": "ofs/iliskredene-1",
@@ -19230,8 +19028,7 @@
     {
       "id": "ofs/iungera-1",
       "lemma": "iungera",
-      "pos": "noun",
-      "split": "iung+era"
+      "pos": "noun"
     },
     {
       "id": "ofs/iunkfrouwe-1",
@@ -19408,8 +19205,7 @@
     {
       "id": "ofs/jerdei-1",
       "lemma": "jērdei",
-      "pos": "noun",
-      "split": "jēr+dei"
+      "pos": "noun"
     },
     {
       "id": "ofs/jerfe-1",
@@ -19734,8 +19530,7 @@
     {
       "id": "ofs/kapelle-1",
       "lemma": "kapelle",
-      "pos": "noun",
-      "split": "kap+elle"
+      "pos": "noun"
     },
     {
       "id": "ofs/kapenskip-1",
@@ -19745,8 +19540,7 @@
     {
       "id": "ofs/kapere-1",
       "lemma": "kapere",
-      "pos": "noun",
-      "split": "kap+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/kaphse-1",
@@ -19916,14 +19710,12 @@
       "id": "ofs/keiserlik-1",
       "lemma": "keiserlik",
       "pos": "adj",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "kei+serlik"
     },
     {
       "id": "ofs/keiserriocht-1",
       "lemma": "keiserriocht",
-      "pos": "noun",
-      "split": "keiser+riocht"
+      "pos": "noun"
     },
     {
       "id": "ofs/keke-1",
@@ -20034,8 +19826,7 @@
     {
       "id": "ofs/kenenglik-1",
       "lemma": "kenenglik",
-      "pos": "adj",
-      "split": "keneng+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/kenep-1",
@@ -20233,8 +20024,7 @@
     {
       "id": "ofs/kerstendom-1",
       "lemma": "kerstendom",
-      "pos": "noun",
-      "split": "kersten+dom"
+      "pos": "noun"
     },
     {
       "id": "ofs/kerstenede-1",
@@ -20244,8 +20034,7 @@
     {
       "id": "ofs/kerstenlik-1",
       "lemma": "kerstenlik",
-      "pos": "adj",
-      "split": "kersten+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/kerstenmensche-1",
@@ -20321,8 +20110,7 @@
     {
       "id": "ofs/kestere-1",
       "lemma": "kestere",
-      "pos": "noun",
-      "split": "kest+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/kestfriond-1",
@@ -20815,8 +20603,7 @@
     {
       "id": "ofs/kneppet-1",
       "lemma": "kneppet",
-      "pos": "noun",
-      "split": "knep+pet"
+      "pos": "noun"
     },
     {
       "id": "ofs/kneskive-1",
@@ -20856,8 +20643,7 @@
     {
       "id": "ofs/knibla-1",
       "lemma": "knibla",
-      "pos": "noun",
-      "split": "kni+bla"
+      "pos": "noun"
     },
     {
       "id": "ofs/knif-1",
@@ -21008,8 +20794,7 @@
     {
       "id": "ofs/komerkap-1",
       "lemma": "komerkap",
-      "pos": "x",
-      "split": "komer+kap"
+      "pos": "x"
     },
     {
       "id": "ofs/kommer-1",
@@ -21075,14 +20860,12 @@
     {
       "id": "ofs/konsent-1",
       "lemma": "konsent",
-      "pos": "noun",
-      "split": "kon+sent"
+      "pos": "noun"
     },
     {
       "id": "ofs/konsentera-1",
       "lemma": "konsentera",
-      "pos": "verb",
-      "split": "konsent+era"
+      "pos": "verb"
     },
     {
       "id": "ofs/konst-1",
@@ -21112,8 +20895,7 @@
     {
       "id": "ofs/kopkin-1",
       "lemma": "kopkin",
-      "pos": "noun",
-      "split": "kop+kin"
+      "pos": "noun"
     },
     {
       "id": "ofs/kopp-1",
@@ -21155,8 +20937,7 @@
     {
       "id": "ofs/korntid-1",
       "lemma": "korntid",
-      "pos": "noun",
-      "split": "korn+tid"
+      "pos": "noun"
     },
     {
       "id": "ofs/korporale-1",
@@ -21196,8 +20977,7 @@
     {
       "id": "ofs/kossia-1",
       "lemma": "kossia",
-      "pos": "verb",
-      "split": "kos+sia"
+      "pos": "verb"
     },
     {
       "id": "ofs/kost-1",
@@ -21288,8 +21068,7 @@
     {
       "id": "ofs/kranklik-1",
       "lemma": "kranklik",
-      "pos": "adj",
-      "split": "krank+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/krat-1",
@@ -21304,8 +21083,7 @@
     {
       "id": "ofs/krawel-1",
       "lemma": "krawel",
-      "pos": "x",
-      "split": "kra+wel"
+      "pos": "x"
     },
     {
       "id": "ofs/krawelkrumb-1",
@@ -21351,8 +21129,7 @@
     {
       "id": "ofs/kreftlik-1",
       "lemma": "kreftlik",
-      "pos": "adj",
-      "split": "kreft+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/kreka-1",
@@ -21597,8 +21374,7 @@
     {
       "id": "ofs/kumbria-1",
       "lemma": "kumbria",
-      "pos": "verb",
-      "split": "kumb+ria"
+      "pos": "verb"
     },
     {
       "id": "ofs/kummer-1",
@@ -21769,8 +21545,7 @@
     {
       "id": "ofs/lageria-1",
       "lemma": "lageria",
-      "pos": "verb",
-      "split": "lage+ria"
+      "pos": "verb"
     },
     {
       "id": "ofs/lagia-1",
@@ -21862,8 +21637,7 @@
     {
       "id": "ofs/landbod-1",
       "lemma": "landbod",
-      "pos": "x",
-      "split": "land+bod"
+      "pos": "x"
     },
     {
       "id": "ofs/landia-1",
@@ -21883,8 +21657,7 @@
     {
       "id": "ofs/landnat-1",
       "lemma": "landnat",
-      "pos": "noun",
-      "split": "land+nat"
+      "pos": "noun"
     },
     {
       "id": "ofs/landskipe-1",
@@ -21915,8 +21688,7 @@
     {
       "id": "ofs/langsum-1",
       "lemma": "langsum",
-      "pos": "adj",
-      "split": "lang+sum"
+      "pos": "adj"
     },
     {
       "id": "ofs/lania-1",
@@ -21994,8 +21766,7 @@
     {
       "id": "ofs/lastria-1",
       "lemma": "lastria",
-      "pos": "verb",
-      "split": "last+ria"
+      "pos": "verb"
     },
     {
       "id": "ofs/laswertha-1",
@@ -22145,8 +21916,7 @@
     {
       "id": "ofs/ledera-1",
       "lemma": "ledera",
-      "pos": "noun",
-      "split": "led+era"
+      "pos": "noun"
     },
     {
       "id": "ofs/ledich-1",
@@ -22156,14 +21926,12 @@
     {
       "id": "ofs/ledlik-1",
       "lemma": "ledlik",
-      "pos": "adj",
-      "split": "led+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/ledlik-2",
       "lemma": "ledlik",
-      "pos": "adj",
-      "split": "led+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/ledsa-1",
@@ -22193,8 +21961,7 @@
     {
       "id": "ofs/leflen-1",
       "lemma": "leflen",
-      "pos": "noun",
-      "split": "lef+len"
+      "pos": "noun"
     },
     {
       "id": "ofs/leg-1",
@@ -22361,8 +22128,7 @@
     {
       "id": "ofs/lektor-1",
       "lemma": "lektor",
-      "pos": "noun",
-      "split": "lek+tor"
+      "pos": "noun"
     },
     {
       "id": "ofs/lem-1",
@@ -22407,8 +22173,7 @@
     {
       "id": "ofs/lenbed-1",
       "lemma": "lenbed",
-      "pos": "noun",
-      "split": "len+bed"
+      "pos": "noun"
     },
     {
       "id": "ofs/lend-1",
@@ -22492,8 +22257,7 @@
     {
       "id": "ofs/lenten-1",
       "lemma": "lenten",
-      "pos": "noun",
-      "split": "len+ten"
+      "pos": "noun"
     },
     {
       "id": "ofs/lentze-1",
@@ -22686,8 +22450,7 @@
     {
       "id": "ofs/letsen-1",
       "lemma": "letsen",
-      "pos": "noun",
-      "split": "let+sen"
+      "pos": "noun"
     },
     {
       "id": "ofs/letslachta-1",
@@ -22816,8 +22579,7 @@
     {
       "id": "ofs/liachtlas-1",
       "lemma": "liāchtlās",
-      "pos": "adj",
-      "split": "liācht+lās"
+      "pos": "adj"
     },
     {
       "id": "ofs/liaf-1",
@@ -22833,14 +22595,12 @@
       "id": "ofs/liaflik-1",
       "lemma": "liaflik",
       "pos": "adj",
-      "split": "liaf+lik",
       "twin_macroned": "liāflik"
     },
     {
       "id": "ofs/liaflik-2",
       "lemma": "liāflik",
-      "pos": "adj",
-      "split": "liāf+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/liafte-1",
@@ -22980,14 +22740,12 @@
     {
       "id": "ofs/lifheftich-1",
       "lemma": "lifheftich",
-      "pos": "x",
-      "split": "lif+heftich"
+      "pos": "x"
     },
     {
       "id": "ofs/liflas-1",
       "lemma": "liflas",
-      "pos": "adj",
-      "split": "lif+las"
+      "pos": "adj"
     },
     {
       "id": "ofs/lifretha-1",
@@ -23071,14 +22829,12 @@
     {
       "id": "ofs/likraf-1",
       "lemma": "likraf",
-      "pos": "noun",
-      "split": "lik+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/likwei-1",
       "lemma": "likwei",
-      "pos": "noun",
-      "split": "lik+wei"
+      "pos": "noun"
     },
     {
       "id": "ofs/lim-1",
@@ -23191,8 +22947,7 @@
     {
       "id": "ofs/liodwarf-1",
       "lemma": "liodwarf",
-      "pos": "noun",
-      "split": "liod+warf"
+      "pos": "noun"
     },
     {
       "id": "ofs/liodwerdene-1",
@@ -23294,8 +23049,7 @@
     {
       "id": "ofs/lithalet-1",
       "lemma": "lithalet",
-      "pos": "noun",
-      "split": "litha+let"
+      "pos": "noun"
     },
     {
       "id": "ofs/lithe-1",
@@ -23337,8 +23091,7 @@
     {
       "id": "ofs/lithwei-1",
       "lemma": "lithwei",
-      "pos": "noun",
-      "split": "lith+wei"
+      "pos": "noun"
     },
     {
       "id": "ofs/lithwerdene-1",
@@ -23502,8 +23255,7 @@
     {
       "id": "ofs/lokstek-1",
       "lemma": "lokstek",
-      "pos": "x",
-      "split": "lok+stek"
+      "pos": "x"
     },
     {
       "id": "ofs/lom-1",
@@ -23576,14 +23328,12 @@
     {
       "id": "ofs/londkap-1",
       "lemma": "londkap",
-      "pos": "noun",
-      "split": "lond+kap"
+      "pos": "noun"
     },
     {
       "id": "ofs/londraf-1",
       "lemma": "londraf",
-      "pos": "noun",
-      "split": "lond+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/londriucht-1",
@@ -23835,14 +23585,12 @@
     {
       "id": "ofs/machtich-1",
       "lemma": "machtich",
-      "pos": "adj",
-      "split": "mach+tich"
+      "pos": "adj"
     },
     {
       "id": "ofs/machtlas-1",
       "lemma": "machtlās",
-      "pos": "adj",
-      "split": "macht+lās"
+      "pos": "adj"
     },
     {
       "id": "ofs/maga-1",
@@ -23877,8 +23625,7 @@
     {
       "id": "ofs/maiadei-1",
       "lemma": "maiadei",
-      "pos": "noun",
-      "split": "maia+dei"
+      "pos": "noun"
     },
     {
       "id": "ofs/maiamonath-1",
@@ -23959,22 +23706,17 @@
     {
       "id": "ofs/manere-1",
       "lemma": "manere",
-      "pos": "noun",
-      "split": "man+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/manetich-1",
       "lemma": "manetich",
-      "pos": "x",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "pos": "x"
     },
     {
       "id": "ofs/manetich-2",
       "lemma": "manetich",
-      "pos": "x",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "pos": "x"
     },
     {
       "id": "ofs/mania-1",
@@ -23989,8 +23731,7 @@
     {
       "id": "ofs/manichfald-1",
       "lemma": "manichfald",
-      "pos": "adj",
-      "split": "manich+fald"
+      "pos": "adj"
     },
     {
       "id": "ofs/maniere-1",
@@ -24006,8 +23747,7 @@
     {
       "id": "ofs/manlik-1",
       "lemma": "manlik",
-      "pos": "adj",
-      "split": "man+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/manna-1",
@@ -24044,14 +23784,12 @@
     {
       "id": "ofs/mantel-1",
       "lemma": "mantel",
-      "pos": "noun",
-      "split": "man+tel"
+      "pos": "noun"
     },
     {
       "id": "ofs/mantele-1",
       "lemma": "mantele",
-      "pos": "x",
-      "split": "man+tele"
+      "pos": "x"
     },
     {
       "id": "ofs/mar-1",
@@ -24111,8 +23849,7 @@
     {
       "id": "ofs/mariadei-1",
       "lemma": "mariadei",
-      "pos": "noun",
-      "split": "maria+dei"
+      "pos": "noun"
     },
     {
       "id": "ofs/mark-1",
@@ -24200,7 +23937,6 @@
       "id": "ofs/mastere-2",
       "lemma": "mastere",
       "pos": "noun",
-      "split": "mast+ere",
       "twin_macroned": "māstere"
     },
     {
@@ -24254,8 +23990,7 @@
     {
       "id": "ofs/mechtich-1",
       "lemma": "mechtich",
-      "pos": "adj",
-      "split": "mech+tich"
+      "pos": "adj"
     },
     {
       "id": "ofs/medde-1",
@@ -24290,8 +24025,7 @@
     {
       "id": "ofs/medemest-1",
       "lemma": "medemest",
-      "pos": "x",
-      "split": "medem+est"
+      "pos": "x"
     },
     {
       "id": "ofs/mederiuchter-1",
@@ -24357,8 +24091,7 @@
     {
       "id": "ofs/meitele-1",
       "lemma": "meitele",
-      "pos": "x",
-      "split": "meit+ele"
+      "pos": "x"
     },
     {
       "id": "ofs/meithe-1",
@@ -24378,8 +24111,7 @@
     {
       "id": "ofs/mekere-1",
       "lemma": "mekere",
-      "pos": "noun",
-      "split": "mek+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/mel-1",
@@ -24406,8 +24138,7 @@
     {
       "id": "ofs/meldaw-1",
       "lemma": "meldāw",
-      "pos": "noun",
-      "split": "mel+dāw"
+      "pos": "noun"
     },
     {
       "id": "ofs/melde-1",
@@ -24457,8 +24188,7 @@
     {
       "id": "ofs/meltid-1",
       "lemma": "meltid",
-      "pos": "x",
-      "split": "mel+tid"
+      "pos": "x"
     },
     {
       "id": "ofs/men-1",
@@ -24494,8 +24224,7 @@
     {
       "id": "ofs/menbodelia-1",
       "lemma": "menbodelia",
-      "pos": "verb",
-      "split": "men+bodelia"
+      "pos": "verb"
     },
     {
       "id": "ofs/mene-1",
@@ -24516,7 +24245,6 @@
       "id": "ofs/meneth-1",
       "lemma": "meneth",
       "pos": "noun",
-      "split": "men+eth",
       "twin_macroned": "mēnēth"
     },
     {
@@ -24527,8 +24255,7 @@
     {
       "id": "ofs/menethoch-1",
       "lemma": "menethoch",
-      "pos": "x",
-      "split": "men+ethoch"
+      "pos": "x"
     },
     {
       "id": "ofs/menetpund-1",
@@ -24563,8 +24290,7 @@
     {
       "id": "ofs/menlik-1",
       "lemma": "menlik",
-      "pos": "x",
-      "split": "men+lik"
+      "pos": "x"
     },
     {
       "id": "ofs/menneska-1",
@@ -24635,14 +24361,12 @@
     {
       "id": "ofs/mentel-1",
       "lemma": "mentel",
-      "pos": "noun",
-      "split": "men+tel"
+      "pos": "noun"
     },
     {
       "id": "ofs/mentele-1",
       "lemma": "mentele",
-      "pos": "noun",
-      "split": "men+tele"
+      "pos": "noun"
     },
     {
       "id": "ofs/mentemon-1",
@@ -24802,8 +24526,7 @@
     {
       "id": "ofs/mesluk-1",
       "lemma": "mesluk",
-      "pos": "noun",
-      "split": "mes+luk"
+      "pos": "noun"
     },
     {
       "id": "ofs/mess-1",
@@ -24860,8 +24583,7 @@
     {
       "id": "ofs/metaunde-1",
       "lemma": "metaunde",
-      "pos": "x",
-      "split": "meta+unde"
+      "pos": "x"
     },
     {
       "id": "ofs/mete-1",
@@ -24923,8 +24645,7 @@
     {
       "id": "ofs/metlik-1",
       "lemma": "metlik",
-      "pos": "adj",
-      "split": "met+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/metliode-1",
@@ -24986,14 +24707,12 @@
     {
       "id": "ofs/middeldom-1",
       "lemma": "middeldom",
-      "pos": "noun",
-      "split": "middel+dom"
+      "pos": "noun"
     },
     {
       "id": "ofs/middelia-1",
       "lemma": "middelia",
-      "pos": "verb",
-      "split": "midde+lia"
+      "pos": "verb"
     },
     {
       "id": "ofs/middnacht-1",
@@ -25103,20 +24822,17 @@
     {
       "id": "ofs/minnesum-1",
       "lemma": "minnesum",
-      "pos": "adj",
-      "split": "minne+sum"
+      "pos": "adj"
     },
     {
       "id": "ofs/minnia-1",
       "lemma": "minnia",
-      "pos": "verb",
-      "split": "min+nia"
+      "pos": "verb"
     },
     {
       "id": "ofs/minria-1",
       "lemma": "minria",
-      "pos": "verb",
-      "split": "min+ria"
+      "pos": "verb"
     },
     {
       "id": "ofs/minscha-1",
@@ -25311,14 +25027,12 @@
     {
       "id": "ofs/modire-1",
       "lemma": "modire",
-      "pos": "noun",
-      "split": "mod+ire"
+      "pos": "noun"
     },
     {
       "id": "ofs/modlik-1",
       "lemma": "modlik",
-      "pos": "adj",
-      "split": "mod+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/modrie-1",
@@ -25430,14 +25144,12 @@
     {
       "id": "ofs/mondele-1",
       "lemma": "mondele",
-      "pos": "noun",
-      "split": "mond+ele"
+      "pos": "noun"
     },
     {
       "id": "ofs/mondele-2",
       "lemma": "mondele",
-      "pos": "noun",
-      "split": "mond+ele"
+      "pos": "noun"
     },
     {
       "id": "ofs/mondschet-1",
@@ -25515,8 +25227,7 @@
     {
       "id": "ofs/monslachtoch-1",
       "lemma": "monslachtoch",
-      "pos": "x",
-      "split": "mon+slachtoch"
+      "pos": "x"
     },
     {
       "id": "ofs/monslaga-1",
@@ -25666,8 +25377,7 @@
     {
       "id": "ofs/mother-1",
       "lemma": "mother",
-      "pos": "noun",
-      "split": "mot+her"
+      "pos": "noun"
     },
     {
       "id": "ofs/motte-1",
@@ -25808,14 +25518,12 @@
     {
       "id": "ofs/musfalle-1",
       "lemma": "mūsfalle",
-      "pos": "noun",
-      "split": "mūs+falle"
+      "pos": "noun"
     },
     {
       "id": "ofs/muskle-1",
       "lemma": "muskle",
-      "pos": "noun",
-      "split": "mus+kle"
+      "pos": "noun"
     },
     {
       "id": "ofs/muth-1",
@@ -25937,8 +25645,7 @@
     {
       "id": "ofs/nachtraf-1",
       "lemma": "nachtraf",
-      "pos": "noun",
-      "split": "nacht+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/nachtskada-1",
@@ -25975,8 +25682,7 @@
     {
       "id": "ofs/nadelik-1",
       "lemma": "nadelik",
-      "pos": "adj",
-      "split": "nade+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/nahtes-1",
@@ -26056,8 +25762,7 @@
     {
       "id": "ofs/nammermar-1",
       "lemma": "nammermar",
-      "pos": "x",
-      "split": "nammer+mar"
+      "pos": "x"
     },
     {
       "id": "ofs/nammon-1",
@@ -26268,8 +25973,7 @@
     {
       "id": "ofs/nedbed-1",
       "lemma": "nedbed",
-      "pos": "noun",
-      "split": "ned+bed"
+      "pos": "noun"
     },
     {
       "id": "ofs/nedbende-1",
@@ -26340,8 +26044,7 @@
     {
       "id": "ofs/nedraf-1",
       "lemma": "nedraf",
-      "pos": "noun",
-      "split": "ned+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/nedre-1",
@@ -26351,14 +26054,12 @@
     {
       "id": "ofs/nedria-1",
       "lemma": "nedria",
-      "pos": "x",
-      "split": "ned+ria"
+      "pos": "x"
     },
     {
       "id": "ofs/nedria-2",
       "lemma": "nedria",
-      "pos": "x",
-      "split": "ned+ria"
+      "pos": "x"
     },
     {
       "id": "ofs/nedschin-1",
@@ -26402,14 +26103,12 @@
     {
       "id": "ofs/nedwif-1",
       "lemma": "nedwif",
-      "pos": "noun",
-      "split": "ned+wif"
+      "pos": "noun"
     },
     {
       "id": "ofs/nedwiri-1",
       "lemma": "nedwiri",
-      "pos": "x",
-      "split": "ned+wiri"
+      "pos": "x"
     },
     {
       "id": "ofs/neerstiger-1",
@@ -26591,8 +26290,7 @@
     {
       "id": "ofs/netele-1",
       "lemma": "netele",
-      "pos": "noun",
-      "split": "net+ele"
+      "pos": "noun"
     },
     {
       "id": "ofs/neth-1",
@@ -26617,8 +26315,7 @@
     {
       "id": "ofs/nethelik-1",
       "lemma": "nethelik",
-      "pos": "adj",
-      "split": "nethe+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/nethse-1",
@@ -26778,8 +26475,7 @@
     {
       "id": "ofs/niguntich-1",
       "lemma": "niguntich",
-      "pos": "num",
-      "split": "nigun+tich"
+      "pos": "num"
     },
     {
       "id": "ofs/nikolaidi-1",
@@ -26876,14 +26572,12 @@
     {
       "id": "ofs/nithere-1",
       "lemma": "nithere",
-      "pos": "x",
-      "split": "nith+ere"
+      "pos": "x"
     },
     {
       "id": "ofs/nithersla-1",
       "lemma": "nithersla",
-      "pos": "verb",
-      "split": "nither+sla"
+      "pos": "verb"
     },
     {
       "id": "ofs/nitte-1",
@@ -27038,8 +26732,7 @@
     {
       "id": "ofs/northhef-1",
       "lemma": "northhef",
-      "pos": "noun",
-      "split": "north+hef"
+      "pos": "noun"
     },
     {
       "id": "ofs/northhiri-1",
@@ -27061,8 +26754,7 @@
     {
       "id": "ofs/noseben-1",
       "lemma": "noseben",
-      "pos": "noun",
-      "split": "nose+ben"
+      "pos": "noun"
     },
     {
       "id": "ofs/nosebreud-1",
@@ -27113,8 +26805,7 @@
     {
       "id": "ofs/notraf-1",
       "lemma": "notraf",
-      "pos": "noun",
-      "split": "not+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/notschada-1",
@@ -28781,8 +28472,7 @@
     {
       "id": "ofs/openber-1",
       "lemma": "openber",
-      "pos": "adj",
-      "split": "open+ber"
+      "pos": "adj"
     },
     {
       "id": "ofs/openberia-1",
@@ -29206,8 +28896,7 @@
     {
       "id": "ofs/ovirbulgen-1",
       "lemma": "ovirbulgen",
-      "pos": "x",
-      "split": "ovir+bulgen"
+      "pos": "x"
     },
     {
       "id": "ofs/ovirdelta-1",
@@ -29661,8 +29350,7 @@
     {
       "id": "ofs/pipermos-1",
       "lemma": "pipermos",
-      "pos": "x",
-      "split": "piper+mos"
+      "pos": "x"
     },
     {
       "id": "ofs/pipia-1",
@@ -30120,14 +29808,12 @@
     {
       "id": "ofs/quikfia-1",
       "lemma": "quikfia",
-      "pos": "noun",
-      "split": "quik+fia"
+      "pos": "noun"
     },
     {
       "id": "ofs/quikraf-1",
       "lemma": "quikraf",
-      "pos": "noun",
-      "split": "quik+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/quina-1",
@@ -30195,8 +29881,7 @@
     {
       "id": "ofs/rafeth-1",
       "lemma": "rafeth",
-      "pos": "noun",
-      "split": "raf+eth"
+      "pos": "noun"
     },
     {
       "id": "ofs/rafferde-1",
@@ -30266,8 +29951,7 @@
     {
       "id": "ofs/ramkor-1",
       "lemma": "ramkor",
-      "pos": "noun",
-      "split": "ram+kor"
+      "pos": "noun"
     },
     {
       "id": "ofs/ran-1",
@@ -30437,8 +30121,7 @@
     {
       "id": "ofs/redelik-1",
       "lemma": "redelik",
-      "pos": "x",
-      "split": "rede+lik"
+      "pos": "x"
     },
     {
       "id": "ofs/redene-1",
@@ -30500,8 +30183,7 @@
     {
       "id": "ofs/redlas-1",
       "lemma": "redlas",
-      "pos": "adj",
-      "split": "red+las"
+      "pos": "adj"
     },
     {
       "id": "ofs/redskip-1",
@@ -30649,8 +30331,7 @@
     {
       "id": "ofs/rekhol-1",
       "lemma": "rekhol",
-      "pos": "noun",
-      "split": "rek+hol"
+      "pos": "noun"
     },
     {
       "id": "ofs/rekon-1",
@@ -30730,8 +30411,7 @@
     {
       "id": "ofs/replik-1",
       "lemma": "replik",
-      "pos": "adj",
-      "split": "rep+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/reppa-1",
@@ -30926,8 +30606,7 @@
     {
       "id": "ofs/rikedom-1",
       "lemma": "rikedom",
-      "pos": "noun",
-      "split": "rike+dom"
+      "pos": "noun"
     },
     {
       "id": "ofs/rikenge-1",
@@ -31047,8 +30726,7 @@
     {
       "id": "ofs/rithere-1",
       "lemma": "rithere",
-      "pos": "x",
-      "split": "rith+ere"
+      "pos": "x"
     },
     {
       "id": "ofs/ritsa-1",
@@ -31078,8 +30756,7 @@
     {
       "id": "ofs/riuchtdei-1",
       "lemma": "riuchtdei",
-      "pos": "noun",
-      "split": "riucht+dei"
+      "pos": "noun"
     },
     {
       "id": "ofs/riuchtedich-1",
@@ -31094,14 +30771,12 @@
     {
       "id": "ofs/riuchtere-1",
       "lemma": "riuchtere",
-      "pos": "noun",
-      "split": "riucht+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/riuchtferdich-1",
       "lemma": "riuchtferdich",
-      "pos": "adj",
-      "split": "riucht+ferdich"
+      "pos": "adj"
     },
     {
       "id": "ofs/riuchtferdiched-1",
@@ -31111,8 +30786,7 @@
     {
       "id": "ofs/riuchtlik-1",
       "lemma": "riuchtlik",
-      "pos": "adj",
-      "split": "riucht+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/riuchtnisse-1",
@@ -31343,14 +31017,12 @@
     {
       "id": "ofs/rumera-1",
       "lemma": "rumera",
-      "pos": "noun",
-      "split": "rum+era"
+      "pos": "noun"
     },
     {
       "id": "ofs/rumere-1",
       "lemma": "rūmere",
-      "pos": "noun",
-      "split": "rūm+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/rumfara-1",
@@ -31436,8 +31108,7 @@
     {
       "id": "ofs/saddik-1",
       "lemma": "saddik",
-      "pos": "noun",
-      "split": "sad+dik"
+      "pos": "noun"
     },
     {
       "id": "ofs/sadel-1",
@@ -31548,14 +31219,12 @@
     {
       "id": "ofs/salwia-1",
       "lemma": "salwia",
-      "pos": "verb",
-      "split": "sal+wia"
+      "pos": "verb"
     },
     {
       "id": "ofs/salwia-2",
       "lemma": "salwia",
-      "pos": "verb",
-      "split": "sal+wia"
+      "pos": "verb"
     },
     {
       "id": "ofs/sam-1",
@@ -31596,14 +31265,12 @@
     {
       "id": "ofs/samlia-1",
       "lemma": "samlia",
-      "pos": "verb",
-      "split": "sam+lia"
+      "pos": "verb"
     },
     {
       "id": "ofs/samlik-1",
       "lemma": "samlik",
-      "pos": "adj",
-      "split": "sam+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/san-1",
@@ -31724,8 +31391,7 @@
     {
       "id": "ofs/savendel-1",
       "lemma": "savendel",
-      "pos": "noun",
-      "split": "saven+del"
+      "pos": "noun"
     },
     {
       "id": "ofs/saver-1",
@@ -31740,14 +31406,12 @@
     {
       "id": "ofs/savnbet-1",
       "lemma": "savnbet",
-      "pos": "noun",
-      "split": "savn+bet"
+      "pos": "noun"
     },
     {
       "id": "ofs/savnfald-1",
       "lemma": "savnfald",
-      "pos": "x",
-      "split": "savn+fald"
+      "pos": "x"
     },
     {
       "id": "ofs/savntigasum-1",
@@ -32217,8 +31881,7 @@
     {
       "id": "ofs/selondere-1",
       "lemma": "selondere",
-      "pos": "noun",
-      "split": "selond+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/selover-1",
@@ -32743,8 +32406,7 @@
     {
       "id": "ofs/sigelia-1",
       "lemma": "sigelia",
-      "pos": "verb",
-      "split": "sige+lia"
+      "pos": "verb"
     },
     {
       "id": "ofs/sigil-1",
@@ -32836,8 +32498,7 @@
     {
       "id": "ofs/silrap-1",
       "lemma": "silrap",
-      "pos": "noun",
-      "split": "sil+rap"
+      "pos": "noun"
     },
     {
       "id": "ofs/silriuchter-1",
@@ -32949,8 +32610,7 @@
     {
       "id": "ofs/sineth-1",
       "lemma": "sineth",
-      "pos": "x",
-      "split": "sin+eth"
+      "pos": "x"
     },
     {
       "id": "ofs/sinethriucht-1",
@@ -33181,8 +32841,7 @@
     {
       "id": "ofs/skadlos-1",
       "lemma": "skadlos",
-      "pos": "x",
-      "split": "skad+los"
+      "pos": "x"
     },
     {
       "id": "ofs/skaf-1",
@@ -33214,14 +32873,12 @@
     {
       "id": "ofs/skakere-1",
       "lemma": "skakere",
-      "pos": "noun",
-      "split": "skak+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/skakraf-1",
       "lemma": "skakraf",
-      "pos": "noun",
-      "split": "skak+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/skakravere-1",
@@ -33469,8 +33126,7 @@
     {
       "id": "ofs/skeldenat-1",
       "lemma": "skeldenat",
-      "pos": "noun",
-      "split": "skelde+nat"
+      "pos": "noun"
     },
     {
       "id": "ofs/skeldigia-1",
@@ -33692,8 +33348,7 @@
     {
       "id": "ofs/sketfia-1",
       "lemma": "sketfia",
-      "pos": "x",
-      "split": "sket+fia"
+      "pos": "x"
     },
     {
       "id": "ofs/sketha-1",
@@ -33724,14 +33379,12 @@
     {
       "id": "ofs/skethelik-1",
       "lemma": "skethelik",
-      "pos": "adj",
-      "split": "skethe+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/sketraf-1",
       "lemma": "sketraf",
-      "pos": "noun",
-      "split": "sket+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/sketskiale-1",
@@ -33965,8 +33618,7 @@
     {
       "id": "ofs/skipere-1",
       "lemma": "skipere",
-      "pos": "noun",
-      "split": "skip+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/skipi-1",
@@ -34003,8 +33655,7 @@
     {
       "id": "ofs/skipraf-1",
       "lemma": "skipraf",
-      "pos": "noun",
-      "split": "skip+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/skira-1",
@@ -34141,8 +33792,7 @@
     {
       "id": "ofs/skoria-1",
       "lemma": "skoria",
-      "pos": "verb",
-      "split": "sko+ria"
+      "pos": "verb"
     },
     {
       "id": "ofs/skort-1",
@@ -34179,8 +33829,7 @@
     {
       "id": "ofs/skowia-1",
       "lemma": "skowia",
-      "pos": "verb",
-      "split": "sko+wia"
+      "pos": "verb"
     },
     {
       "id": "ofs/skowinge-1",
@@ -34215,8 +33864,7 @@
     {
       "id": "ofs/skredere-1",
       "lemma": "skredere",
-      "pos": "noun",
-      "split": "skred+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/skren-1",
@@ -34296,8 +33944,7 @@
     {
       "id": "ofs/skulderben-1",
       "lemma": "skulderben",
-      "pos": "noun",
-      "split": "skulder+ben"
+      "pos": "noun"
     },
     {
       "id": "ofs/skulderbled-1",
@@ -34308,8 +33955,7 @@
     {
       "id": "ofs/skuldere-1",
       "lemma": "skuldere",
-      "pos": "noun",
-      "split": "skuld+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/skule-1",
@@ -34442,8 +34088,7 @@
       "id": "ofs/slatere-1",
       "lemma": "slatere",
       "pos": "noun",
-      "uncertain": true,
-      "uncertain_reason": "ambiguous compound split"
+      "split": "sla+tere"
     },
     {
       "id": "ofs/slaw-1",
@@ -34956,8 +34601,7 @@
     {
       "id": "ofs/sogenath-1",
       "lemma": "sogenath",
-      "pos": "noun",
-      "split": "sogen+ath"
+      "pos": "noun"
     },
     {
       "id": "ofs/sogende-1",
@@ -35048,8 +34692,7 @@
     {
       "id": "ofs/somlik-1",
       "lemma": "somlik",
-      "pos": "x",
-      "split": "som+lik"
+      "pos": "x"
     },
     {
       "id": "ofs/somme-1",
@@ -35059,8 +34702,7 @@
     {
       "id": "ofs/sommelik-1",
       "lemma": "sommelik",
-      "pos": "x",
-      "split": "somme+lik"
+      "pos": "x"
     },
     {
       "id": "ofs/sommich-1",
@@ -35076,8 +34718,7 @@
     {
       "id": "ofs/somnia-1",
       "lemma": "somnia",
-      "pos": "verb",
-      "split": "som+nia"
+      "pos": "verb"
     },
     {
       "id": "ofs/son-1",
@@ -35128,8 +34769,7 @@
     {
       "id": "ofs/sondere-1",
       "lemma": "sondere",
-      "pos": "noun",
-      "split": "sond+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/sondering-1",
@@ -35150,14 +34790,12 @@
     {
       "id": "ofs/sondlik-1",
       "lemma": "sondlik",
-      "pos": "x",
-      "split": "sond+lik"
+      "pos": "x"
     },
     {
       "id": "ofs/sondwei-1",
       "lemma": "sondwei",
-      "pos": "x",
-      "split": "sond+wei"
+      "pos": "x"
     },
     {
       "id": "ofs/sone-1",
@@ -35346,8 +34984,7 @@
     {
       "id": "ofs/spellia-1",
       "lemma": "spellia",
-      "pos": "verb",
-      "split": "spel+lia"
+      "pos": "verb"
     },
     {
       "id": "ofs/spen-1",
@@ -35521,8 +35158,7 @@
     {
       "id": "ofs/spondok-1",
       "lemma": "spondok",
-      "pos": "noun",
-      "split": "spon+dok"
+      "pos": "noun"
     },
     {
       "id": "ofs/sponne-1",
@@ -35704,8 +35340,7 @@
     {
       "id": "ofs/stalfestich-1",
       "lemma": "stalfestich",
-      "pos": "adj",
-      "split": "stal+festich"
+      "pos": "adj"
     },
     {
       "id": "ofs/stall-1",
@@ -35720,8 +35355,7 @@
     {
       "id": "ofs/stallia-1",
       "lemma": "stallia",
-      "pos": "verb",
-      "split": "stal+lia"
+      "pos": "verb"
     },
     {
       "id": "ofs/stallich-1",
@@ -35895,8 +35529,7 @@
     {
       "id": "ofs/stedelik-1",
       "lemma": "stedelik",
-      "pos": "x",
-      "split": "stede+lik"
+      "pos": "x"
     },
     {
       "id": "ofs/stedes-1",
@@ -36641,8 +36274,7 @@
     {
       "id": "ofs/strideth-1",
       "lemma": "strideth",
-      "pos": "noun",
-      "split": "strid+eth"
+      "pos": "noun"
     },
     {
       "id": "ofs/stridferde-1",
@@ -36652,14 +36284,12 @@
     {
       "id": "ofs/stridheftich-1",
       "lemma": "stridheftich",
-      "pos": "noun",
-      "split": "strid+heftich"
+      "pos": "noun"
     },
     {
       "id": "ofs/stridwerdich-1",
       "lemma": "stridwerdich",
-      "pos": "adj",
-      "split": "strid+werdich"
+      "pos": "adj"
     },
     {
       "id": "ofs/strik-1",
@@ -36690,8 +36320,7 @@
     {
       "id": "ofs/striklom-1",
       "lemma": "striklom",
-      "pos": "x",
-      "split": "strik+lom"
+      "pos": "x"
     },
     {
       "id": "ofs/stripa-1",
@@ -36819,20 +36448,17 @@
     {
       "id": "ofs/sudern-1",
       "lemma": "sudern",
-      "pos": "adj",
-      "split": "sud+ern"
+      "pos": "adj"
     },
     {
       "id": "ofs/sudwirth-1",
       "lemma": "sudwirth",
-      "pos": "adv",
-      "split": "sud+wirth"
+      "pos": "adv"
     },
     {
       "id": "ofs/sudwirth-2",
       "lemma": "sudwirth",
-      "pos": "x",
-      "split": "sud+wirth"
+      "pos": "x"
     },
     {
       "id": "ofs/sug-1",
@@ -36908,8 +36534,7 @@
     {
       "id": "ofs/sumria-1",
       "lemma": "sumria",
-      "pos": "verb",
-      "split": "sum+ria"
+      "pos": "verb"
     },
     {
       "id": "ofs/sumur-1",
@@ -36959,8 +36584,7 @@
     {
       "id": "ofs/sunderlepis-1",
       "lemma": "sunderlepis",
-      "pos": "x",
-      "split": "sunder+lepis"
+      "pos": "x"
     },
     {
       "id": "ofs/sunderlike-1",
@@ -36985,8 +36609,7 @@
     {
       "id": "ofs/sundria-1",
       "lemma": "sundria",
-      "pos": "verb",
-      "split": "sund+ria"
+      "pos": "verb"
     },
     {
       "id": "ofs/sundroch-1",
@@ -37284,8 +36907,7 @@
     {
       "id": "ofs/swerlik-1",
       "lemma": "swerlik",
-      "pos": "adj",
-      "split": "swer+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/swertnesweng-1",
@@ -37315,14 +36937,12 @@
     {
       "id": "ofs/swesdel-1",
       "lemma": "swesdel",
-      "pos": "noun",
-      "split": "swes+del"
+      "pos": "noun"
     },
     {
       "id": "ofs/sweslik-1",
       "lemma": "sweslik",
-      "pos": "adj",
-      "split": "swes+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/swester-1",
@@ -37367,8 +36987,7 @@
     {
       "id": "ofs/swethenat-1",
       "lemma": "swethenat",
-      "pos": "noun",
-      "split": "swethe+nat"
+      "pos": "noun"
     },
     {
       "id": "ofs/swetma-1",
@@ -37483,8 +37102,7 @@
     {
       "id": "ofs/swirdkempa-1",
       "lemma": "swirdkempa",
-      "pos": "noun",
-      "split": "swird+kempa"
+      "pos": "noun"
     },
     {
       "id": "ofs/swirdsida-1",
@@ -37609,8 +37227,7 @@
     {
       "id": "ofs/tachtich-1",
       "lemma": "tachtich",
-      "pos": "x",
-      "split": "tach+tich"
+      "pos": "x"
     },
     {
       "id": "ofs/tafle-1",
@@ -37675,8 +37292,7 @@
     {
       "id": "ofs/talelen-1",
       "lemma": "talelen",
-      "pos": "noun",
-      "split": "tale+len"
+      "pos": "noun"
     },
     {
       "id": "ofs/talemon-1",
@@ -38160,8 +37776,7 @@
     {
       "id": "ofs/tetsia-1",
       "lemma": "tetsia",
-      "pos": "x",
-      "split": "tet+sia"
+      "pos": "x"
     },
     {
       "id": "ofs/tetzia-1",
@@ -38257,8 +37872,7 @@
     {
       "id": "ofs/thankber-1",
       "lemma": "thankbēr",
-      "pos": "adj",
-      "split": "thank+bēr"
+      "pos": "adj"
     },
     {
       "id": "ofs/thankia-1",
@@ -38348,8 +37962,7 @@
     {
       "id": "ofs/theraiun-1",
       "lemma": "theraiun",
-      "pos": "x",
-      "split": "ther+aiun"
+      "pos": "x"
     },
     {
       "id": "ofs/therbi-1",
@@ -38365,14 +37978,12 @@
     {
       "id": "ofs/therbuppa-1",
       "lemma": "therbuppa",
-      "pos": "verb",
-      "split": "ther+buppa"
+      "pos": "verb"
     },
     {
       "id": "ofs/therefter-1",
       "lemma": "therefter",
-      "pos": "x",
-      "split": "ther+efter"
+      "pos": "x"
     },
     {
       "id": "ofs/therf-1",
@@ -38398,8 +38009,7 @@
     {
       "id": "ofs/therinur-1",
       "lemma": "therinur",
-      "pos": "x",
-      "split": "ther+inur"
+      "pos": "x"
     },
     {
       "id": "ofs/therm-1",
@@ -38409,14 +38019,12 @@
     {
       "id": "ofs/thermithi-1",
       "lemma": "thermithi",
-      "pos": "x",
-      "split": "ther+mithi"
+      "pos": "x"
     },
     {
       "id": "ofs/thernei-1",
       "lemma": "thernei",
-      "pos": "x",
-      "split": "ther+nei"
+      "pos": "x"
     },
     {
       "id": "ofs/therof-1",
@@ -38431,14 +38039,12 @@
     {
       "id": "ofs/theropa-1",
       "lemma": "theropa",
-      "pos": "x",
-      "split": "ther+opa"
+      "pos": "x"
     },
     {
       "id": "ofs/therova-1",
       "lemma": "therova",
-      "pos": "x",
-      "split": "ther+ova"
+      "pos": "x"
     },
     {
       "id": "ofs/therp-1",
@@ -38550,8 +38156,7 @@
     {
       "id": "ofs/thiafraf-1",
       "lemma": "thiafraf",
-      "pos": "noun",
-      "split": "thiaf+raf"
+      "pos": "noun"
     },
     {
       "id": "ofs/thianestmon-1",
@@ -38636,8 +38241,7 @@
     {
       "id": "ofs/thingath-1",
       "lemma": "thingath",
-      "pos": "noun",
-      "split": "thing+ath"
+      "pos": "noun"
     },
     {
       "id": "ofs/thingeferst-1",
@@ -38647,8 +38251,7 @@
     {
       "id": "ofs/thingere-1",
       "lemma": "thingere",
-      "pos": "noun",
-      "split": "thing+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/thingfretho-1",
@@ -38699,8 +38302,7 @@
     {
       "id": "ofs/thingtid-1",
       "lemma": "thingtid",
-      "pos": "x",
-      "split": "thing+tid"
+      "pos": "x"
     },
     {
       "id": "ofs/thinka-1",
@@ -38961,14 +38563,12 @@
     {
       "id": "ofs/threddel-1",
       "lemma": "threddel",
-      "pos": "x",
-      "split": "thred+del"
+      "pos": "x"
     },
     {
       "id": "ofs/thredkin-1",
       "lemma": "thredkin",
-      "pos": "noun",
-      "split": "thred+kin"
+      "pos": "noun"
     },
     {
       "id": "ofs/thredknia-1",
@@ -38995,8 +38595,7 @@
     {
       "id": "ofs/thredtinda-1",
       "lemma": "thredtinda",
-      "pos": "x",
-      "split": "thred+tinda"
+      "pos": "x"
     },
     {
       "id": "ofs/threft-1",
@@ -39497,8 +39096,7 @@
     {
       "id": "ofs/tilbar-1",
       "lemma": "tilbar",
-      "pos": "adj",
-      "split": "til+bar"
+      "pos": "adj"
     },
     {
       "id": "ofs/tilgader-1",
@@ -39579,14 +39177,12 @@
     {
       "id": "ofs/tinglos-1",
       "lemma": "tinglos",
-      "pos": "adj",
-      "split": "ting+los"
+      "pos": "adj"
     },
     {
       "id": "ofs/tinglos-2",
       "lemma": "tinglos",
-      "pos": "adj",
-      "split": "ting+los"
+      "pos": "adj"
     },
     {
       "id": "ofs/tingstapal-1",
@@ -39768,8 +39364,7 @@
     {
       "id": "ofs/tochtalas-1",
       "lemma": "tochtalas",
-      "pos": "x",
-      "split": "tochta+las"
+      "pos": "x"
     },
     {
       "id": "ofs/tochtman-1",
@@ -39921,8 +39516,7 @@
     {
       "id": "ofs/togaderasia-1",
       "lemma": "togaderasia",
-      "pos": "verb",
-      "split": "togadera+sia"
+      "pos": "verb"
     },
     {
       "id": "ofs/togaderasitta-1",
@@ -40057,14 +39651,12 @@
     {
       "id": "ofs/tolefwintrad-1",
       "lemma": "tolefwintrad",
-      "pos": "x",
-      "split": "tolef+wintrad"
+      "pos": "x"
     },
     {
       "id": "ofs/tolefwintrad-2",
       "lemma": "tolefwintrad",
-      "pos": "x",
-      "split": "tolef+wintrad"
+      "pos": "x"
     },
     {
       "id": "ofs/tolene-1",
@@ -40139,8 +39731,7 @@
     {
       "id": "ofs/tolvasum-1",
       "lemma": "tolvasum",
-      "pos": "x",
-      "split": "tolva+sum"
+      "pos": "x"
     },
     {
       "id": "ofs/tona-1",
@@ -40902,8 +40493,7 @@
     {
       "id": "ofs/twintich-1",
       "lemma": "twintich",
-      "pos": "x",
-      "split": "twin+tich"
+      "pos": "x"
     },
     {
       "id": "ofs/twintigosta-1",
@@ -42211,8 +41801,7 @@
     {
       "id": "ofs/urbekdua-1",
       "lemma": "urbekdua",
-      "pos": "x",
-      "split": "urbek+dua"
+      "pos": "x"
     },
     {
       "id": "ofs/urbekfinda-1",
@@ -42661,8 +42250,7 @@
     {
       "id": "ofs/urredere-1",
       "lemma": "urredere",
-      "pos": "noun",
-      "split": "urred+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/urreka-1",
@@ -43431,8 +43019,7 @@
     {
       "id": "ofs/waldelik-1",
       "lemma": "waldelik",
-      "pos": "adj",
-      "split": "walde+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/waldewaxe-1",
@@ -43549,8 +43136,7 @@
     {
       "id": "ofs/wandelia-1",
       "lemma": "wandelia",
-      "pos": "verb",
-      "split": "wande+lia"
+      "pos": "verb"
     },
     {
       "id": "ofs/wandelinge-1",
@@ -43839,8 +43425,7 @@
     {
       "id": "ofs/warlas-1",
       "lemma": "warlas",
-      "pos": "x",
-      "split": "war+las"
+      "pos": "x"
     },
     {
       "id": "ofs/warlashed-1",
@@ -44048,8 +43633,7 @@
     {
       "id": "ofs/wedeben-1",
       "lemma": "wedeben",
-      "pos": "noun",
-      "split": "wede+ben"
+      "pos": "noun"
     },
     {
       "id": "ofs/wedel-1",
@@ -44148,20 +43732,17 @@
     {
       "id": "ofs/wedskedene-1",
       "lemma": "wedskedene",
-      "pos": "noun",
-      "split": "wed+skedene"
+      "pos": "noun"
     },
     {
       "id": "ofs/wedskerdene-1",
       "lemma": "wedskerdene",
-      "pos": "noun",
-      "split": "wed+skerdene"
+      "pos": "noun"
     },
     {
       "id": "ofs/wedskernene-1",
       "lemma": "wedskernene",
-      "pos": "noun",
-      "split": "wed+skernene"
+      "pos": "noun"
     },
     {
       "id": "ofs/wedskred-1",
@@ -44493,8 +44074,7 @@
     {
       "id": "ofs/wendene-1",
       "lemma": "wendene",
-      "pos": "noun",
-      "split": "wen+dene"
+      "pos": "noun"
     },
     {
       "id": "ofs/wenech-1",
@@ -44695,20 +44275,17 @@
     {
       "id": "ofs/werdelik-1",
       "lemma": "werdelik",
-      "pos": "adj",
-      "split": "werde+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/werdene-1",
       "lemma": "werdene",
-      "pos": "noun",
-      "split": "wer+dene"
+      "pos": "noun"
     },
     {
       "id": "ofs/werdere-1",
       "lemma": "werdere",
-      "pos": "noun",
-      "split": "werd+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/werdia-1",
@@ -44770,8 +44347,7 @@
     {
       "id": "ofs/werere-1",
       "lemma": "werere",
-      "pos": "noun",
-      "split": "wer+ere"
+      "pos": "noun"
     },
     {
       "id": "ofs/werf-1",
@@ -44802,8 +44378,7 @@
     {
       "id": "ofs/werhaftich-1",
       "lemma": "werhaftich",
-      "pos": "adj",
-      "split": "wer+haftich"
+      "pos": "adj"
     },
     {
       "id": "ofs/werhed-1",
@@ -44839,8 +44414,7 @@
     {
       "id": "ofs/werkber-1",
       "lemma": "werkbēr",
-      "pos": "adj",
-      "split": "werk+bēr"
+      "pos": "adj"
     },
     {
       "id": "ofs/werkia-1",
@@ -44850,14 +44424,12 @@
     {
       "id": "ofs/werlas-1",
       "lemma": "werlas",
-      "pos": "adj",
-      "split": "wer+las"
+      "pos": "adj"
     },
     {
       "id": "ofs/werlik-1",
       "lemma": "werlik",
-      "pos": "adj",
-      "split": "wer+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/werman-1",
@@ -44883,14 +44455,12 @@
     {
       "id": "ofs/wernia-1",
       "lemma": "wernia",
-      "pos": "verb",
-      "split": "wer+nia"
+      "pos": "verb"
     },
     {
       "id": "ofs/wernia-2",
       "lemma": "wernia",
-      "pos": "verb",
-      "split": "wer+nia"
+      "pos": "verb"
     },
     {
       "id": "ofs/wernisdei-1",
@@ -44935,14 +44505,12 @@
     {
       "id": "ofs/wersia-1",
       "lemma": "wersia",
-      "pos": "noun",
-      "split": "wer+sia"
+      "pos": "noun"
     },
     {
       "id": "ofs/wersia-2",
       "lemma": "wersia",
-      "pos": "verb",
-      "split": "wer+sia"
+      "pos": "verb"
     },
     {
       "id": "ofs/werst-1",
@@ -44962,8 +44530,7 @@
     {
       "id": "ofs/wertha-1",
       "lemma": "wertha",
-      "pos": "verb",
-      "split": "wer+tha"
+      "pos": "verb"
     },
     {
       "id": "ofs/werthene-1",
@@ -44984,8 +44551,7 @@
     {
       "id": "ofs/werthlik-1",
       "lemma": "werthlik",
-      "pos": "adj",
-      "split": "werth+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/werthma-1",
@@ -45139,8 +44705,7 @@
     {
       "id": "ofs/weterwei-1",
       "lemma": "weterwei",
-      "pos": "noun",
-      "split": "weter+wei"
+      "pos": "noun"
     },
     {
       "id": "ofs/weterwisene-1",
@@ -45150,20 +44715,17 @@
     {
       "id": "ofs/wethem-1",
       "lemma": "wethem",
-      "pos": "x",
-      "split": "wet+hem"
+      "pos": "x"
     },
     {
       "id": "ofs/wether-1",
       "lemma": "wether",
-      "pos": "x",
-      "split": "wet+her"
+      "pos": "x"
     },
     {
       "id": "ofs/wether-2",
       "lemma": "wether",
-      "pos": "noun",
-      "split": "wet+her"
+      "pos": "noun"
     },
     {
       "id": "ofs/wetma-1",
@@ -45173,8 +44735,7 @@
     {
       "id": "ofs/wetria-1",
       "lemma": "wetria",
-      "pos": "verb",
-      "split": "wet+ria"
+      "pos": "verb"
     },
     {
       "id": "ofs/weuthar-1",
@@ -45234,8 +44795,7 @@
     {
       "id": "ofs/wichtich-1",
       "lemma": "wichtich",
-      "pos": "adj",
-      "split": "wich+tich"
+      "pos": "adj"
     },
     {
       "id": "ofs/wid-1",
@@ -45250,8 +44810,7 @@
     {
       "id": "ofs/wideben-1",
       "lemma": "wideben",
-      "pos": "noun",
-      "split": "wide+ben"
+      "pos": "noun"
     },
     {
       "id": "ofs/widel-1",
@@ -45262,7 +44821,6 @@
       "id": "ofs/widria-1",
       "lemma": "widria",
       "pos": "verb",
-      "split": "wid+ria",
       "twin_macroned": "wīdria"
     },
     {
@@ -45380,8 +44938,7 @@
     {
       "id": "ofs/wigila-1",
       "lemma": "wigila",
-      "pos": "noun",
-      "split": "wig+ila"
+      "pos": "noun"
     },
     {
       "id": "ofs/wiif-1",
@@ -45568,8 +45125,7 @@
     {
       "id": "ofs/windwia-1",
       "lemma": "windwia",
-      "pos": "verb",
-      "split": "wind+wia"
+      "pos": "verb"
     },
     {
       "id": "ofs/wine-1",
@@ -45584,8 +45140,7 @@
     {
       "id": "ofs/winkap-1",
       "lemma": "winkap",
-      "pos": "x",
-      "split": "win+kap"
+      "pos": "x"
     },
     {
       "id": "ofs/winkel-1",
@@ -45745,14 +45300,12 @@
     {
       "id": "ofs/wisdom-1",
       "lemma": "wisdom",
-      "pos": "noun",
-      "split": "wis+dom"
+      "pos": "noun"
     },
     {
       "id": "ofs/wisele-1",
       "lemma": "wisele",
-      "pos": "noun",
-      "split": "wis+ele"
+      "pos": "noun"
     },
     {
       "id": "ofs/wished-1",
@@ -45792,8 +45345,7 @@
     {
       "id": "ofs/wissia-1",
       "lemma": "wissia",
-      "pos": "verb",
-      "split": "wis+sia"
+      "pos": "verb"
     },
     {
       "id": "ofs/wiszegge-1",
@@ -45849,8 +45401,7 @@
     {
       "id": "ofs/witfia-1",
       "lemma": "witfia",
-      "pos": "x",
-      "split": "wit+fia"
+      "pos": "x"
     },
     {
       "id": "ofs/witgia-1",
@@ -45986,8 +45537,7 @@
     {
       "id": "ofs/witlik-1",
       "lemma": "witlik",
-      "pos": "adj",
-      "split": "wit+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/witma-1",
@@ -45997,8 +45547,7 @@
     {
       "id": "ofs/witnia-1",
       "lemma": "witnia",
-      "pos": "verb",
-      "split": "wit+nia"
+      "pos": "verb"
     },
     {
       "id": "ofs/witsing-1",
@@ -46033,8 +45582,7 @@
     {
       "id": "ofs/wittich-1",
       "lemma": "wittich",
-      "pos": "adj",
-      "split": "wit+tich"
+      "pos": "adj"
     },
     {
       "id": "ofs/witut-1",
@@ -46213,8 +45761,7 @@
     {
       "id": "ofs/wonhaftich-1",
       "lemma": "wonhaftich",
-      "pos": "x",
-      "split": "won+haftich"
+      "pos": "x"
     },
     {
       "id": "ofs/wonhere-1",
@@ -46272,8 +45819,7 @@
     {
       "id": "ofs/wortelia-1",
       "lemma": "wortelia",
-      "pos": "verb",
-      "split": "worte+lia"
+      "pos": "verb"
     },
     {
       "id": "ofs/woste-1",
@@ -46313,8 +45859,7 @@
     {
       "id": "ofs/wraldlik-1",
       "lemma": "wraldlik",
-      "pos": "adj",
-      "split": "wrald+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/wraldshed-1",
@@ -46440,14 +45985,12 @@
     {
       "id": "ofs/wunderia-1",
       "lemma": "wunderia",
-      "pos": "verb",
-      "split": "wunde+ria"
+      "pos": "verb"
     },
     {
       "id": "ofs/wunderlik-1",
       "lemma": "wunderlik",
-      "pos": "adj",
-      "split": "wunder+lik"
+      "pos": "adj"
     },
     {
       "id": "ofs/wundia-1",

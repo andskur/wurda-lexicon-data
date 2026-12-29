@@ -64,7 +64,7 @@
           "dotted": { "type": "string", "minLength": 1 },
           "dot_source": {
             "type": "string",
-            "enum": ["wiktionary", "sc-rule", "hand-list", "mixed"]
+            "enum": ["lemma", "wiktionary", "rule", "hand-list", "mixed"]
           },
           "undotted": { "type": "boolean" },
           "twin_macroned": { "type": "string", "minLength": 1 },
