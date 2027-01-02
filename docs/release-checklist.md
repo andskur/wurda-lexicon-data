@@ -7,7 +7,7 @@ This checklist covers the manual review, sign-off, signing, and publishing steps
 1. Verify `config/build.toml` `[source]` checksums match the pinned extract (`gem-pro-2026-10-01.jsonl.zst`):
    - `extract_sha256`: `d97df3704d380c47ad958ab3853f3898c7095bb2410e13587511c4d00b1afacf`
    - `extract_content_sha256`: `6c077b266f5f9525e77803862c851be1493984c8f1e4d662a0ad767f9a42e236`
-2. Upload `gem-pro-2026-10-01.jsonl.zst` as a GitHub release asset on `andskur/wurda-lexicon-data` so CI and maintainers can fetch the exact pinned extract without storing it in git.
+2. Upload `gem-pro-2026-10-01.jsonl.zst` as a GitHub release asset on `wurdanet/wurda-lexicon-data` so CI and maintainers can fetch the exact pinned extract without storing it in git.
 
 ## 2. Review `report.md` / `report.json` with Maintainer and Expert Reviewers
 

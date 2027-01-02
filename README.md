@@ -1,6 +1,6 @@
 # wurda-lexicon-data
 
-Curated Proto-Germanic (`gem-pro`) lexicon overlays, stable ID map, builder configuration, source bibliography, and release checklists for the [Wurda](https://github.com/andskur/wurda) project. Raw upstream Wiktextract dumps are never committed to git; releases combine this repository with the pinned `2026-10-01` extract configured in [config/build.toml](config/build.toml).
+Curated Proto-Germanic (`gem-pro`) lexicon overlays, stable ID map, builder configuration, source bibliography, and release checklists for the [Wurda](https://github.com/wurdanet/wurda) project. Raw upstream Wiktextract dumps are never committed to git; releases combine this repository with the pinned `2026-10-01` extract configured in [config/build.toml](config/build.toml).
 
 ## Example
 
@@ -23,7 +23,7 @@ changes:
       date: "2026-12-19"
 ```
 
-Build a pack and validation reports with `wurda build lexicon` from [wurda](https://github.com/andskur/wurda) (with `--features authoring`):
+Build a pack and validation reports with `wurda build lexicon` from [wurda](https://github.com/wurdanet/wurda) (with `--features authoring`):
 
 ```sh
 wurda build lexicon \
@@ -73,4 +73,4 @@ python3 scripts/generate_name_elements.py \
   --check
 ```
 
-Built packs and offline minisign signatures are verified with `wurda verify` from [wurda](https://github.com/andskur/wurda) following [docs/release-checklist.md](docs/release-checklist.md). See [CONTRIBUTING.md](CONTRIBUTING.md) for citation and DCO rules.
+Built packs and offline minisign signatures are verified with `wurda verify` from [wurda](https://github.com/wurdanet/wurda) following [docs/release-checklist.md](docs/release-checklist.md). See [CONTRIBUTING.md](CONTRIBUTING.md) for citation and DCO rules.
